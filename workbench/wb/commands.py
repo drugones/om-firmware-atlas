@@ -255,6 +255,7 @@ def cmd_gortex(ws, args):
 def cmd_mcp(ws, args):
     if args.server == 'gortex':
         command, environment = gortex.mcp_command(ws, args.scope)
+        os.chdir(gortex.root(ws, args.scope))  # a session above the repositories spans all of them
         os.execve(command[0], command, environment)
     from . import mcp
     return mcp.serve(ws)

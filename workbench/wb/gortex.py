@@ -16,7 +16,7 @@ import subprocess
 import time
 
 from . import repos, toolchain
-from .common import WorkbenchError, log
+from .common import ATLAS, WorkbenchError, log
 
 
 def home(ws, scope):
@@ -34,8 +34,17 @@ def env(ws, scope):
     return environment
 
 
+def root(ws, scope):
+    """The directory holding every repository of a scope. Gortex sessions opened here span all of them;
+    a session opened inside one repository sees only that repository."""
+    path = ws.repos_dir() if scope == 'public' else private_sources(ws)
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
 def gortex(ws, scope, *args, check=True, timeout=1800, **kwargs):
     binary = toolchain.ensure_gortex(ws)
+    kwargs.setdefault('cwd', str(root(ws, scope)))
     result = subprocess.run([str(binary)] + [str(a) for a in args], env=env(ws, scope), capture_output=True,
                             text=True, timeout=timeout, **kwargs)
     if check and result.returncode:
@@ -95,13 +104,28 @@ def track(ws, scope, path):
     gortex(ws, scope, 'track', path, timeout=3600)
 
 
+def atlas_mirror(ws):
+    """A clone of the Atlas's committed state beside the research repositories, so one Gortex session spans
+    both. Its generated views/ duplicate the records and are excluded in Gortex's own config."""
+    mirror = ws.repos_dir() / 'xulfr__om-firmware-atlas'
+    if not (mirror / '.git').is_dir():
+        subprocess.run(['git', 'clone', '-q', '--depth', '1', 'file://' + str(ATLAS), str(mirror)], check=True)
+    else:
+        subprocess.run(['git', '-C', str(mirror), 'pull', '-q', '--ff-only'], check=False)
+    return mirror
+
+
 def index_public(ws, names=()):
     started = time.time()
     tracked = []
     for entry in repos.entries(names):
         path = repos.local_path(ws, entry)
+        if path == ATLAS:
+            path = atlas_mirror(ws)
         if path.is_dir():
             track(ws, 'public', path)
+            if path.name == 'xulfr__om-firmware-atlas':
+                gortex(ws, 'public', 'config', 'exclude', 'add', 'views/', '--repo', path.name, check=False)
             tracked.append(entry['repo'])
     seconds = wait_ready(ws, 'public')
     return {'scope': 'public', 'repositories': tracked, 'seconds': round(time.time() - started + seconds)}
@@ -133,5 +157,6 @@ def status(ws):
 
 
 def mcp_command(ws, scope):
-    """The stdio MCP command an agent runs, with the isolated HOME applied."""
+    """The stdio MCP command an agent runs, with the isolated HOME applied. Run it with the scope's root
+    as working directory so the session spans every repository of the scope."""
     return [str(toolchain.gortex(ws)), 'mcp'], env(ws, scope)
