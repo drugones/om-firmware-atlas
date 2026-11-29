@@ -1,0 +1,104 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.touchpanel-main
+  title: touchpanel_main
+  summary: Touch panel task.
+  source_refs:
+  - source.em5n.small-devices
+  topics:
+  - interfaces
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60197536'
+  note: 'From the address reference of the notes'' Small body devices: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.small-devices
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/small-devices-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.touch-event-read
+  title: Touch event read
+  summary: Reads a touch event from the touch panel.
+  source_refs:
+  - source.em5n.small-devices
+  topics:
+  - interfaces
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60198ed2'
+  note: 'From the address reference of the notes'' Small body devices: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.small-devices
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/small-devices-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.usb-pid-select
+  title: USB PID selection
+  summary: Picks the USB product id (the TPC_ON switch).
+  source_refs:
+  - source.em5n.usb
+  topics:
+  - interfaces
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6129ece5'
+  note: 'From the address reference of the notes'' USB: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.usb
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/usb-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.usb-firmup-start
+  title: start_usb_firmup
+  summary: Starts a firmware update over USB.
+  source_refs:
+  - source.em5n.usb
+  topics:
+  - interfaces
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x609ee601'
+  note: 'From the address reference of the notes'' USB: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.usb
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/usb-technical.md#address-reference

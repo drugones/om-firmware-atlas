@@ -7,13 +7,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/drawing-your-own.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/drawing-your-own.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/guides/drawing-your-own.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 - type: source
@@ -23,13 +23,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/vector-gpu.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/vector-gpu.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/guides/vector-gpu.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 - type: source
@@ -39,13 +39,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/hardware/osd-drawing.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/osd-drawing.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/hardware/osd-drawing.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 - type: source
@@ -55,13 +55,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/hardware/c3d-gpu.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/c3d-gpu.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/hardware/c3d-gpu.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 - type: source
@@ -71,13 +71,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/tools/osdlab/README.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/osdlab/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: tools/osdlab/README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 - type: source
@@ -87,13 +87,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/tools/c3d_vg/README.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/c3d_vg/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: tools/c3d_vg/README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 - type: source
@@ -103,12 +103,12 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/tools/om-emu-c3d/c3d/README.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/om-emu-c3d/c3d/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: tools/om-emu-c3d/c3d/README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.

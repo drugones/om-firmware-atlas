@@ -24,7 +24,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Rate confirmed at 1 microsecond per count on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.sleep-ms
   title: Sleep (milliseconds)
@@ -47,7 +47,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed among routines called by the notes' own code.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.timer-create
   title: Create a timer
@@ -76,7 +76,7 @@ records:
     project_id: project.em5-iii-notes
     summary: A periodic 34 ms timer paced a USB test stream at 21.6 fps.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.in-interrupt
   title: Interrupt-context test
@@ -100,7 +100,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.task-id
   title: Current task id
@@ -123,7 +123,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.critical-enter
   title: Enter a critical section
@@ -146,7 +146,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine pair.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.lock-take
   title: Take a lock with timeout
@@ -169,7 +169,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine pair.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fopen
   title: fopen (card file)
@@ -193,7 +193,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Frame layout read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fclose
   title: fclose (card file)
@@ -217,7 +217,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Frame layout read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fwrite
   title: fwrite (card file)
@@ -241,7 +241,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Card logs written with it are read back correctly.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.fread
   title: fread (card file)
@@ -265,7 +265,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Request files read with it on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.engine-address
   title: Convert an address for the image engine
@@ -289,7 +289,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the routine.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/mn103-cpu.md#useful-firmware-routines-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/mn103-cpu.md#useful-routines-by-address
 - type: reference
   id: reference.em5-iii-1700.setting-getter
   title: Setting getter
@@ -313,4 +313,4 @@ records:
     project_id: project.em5-iii-notes
     summary: Used to find every read of a setting for the shot-count work.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/focus-stacking.md#test-build-shot-count-3-8-2026-11-05-not-flashed
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/cpp-shooting-layer-technical.md#address-reference

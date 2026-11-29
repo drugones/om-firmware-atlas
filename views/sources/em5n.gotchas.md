@@ -4,11 +4,11 @@
 
 Mistakes that hung, reset or delayed work on the camera, and the rule since.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/reference/gotchas.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/gotchas.md)**
 
 **Kind:** github file. **Locator:** docs/reference/gotchas.md.
 
-**Revision / release:** `b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 

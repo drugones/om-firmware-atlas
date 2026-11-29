@@ -1,0 +1,236 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.lens-type-check
+  title: Lens-type check
+  summary: Lens-type check shared by several features, focus stacking among them.
+  source_refs:
+  - source.em5n.lens-communication
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60206a03'
+  note: 'From the address reference of the notes'' Lens communication: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.lens-communication
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/lens-communication-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.sensor-packet-send
+  title: Sensor packet sender
+  summary: Sends a sensor set-up packet and picks the set-up block.
+  source_refs:
+  - source.em5n.sensor-link
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60148165'
+  note: 'From the address reference of the notes'' Sensor control link: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.sensor-link
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-link-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.sensor-setup-loader
+  title: Sensor set-up loader
+  summary: Loads a 9-word sensor set-up block.
+  source_refs:
+  - source.em5n.sensor-link
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6015a42a'
+  note: 'From the address reference of the notes'' Sensor control link: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.sensor-link
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-link-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.raw-size-setup
+  title: Raw size set-up
+  summary: Sets up the raw frame size.
+  source_refs:
+  - source.em5n.sensor
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60318eed'
+  note: 'From the address reference of the notes'' Sensor and calibration: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.sensor
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.stabiliser-submit
+  title: Stabiliser command submit
+  summary: Submits a command to the stabiliser.
+  source_refs:
+  - source.em5n.stabiliser
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60116bc5'
+  note: 'From the address reference of the notes'' Image stabiliser: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.stabiliser
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.stabiliser-reply
+  title: Stabiliser reply handler
+  summary: Handles replies and movement reports from the stabiliser.
+  source_refs:
+  - source.em5n.stabiliser
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x601146f2'
+  note: 'From the address reference of the notes'' Image stabiliser: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.stabiliser
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.stabiliser-packet-table
+  title: Stabiliser packet table
+  summary: Maps stabiliser command ids to wire bytes.
+  source_refs:
+  - source.em5n.stabiliser
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x601b6598'
+  note: 'From the address reference of the notes'' Image stabiliser: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.stabiliser
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.panasonic-lens-status
+  title: Panasonic lens status check
+  summary: Checks the Panasonic lens status (L_STAT_PANA).
+  source_refs:
+  - source.em5n.sync-is-panasonic
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6020d094'
+  note: 'From the address reference of the notes'' Sync IS with Panasonic lenses: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.sync-is-panasonic
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/sync-is-panasonic-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.stbd-post
+  title: STBD_POST
+  summary: STBD_POST routine of the flash tasks.
+  source_refs:
+  - source.em5n.flash-strobe
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6017ebda'
+  note: 'From the address reference of the notes'' Flash and hot shoe: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.flash-strobe
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/flash-technical.md#address-reference

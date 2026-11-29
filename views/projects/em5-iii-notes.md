@@ -9,7 +9,7 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 [Project home](https://github.com/nsud-dev/olympus-firmware-notes){ .btn .btn-primary }
 [Ask or report issues](https://github.com/nsud-dev/olympus-firmware-notes/issues){ .btn .btn-ghost }
 [Notes website](https://nsud-dev.github.io/olympus-firmware-notes/){ .btn .btn-ghost }
-[Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/README.md){ .btn .btn-ghost }
+[Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md){ .btn .btn-ghost }
 [Overview of everything studied](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/overview.md){ .btn .btn-ghost }
 [Gotchas](https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/reference/gotchas.md){ .btn .btn-ghost }
 
@@ -24,10 +24,10 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 
 ### OM-D E-M5 Mark III { #for-em5-iii }
 
-**For this camera:** Notes and tools only; no builds are published. The author's own test builds on one E-M5 III cover focus stacking with any lens, Live ND and its live-view preview ported from the OM-5 (research closed 2026-11-24), a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists, and a parked USB webcam. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only.
+**For this camera:** Research notes and tools; no builds are published. The author's own tests on one E-M5 III covered focus stacking with any lens, a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists and a parked USB webcam. The Live ND and Handheld High Res research closed on 2026-11-24, and its findings stay in the notes. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only.
 { .card-for }
 
-**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/README.md)
+**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/em5-iii.md) · [Test results](../research/em5-iii.md#evidence)
@@ -38,10 +38,10 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 
 ### Original OM-5 { #for-om5 }
 
-**For this camera:** Notes read from the stock OM-5 1.2 firmware: the power and watchdog block, the E-M5 III and OM-5 settings map, how the OM-5 takes a hand-held High Res shot, the shared hardware, and the histogram and open gate tables it shares with the E-M5 III. No builds or tests on this camera.
+**For this camera:** Notes read from the stock OM-5 1.2 firmware: the power and watchdog block, the E-M5 III and OM-5 settings map, how the OM-5 takes a hand-held High Res shot, the shared hardware, and the histogram and open gate tables it shares with the E-M5 III. No builds or tests on this camera. Camera results are verified on the E-M5 III and marked same code in OM-5 (desk check) where the code matches.
 { .card-for }
 
-**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/README.md)
+**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5.md) · [Test results](../research/om5.md#evidence)
@@ -52,10 +52,10 @@ How the E-M5 Mark III firmware works, and how much of its design newer bodies sh
 
 ### OM-5 Mark II { #for-om5-ii }
 
-**For this camera:** Notes read from the stock OM-5 II 1.1 firmware: the hardware it shares with the E-M5 III and OM-5, and where it differs. No builds or tests on this camera.
+**For this camera:** Notes read from the stock OM-5 II 1.1 firmware: the hardware it shares with the E-M5 III and OM-5, and where it differs, and that its stabiliser software is the same. No builds or tests on this camera. Camera results are verified on the E-M5 III and marked same code in OM-5 II (desk check) where the code matches.
 { .card-for }
 
-**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/README.md)
+**Get it:** [Firmware guides](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md)
 { .card-get }
 
 [Mods and installation](../cameras/om5-ii.md) · [Test results](../research/om5-ii.md#evidence)
@@ -71,9 +71,9 @@ Editing a colour profile, in the om-emu emulator with our c3d patches. The hue, 
 
 ## About
 
-A study of the Olympus OM-D E-M5 Mark III firmware 1.7: container format, boot and section loading, recovery, the MN103 CPU, memory map, image engine, ARM co-processor, display, stabiliser, shooting sequencer, settings and menus, with comparisons against the OM-5, OM-5 II, E-M1 III, OM-1 and PEN-F.
+A study of the Olympus OM-D E-M5 Mark III firmware 1.7: container format, boot and section loading, recovery, the MN103 CPU and its second and third cores, memory map, image engine, ARM co-processor, display, stabiliser, lens communication, shutter, exposure and white balance, the C++ shooting layer, the still and movie back ends, audio, maintenance data, printing, shooting sequencer, settings and menus, with comparisons against the OM-5, OM-5 II, E-M1 III, OM-1 and PEN-F.
 
-The project began by porting Live ND and Handheld High Res from the OM-5. Both ports were closed on 2026-11-24, with Live ND working in test builds. The work since documents the camera's systems and how far this hardware shares its design with the OM-5 and OM-5 II. Each page tags claims as seen on the camera, read in the code, or inferred, and gives dates.
+The project began by studying Live ND and Handheld High Res on the OM-5 and testing ports on one E-M5 III. That research closed on 2026-11-24, and its findings stay in the notes. The work since documents the camera's systems and how far this hardware shares its design with the OM-5 and OM-5 II. Each page tags claims as seen on the camera, read in the code, or inferred, and gives dates.
 
 Tools: olyfw.py unpacks E-M5 III update files; ptpinfo.py reads PTP device info; osdlab and c3d_vg draw on the GUI layers and the vector GPU in the om-emu emulator; eleven om-emu patches (with om-emu's MIT notice) add screen layers and pre-flash crash checks. No firmware images, disassembly or patched builds are included.
 
@@ -100,7 +100,7 @@ A two-byte change to the lens check lets any lens that passes the lens-type chec
 **Live ND (port from the OM-5)** <span class="pill pill-research">Research</span>
 { .feature-head #feature-live-nd-port-from-the-om-5 }
 
-A full Live ND shot from one press, ND2 to ND16, merged by the OM-5's image-engine job 11, with a Noise Reduction dark pass at low ISO, in test builds on one camera. Builds are not published. The research closed on 2026-11-24 with the feature working.
+Research closed on 2026-11-24. How the OM-5 takes a one-press Live ND shot (ND2 to ND16, frames merged by image-engine job 11, a dark-frame pass at low ISO), and how a test port behaved on one E-M5 III. No builds are published.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md) · [Evidence](../capabilities/em5-iii-live-nd.md)
 { .card-meta }
@@ -112,7 +112,7 @@ A full Live ND shot from one press, ND2 to ND16, merged by the OM-5's image-engi
 **Live ND live-view simulation (port from the OM-5)** <span class="pill pill-research">Research</span>
 { .feature-head #feature-live-nd-live-view-simulation-port-from-the-om-5 }
 
-Live view shows the Live ND blur, averaged over up to 240 frames by the OM-5's job 12, with restarts on shutter changes and movement, in test builds. Research closed on 2026-11-24.
+Research closed on 2026-11-24. How the OM-5 previews the Live ND blur in live view (up to 240 frames averaged by job 12, restarting on shutter changes and movement), and how a test port behaved on one E-M5 III.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md) · [Evidence](../capabilities/em5-iii-live-nd-preview.md)
 { .card-meta }
@@ -301,6 +301,198 @@ The ways a changed firmware has failed on an E-M5 III, each with its symptom, ca
 
 <div class="feature-card" markdown="1">
 
+**Lens communication** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-lens-communication }
+
+How the body talks to a Micro Four Thirds lens: identification, focus, aperture and power zoom commands, read from the firmware.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Shutter** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-shutter }
+
+The mechanical shutter driver (mec), how a photo uses it, and where the shutter count is kept.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Exposure and white balance** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-exposure-and-white-balance }
+
+Where the camera meters, picks shutter speed, ISO and aperture, and sets white balance; read from the firmware, with the OM-5 II program compared.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**C++ shooting layer** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-c-shooting-layer }
+
+The model-generated C++ layer that turns button presses into shooting actions, and how it hands work to the shooting sequencer.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Still image back end** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-still-image-back-end }
+
+What happens after the shutter closes: development, JPEG and raw files, EXIF, and folder and file naming on the card.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Movie encoder stack** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-movie-encoder-stack }
+
+How live frames become an H.264 movie file: which core does what, how settings are chosen, and how the file is written, with the OM-5 II program compared.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**CPU1 and CPU2** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-cpu1-and-cpu2 }
+
+What the second and third control cores do, their memory, how they start and how they hand work to each other.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Audio** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-audio }
+
+Sound recording for movies and voice memos, and playback of beeps, shutter sounds and music.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Maintenance layer** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-maintenance-layer }
+
+The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Printing** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-printing }
+
+Direct printing over USB and print orders saved on the card, with the OM-5 and OM-5 II programs compared.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Own subject detection on the image engine** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-own-subject-detection-on-the-image-engine }
+
+The authors' own engine program and bird model, measured against the E-M1X detection job: about four times faster per pass, with bit-exact results on the camera. Tracking is not finished.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Autofocus and tracking AF** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-autofocus-and-tracking-af }
+
+The AF chain from the shooting sequence to the lens drive, phase and contrast detection, C-AF prediction and the tracking module. Read from the firmware, not tested on the camera.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Face and eye detection** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-face-and-eye-detection }
+
+The built-in face and face-point detectors and how autofocus uses their results, same on the E-M5 III and OM-5 II (desk check).
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Firmware source lineage** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-firmware-source-lineage }
+
+Eleven bodies compared function by function: two code lines since the E-M1 II, and most E-M5 III functions shared with the OM-5 and OM-5 II (desk check).
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**User shell commands** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-user-shell-commands }
+
+What each of the 58 debug shell commands does and which ones write to flash. Read from the firmware.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Playback and in-camera editing** <span class="pill pill-research">Research</span>
+{ .feature-head #feature-playback-and-in-camera-editing }
+
+How playback shows, zooms, edits and converts pictures and movies.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **Firmware and hardware notes** <span class="pill pill-research">Research</span>
 { .feature-head #feature-firmware-and-hardware-notes }
 
@@ -412,7 +604,7 @@ Our own renderer on the camera's vector GPU, running in the om-emu emulator with
 
 ## Research notes
 
-Notes and tools only; no firmware or builds are published. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III.
+A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III.
 
 ## Sources and record
 
@@ -439,5 +631,41 @@ Notes and tools only; no firmware or builds are published. Every claim is tagged
 - [Histogram](../sources/em5n.histogram.md)
 - [Failure patterns](../sources/em5n.failure-patterns.md)
 - [Handheld High Res Shot](../sources/em5n.hhhr.md)
+- [Lens communication](../sources/em5n.lens-communication.md)
+- [Shutter](../sources/em5n.shutter.md)
+- [Exposure and white balance](../sources/em5n.exposure.md)
+- [C++ shooting layer](../sources/em5n.cpp-shooting-layer.md)
+- [Still image back end](../sources/em5n.still-backend.md)
+- [Movie encoder stack](../sources/em5n.movie-stack.md)
+- [CPU1 and CPU2](../sources/em5n.cpu1-cpu2.md)
+- [Audio](../sources/em5n.audio.md)
+- [Maintenance layer](../sources/em5n.maintenance.md)
+- [Printing](../sources/em5n.printing.md)
+- [Firmware source lineage](../sources/em5n.lineage.md)
+- [Autofocus and tracking AF](../sources/em5n.autofocus.md)
+- [Face and eye detection](../sources/em5n.face-detect.md)
+- [Geotagging and the hot shoe](../sources/em5n.geotagging.md)
+- [Model training](../sources/em5n.model-training.md)
+- [Movie recording](../sources/em5n.movie.md)
+- [Network engine program](../sources/em5n.nn-engine-program.md)
+- [User shell commands](../sources/em5n.shell-commands.md)
+- [Subject detection research](../sources/em5n.subject-detection.md)
+- [Subject tracking](../sources/em5n.subject-tracking.md)
+- [Sync IS with Panasonic lenses](../sources/em5n.sync-is-panasonic.md)
+- [Playback and in-camera editing](../sources/em5n.playback.md)
+- [Settings and menus](../sources/em5n.settings-and-menus.md)
+- [ARM co-processor](../sources/em5n.arm-coprocessor.md)
+- [Caches and the access monitor](../sources/em5n.caches.md)
+- [Display and live-view frames](../sources/em5n.display.md)
+- [Flash and hot shoe](../sources/em5n.flash-strobe.md)
+- [Graphics pipeline](../sources/em5n.graphics-pipeline.md)
+- [Interrupts, timers and DMA](../sources/em5n.interrupts.md)
+- [Memory and storage controllers](../sources/em5n.memory-and-storage.md)
+- [Motion search unit](../sources/em5n.motion-unit.md)
+- [Sensor control link](../sources/em5n.sensor-link.md)
+- [Small body devices](../sources/em5n.small-devices.md)
+- [SoC overview](../sources/em5n.soc-overview.md)
+- [Image stabiliser](../sources/em5n.stabiliser.md)
+- [USB](../sources/em5n.usb.md)
 
-[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-29.

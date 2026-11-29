@@ -21,7 +21,7 @@ Read MN103 camera firmware in Ghidra, with the decompiler.
 
 ### OM-D E-M5 Mark III { #for-em5-iii }
 
-**For this camera:** A tool; it does not change the camera. Covers this camera for: 4 features, including MN103 disassembly and decompiler, Pointer-register calling convention and Firmware sections and register names.
+**For this camera:** A tool; it does not change the camera. Covers this camera for: 5 features, including MN103 disassembly and decompiler, Pointer-register calling convention and Firmware sections and register names.
 { .card-for }
 
 **Get it:** [Install and use](https://github.com/nsud-dev/ghidra-mn103/blob/main/README.md)
@@ -140,6 +140,18 @@ The import splits the main block into the boot part and sections 1 to 10, read f
 
 <div class="feature-card" markdown="1">
 
+**Lens record structure** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-lens-record-structure }
+
+A script builds the lens record structure from a field-map CSV and applies it to the lens record pointer and its getter. The CSV is not published; the field offsets are on the notes' lens communication page.
+
+[OM-D E-M5 Mark III](../cameras/em5-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **Import for other bodies** <span class="pill pill-released">Available</span>
 { .feature-head #feature-import-for-other-bodies }
 
@@ -167,4 +179,4 @@ Built and checked against E-M5 III 1.7 block 0, with the import steps also run o
 - [E-P7 Ghidra/REA profile](../sources/ep7.rea.md)
 - [Ghidra MN103 pointer-register compiler spec](../sources/gmn103.ptrregs.md)
 
-[Canonical record](../../records/projects/ghidra-mn103.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/projects/ghidra-mn103.yaml) · Substantively reviewed: 2026-11-29.

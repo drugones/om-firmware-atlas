@@ -7,12 +7,12 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/features/saved-settings-and-menu-rows.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/saved-settings-and-menu-rows.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/features/saved-settings-and-menu-rows.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: Written by the notes' author; CC BY 4.0 per the repo licence.
