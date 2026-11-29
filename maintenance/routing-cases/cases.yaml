@@ -62,3 +62,10 @@ cases:
     forbidden: [records/reference/, research/NOTES.md, agents/routes/reference/ep7.md]
     ordered: [[agents/routes/cameras/om3.md, agents/routes/reference/om3.md]]
     max_routing_tokens: 3000
+  - id: firmware-workbench-setup-v1
+    prompt: Set up the firmware research environment for the OM-5 Mark II and OM-3.
+    request: {job: firmware, camera: om5-ii}
+    required: [agents/roles/researcher.md, agents/workflows/firmware.md, agents/routes/cameras/om5-ii.md]
+    ordered: [[agents/start.md, agents/workflows/firmware.md]]
+    forbidden: [agents/routes/cameras/om5.md]
+    max_routing_tokens: 3000

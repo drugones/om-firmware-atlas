@@ -28,8 +28,10 @@ def home(ws, scope):
 def env(ws, scope):
     path = home(ws, scope)
     path.mkdir(parents=True, exist_ok=True)
-    return dict(os.environ, HOME=str(path), GORTEX_TELEMETRY='off', DO_NOT_TRACK='1', NO_COLOR='1',
-                XDG_CONFIG_HOME=str(path / '.config'), XDG_CACHE_HOME=str(path / '.cache'))
+    environment = dict(os.environ, HOME=str(path), GORTEX_TELEMETRY='off', DO_NOT_TRACK='1', NO_COLOR='1')
+    for name in ('XDG_CONFIG_HOME', 'XDG_CACHE_HOME', 'XDG_DATA_HOME', 'XDG_STATE_HOME', 'GORTEX_DAEMON_SOCKET'):
+        environment.pop(name, None)  # everything must resolve under this scope's HOME
+    return environment
 
 
 def gortex(ws, scope, *args, check=True, timeout=1800, **kwargs):
