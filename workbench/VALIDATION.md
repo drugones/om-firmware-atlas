@@ -112,6 +112,11 @@ the cache keeps it as the `firmware-graph` bundle. Gortex's inferred edges are n
 | **Fresh container** (`validation/fresh-container.sh restore em5-iii-1700`): stock `python:3.12` image, public clone of the Atlas branch, nothing mounted from the host but the proxy CA | clone + dependencies 9 s; setup 103 s (toolchain, restore 31 s, clone and index the camera's research repositories); first query under 1 s | **about 2 minutes** |
 | Fresh analysis instead (no cache), same body | analysis 751 s + export 341 s, here with three analyses competing for 4 cores | about 18 minutes |
 
+| **Fresh container, the next session's setup**: `setup --camera om5-ii --camera om3 --firmware-graph` | OM-5 Mark II and OM-3 restored (14-15 s each), plus E-M5 III and OM-5 which the firmware graph covers (13-14 s each); research bundle 53 s; firmware graph 26 s; toolchain and Gortex installs | **setup 225-263 s**; first workbench query under 1 s; first Gortex query 160 s (the daemon warms the restored 1.4 GB research graph on first use) |
+
+An earlier run of that scenario took 805 s: setup re-indexed both Gortex graphs it had just restored
+(548 s). It now leaves them to the daemon, which reconciles newer files itself.
+
 The restored container's export matched the saved one exactly: program SHA-256 `4097f577…f4be`, 47,250
 functions, 3,138,891 instructions, 234,582 calls. A restore checks every part's and the archive's SHA-256,
 then reopens the project read-only and compares its program SHA-256 and function count with the manifest.
