@@ -4,11 +4,11 @@
 
 Header, two example renderers and a GPU command-list decoder for writing c3d renderers in C.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/tools/c3d_vg/README.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/c3d_vg/README.md)**
 
 **Kind:** github file. **Locator:** tools/c3d_vg/README.md.
 
-**Revision / release:** `b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
 
 **Publication:** public. Written by the notes' author; docs CC BY 4.0, tools MIT per the repo licences.
 

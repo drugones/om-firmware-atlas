@@ -26,7 +26,7 @@ records:
     project_id: project.em5-iii-notes
     summary: A record over the bridge's capacity hung an E-M5 III until a battery pull.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/image-engine.md#submitting-a-job-safely-learned-on-the-camera
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/image-engine-technical.md#safe-submission
 - type: reference
   id: reference.hazard.unhandled-state-event
   title: Give added shooting states a handler for every event they can receive
@@ -51,7 +51,7 @@ records:
     summary: On the E-M5 III, release events without a handler in a ported Live ND state lost frames at 1/125 s;
       no-op handlers fixed it.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera-2026-11-12
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera
 - type: reference
   id: reference.hazard.arm-power-mid-shot
   title: Start or stop the ARM co-processor only between shots
@@ -77,7 +77,7 @@ records:
     summary: On the E-M5 III both a start in a shooting state and a stop in a shot hook reset the camera; start
       and stop at Idle were safe.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/reference/gotchas.md#wrong-beliefs-we-corrected
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/gotchas-technical.md#corrected-beliefs
 - type: reference
   id: reference.hazard.cpu-read-high-ram
   title: Keep CPU reads of image memory below 0xc0000000
@@ -101,7 +101,7 @@ records:
     project_id: project.em5-iii-notes
     summary: An E-M5 III build that read the 0xc4000000 block with the CPU rebooted.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/reference/gotchas.md#things-that-hung-reset-or-bricked-for-a-while-the-camera
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/gotchas-technical.md#memory-and-buffers
 - type: reference
   id: reference.hazard.card-file-names
   title: Write card files with 8.3 names from cached heap buffers
@@ -124,7 +124,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Early E-M5 III card logs came out empty until names were 8.3 and the buffer was cached heap memory.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/reference/gotchas.md#things-that-hung-reset-or-bricked-for-a-while-the-camera
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/gotchas-technical.md#cache-and-card-files
 - type: reference
   id: reference.hazard.task-hang-no-reset
   title: A hung task does not trigger the watchdog
@@ -153,4 +153,4 @@ records:
     project_id: project.em5-iii-notes
     summary: One E-M5 III test build hung without resetting and needed a battery pull.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#boot-order-and-why-hooks-need-a-guard

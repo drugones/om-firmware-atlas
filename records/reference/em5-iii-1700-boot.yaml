@@ -30,7 +30,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Patches placed with this base, such as the focus-stacking change, work on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/boot-and-sections.md#addresses
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#addresses
 - type: reference
   id: reference.em5-iii-1700.always-ready-range
   title: Always-ready range copied by the boot stub
@@ -61,7 +61,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Boot guards placed in this range fixed intermittent boot failures (10 of 10 boots).
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/boot-and-sections.md#sections-load-in-the-background
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#sections-load-in-the-background
 - type: reference
   id: reference.em5-iii-1700.section-ready-bits
   title: Section ready bits
@@ -92,7 +92,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Guards that test the bit before jumping into a later section boot reliably.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/boot-and-sections.md#sections-load-in-the-background
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#sections-load-in-the-background
 - type: reference
   id: reference.em5-iii-1700.section-ready-test
   title: Section ready test
@@ -118,7 +118,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the section loader.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/boot-and-sections.md#sections-load-in-the-background
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#sections-load-in-the-background
 - type: reference
   id: reference.em5-iii-1700.flash-write-guard
   title: Flash write guard
@@ -145,7 +145,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Allowed windows and the reset path read from the flash writer.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/recovery.md#flash-map-and-what-an-update-writes
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/recovery-technical.md#flash-map-and-what-an-update-writes
 - type: reference
   id: reference.em5-iii-1700.section-4-slack
   title: Section 4 slack
@@ -172,7 +172,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Used for test-build code since an early cave test; loads and runs on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/memory-map.md#spare-space-for-our-code
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-map.md#spare-space-for-our-code
 - type: reference
   id: reference.em5-iii-1700.after-section-10
   title: Space after section 10
@@ -203,7 +203,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Raising the section 10 end and running code here worked on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/memory-map.md#spare-space-for-our-code
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-map.md#spare-space-for-our-code
 - type: reference
   id: reference.em5-iii-1700.gap-before-section-1
   title: Gap before section 1
@@ -230,7 +230,7 @@ records:
     project_id: project.em5-iii-notes
     summary: All 0xFF in the image, not copied, no code references.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/boot-and-sections.md#sections-load-in-the-background
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/boot-and-sections.md#sections-load-in-the-background
 - type: reference
   id: reference.em5-iii-1700.focus-stacking-lens-check
   title: Focus stacking lens check
@@ -258,4 +258,4 @@ records:
     project_id: project.em5-iii-notes
     summary: With the branch replaced by two no-ops, focus stacking runs with lenses outside the stock list.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/patches/focus-stacking-any-lens.md#the-function
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/patches/focus-stacking-any-lens.md#the-function

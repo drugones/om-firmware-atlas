@@ -1,0 +1,418 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em5n.lineage
+  title: Firmware source lineage
+  summary: "Where the code in eleven bodies' main programs comes from, and how much each body shares with the E-M5 III, by matching functions across firmware."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/lineage.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/bodies/lineage.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.autofocus
+  title: Autofocus and tracking AF
+  summary: "How autofocus and tracking AF work in the firmware, with notes on the stock E-M5 III and newer bodies."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/autofocus.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/autofocus.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.face-detect
+  title: Face and eye detection
+  summary: "How the camera finds faces and eyes and how autofocus uses them, on the stock E-M5 III 1.7."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/face-detect.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/face-detect.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.geotagging
+  title: Geotagging and the hot shoe
+  summary: "Whether the hot shoe or Bluetooth can bring a GPS position into photos, and where the firmware writes the GPS tags."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/geotagging-and-hotshoe.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/geotagging-and-hotshoe.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.model-training
+  title: Model training
+  summary: "How the authors train the detection models that run on their own network engine program."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/model-training.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/model-training.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.movie
+  title: Movie recording
+  summary: "The 29:59 recording limit, movie sizes and bitrates, and how they compare with the OM-5."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/movie.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/movie.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.nn-engine-program
+  title: Network engine program
+  summary: "A program the authors wrote to run neural networks on the image engine, how it is laid out and how fast it runs."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/nn-engine-program.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/nn-engine-program.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.shell-commands
+  title: User shell commands
+  summary: "The hidden USR> debug console: how commands are dispatched and what the main command groups do."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/shell-commands.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/shell-commands.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.subject-detection
+  title: Subject detection research
+  summary: "How Olympus and OM System bodies find birds, animals and vehicles, and research into doing the same on the E-M5 III."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/subject-detection.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/subject-detection.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.subject-tracking
+  title: Subject tracking
+  summary: "How the firmware keeps focus on a detected subject from frame to frame."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/subject-tracking.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/subject-tracking.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.sync-is-panasonic
+  title: Sync IS with Panasonic lenses
+  summary: "Why lens and body stabilisers only work together with Olympus lenses, and where the firmware decides."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/sync-is-panasonic.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/sync-is-panasonic.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.playback
+  title: Playback and in-camera editing
+  summary: "How playback shows, zooms, edits and converts pictures and movies."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/playback.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/playback.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.settings-and-menus
+  title: Settings and menus
+  summary: "The numbered settings store, the setting registry and how menus are built from tables."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/settings-and-menus.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/settings-and-menus.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.arm-coprocessor
+  title: ARM co-processor
+  summary: "The ARM core and its Linux image: how it is loaded, powered and talked to."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/arm-coprocessor.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/arm-coprocessor.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.caches
+  title: Caches and the access monitor
+  summary: "The MN103 caches, cached and uncached views, write-back routines and the access monitor."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/caches.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/caches.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.display
+  title: Display and live-view frames
+  summary: "How menus and icons are drawn over live view and how frames reach the screen."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/display.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/display.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.flash-strobe
+  title: Flash and hot shoe
+  summary: "The clip-on flash, the hot shoe and the strobe control path in the firmware."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/flash.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/flash.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.graphics-pipeline
+  title: Graphics pipeline
+  summary: "A pixel's path from the camera software to the rear screen or EVF."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/graphics-pipeline.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/graphics-pipeline.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.interrupts
+  title: Interrupts, timers and DMA
+  summary: "How the main chip handles hardware events, keeps time and moves data without the CPU."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/interrupts-timers-dma.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/interrupts-timers-dma.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.memory-and-storage
+  title: Memory and storage controllers
+  summary: "The flash and DRAM controllers, NAND reads and bad-block handling."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-and-storage.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/memory-and-storage.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.motion-unit
+  title: Motion search unit
+  summary: "The processor block that measures movement between live-view frames, and who uses it."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/motion-unit.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/motion-unit.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.sensor-link
+  title: Sensor control link
+  summary: "How the main chip sets up the image sensor and receives its frames."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-link.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/sensor-link.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.small-devices
+  title: Small body devices
+  summary: "The eye sensor, touch panel, charger and other small chips around the main processor."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/small-devices.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/small-devices.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.soc-overview
+  title: SoC overview
+  summary: "The main chip shared by the family: its processors, how they talk and how bodies differ."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/soc-overview.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/soc-overview.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.stabiliser
+  title: Image stabiliser
+  summary: "The in-body stabiliser, its own processor and the messages the main program sends it."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/stabiliser.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/stabiliser.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.usb
+  title: USB
+  summary: "The USB hardware and the devices the camera can appear as on a computer."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/usb.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/usb.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."

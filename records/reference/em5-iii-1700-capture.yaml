@@ -31,7 +31,7 @@ records:
     project_id: project.em5-iii-notes
     summary: OM-5 jobs 11 and 12 submitted this way run on the E-M5 III and give correct results.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/image-engine.md#submitting-a-job-safely-learned-on-the-camera
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/image-engine-technical.md#safe-submission
 - type: reference
   id: reference.em5-iii-1700.engine-setter-table
   title: Image-engine job setter table
@@ -60,7 +60,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Patching in the OM-5 job 12 setter made job 12 give verified output on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/image-engine.md#the-parameter-window-at-0x9d000000
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/image-engine-technical.md#the-parameter-window-at-0x9d000000
 - type: reference
   id: reference.em5-iii-1700.sensor-request
   title: Sensor mode request sender
@@ -89,7 +89,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Changing the request made burst frames follow the set shutter time (125 ms apart at 1/8 s).
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/hardware/sensor.md#sensor-mode-requests
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/sensor-technical.md#sensor-mode-requests
 - type: reference
   id: reference.em5-iii-1700.state-table
   title: Shooting state table
@@ -118,7 +118,7 @@ records:
     project_id: project.em5-iii-notes
     summary: A relocated table with extra states runs on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/shooting-sequencer.md#the-state-table
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/shooting-sequencer.md#the-state-table
 - type: reference
   id: reference.em5-iii-1700.state-dispatcher
   title: Shooting-state event dispatcher
@@ -146,7 +146,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Live sequencer traces over the debug shell showed the history dump on unhandled events.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera-2026-11-12
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera
 - type: reference
   id: reference.em5-iii-1700.state-noop-handler
   title: No-op state event handler
@@ -170,7 +170,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Release events routed here stopped frame loss in fast Live ND series.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera-2026-11-12
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/live-nd-port-layers.md#join-points-found-on-the-camera
 - type: reference
   id: reference.em5-iii-1700.debug-wifi-start
   title: Start the debug Wi-Fi network
@@ -199,7 +199,7 @@ records:
     project_id: project.em5-iii-notes
     summary: A card file on stock E-M5 III 1.7 started the network and the shell answered on port 23.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/wifi-debug-shell.md#how-it-works-e-m5-iii-17
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/wifi-debug-shell-technical.md#start-up-from-the-card-file
 - type: reference
   id: reference.em5-iii-1700.user-shell-table
   title: User shell command table
@@ -227,7 +227,7 @@ records:
     project_id: project.em5-iii-notes
     summary: help over the debug shell listed exactly these 58 commands.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/wifi-debug-shell.md#first-camera-test-2026-11-12-shell-works
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/wifi-debug-shell-technical.md#first-camera-test
 - type: reference
   id: reference.em5-iii-1700.simulated-key
   title: Simulated key press
@@ -251,4 +251,4 @@ records:
     project_id: project.em5-iii-notes
     summary: Path from the shell command to the key image read from the code.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/wifi-debug-shell.md#simulated-button-presses
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/wifi-debug-shell-technical.md#simulated-button-presses

@@ -1,0 +1,80 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.arm-console-loop
+  title: ARM console input loop
+  summary: Console input loop for the ARM console commands.
+  source_refs:
+  - source.em5n.arm-coprocessor
+  topics:
+  - tooling
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x600570bd'
+  note: 'From the address reference of the notes'' ARM co-processor: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.arm-coprocessor
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/arm-coprocessor-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.shell-executor
+  title: User shell executor
+  summary: Runs a user shell command line.
+  source_refs:
+  - source.em5n.shell-commands
+  topics:
+  - tooling
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6019c8d8'
+  note: 'From the address reference of the notes'' User shell commands: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.shell-commands
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/shell-commands-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.wifi-shell-handler
+  title: Wi-Fi shell command handler
+  summary: Command handler of the Wi-Fi debug shell.
+  source_refs:
+  - source.em5n.wifi-shell
+  topics:
+  - tooling
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6122ec89'
+  note: 'From the address reference of the notes'' Wi-Fi debug shell: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.wifi-shell
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/wifi-debug-shell-technical.md#address-reference

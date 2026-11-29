@@ -1,0 +1,418 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.menu-tab-descriptors
+  title: Menu tab descriptors
+  summary: Per-tab descriptors of the menus.
+  source_refs:
+  - source.em5n.settings-and-menus
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x610938b0'
+  note: 'From the address reference of the notes'' Settings and menus: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.settings-and-menus
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/settings-and-menus.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.menu-option-descriptors
+  title: Menu option descriptors
+  summary: Option descriptors of the menus, 36 bytes each.
+  source_refs:
+  - source.em5n.settings-and-menus
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x610d02b8'
+  note: 'From the address reference of the notes'' Settings and menus: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.settings-and-menus
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/settings-and-menus.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.play-load-prim
+  title: play_load_prim_exec
+  summary: Playback load of the main image (load kind 0).
+  source_refs:
+  - source.em5n.playback
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x612b90c1'
+  note: 'From the address reference of the notes'' Playback and in-camera editing: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.playback
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/playback-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.play-load-thumb
+  title: play_load_thumb_exec
+  summary: Playback load of a thumbnail.
+  source_refs:
+  - source.em5n.playback
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x612b8e01'
+  note: 'From the address reference of the notes'' Playback and in-camera editing: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.playback
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/playback-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.play-load-header
+  title: play_load_header_exec
+  summary: Playback load of a file header.
+  source_refs:
+  - source.em5n.playback
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x612b8815'
+  note: 'From the address reference of the notes'' Playback and in-camera editing: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.playback
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/playback-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.play-load-kinds
+  title: Playback load kind table
+  summary: Table of playback load kinds.
+  source_refs:
+  - source.em5n.playback
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x613b443c'
+  note: 'From the address reference of the notes'' Playback and in-camera editing: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.playback
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/playback-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.disp-request-switch
+  title: DISP request switch
+  summary: Switch over display requests.
+  source_refs:
+  - source.em5n.display
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6017f904'
+  note: From the address reference of the notes' Display and live-view frames page. Block0 runtime address, base
+    0x60021020.
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.display
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/display.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.set-through-addr
+  title: display_vscdrv_update_set_through_addr
+  summary: Points the display controller's image layer at a frame.
+  source_refs:
+  - source.em5n.display
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60194e50'
+  note: From the address reference of the notes' Display and live-view frames page. Block0 runtime address, base
+    0x60021020.
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.display
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/display.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.histogram-start
+  title: Disp_Start_Histogram_Calculation
+  summary: Starts the display histogram calculation.
+  source_refs:
+  - source.em5n.display
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x608dc23b'
+  note: From the address reference of the notes' Display and live-view frames page. Block0 runtime address, base
+    0x60021020.
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.display
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/display.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.update-through-image
+  title: display_update_through_image
+  summary: Display update of the live-view (through) image.
+  source_refs:
+  - source.em5n.graphics-pipeline
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x601907cb'
+  note: 'From the address reference of the notes'' Graphics pipeline: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.graphics-pipeline
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/graphics-pipeline.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.egl-setup
+  title: EGL set-up
+  summary: EGL set-up for the c3d GPU.
+  source_refs:
+  - source.em5n.graphics-pipeline
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60c26187'
+  note: 'From the address reference of the notes'' Graphics pipeline: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.graphics-pipeline
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/graphics-pipeline.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.egl-swap-buffers
+  title: eglSwapBuffers
+  summary: EGL buffer swap.
+  source_refs:
+  - source.em5n.graphics-pipeline
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6119e454'
+  note: 'From the address reference of the notes'' Graphics pipeline: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.graphics-pipeline
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/graphics-pipeline.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.gpi-init-platform
+  title: GPIInitPlatform
+  summary: Initialises the GUI layers and fills their pointer tables.
+  source_refs:
+  - source.em5n.osd-drawing
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60c93eee'
+  note: 'From the address reference of the notes'' Drawing on the GUI layers: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.osd-drawing
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/osd-drawing.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.gpi-set-osd-order
+  title: GPISetOsdOrder
+  summary: Sets the stacking order of the GUI layers.
+  source_refs:
+  - source.em5n.osd-drawing
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60c95b1b'
+  note: 'From the address reference of the notes'' Drawing on the GUI layers: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.osd-drawing
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/osd-drawing.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.gpi-set-palette
+  title: GPISetPalette
+  summary: Sets a GUI layer palette.
+  source_refs:
+  - source.em5n.osd-drawing
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60c94f90'
+  note: 'From the address reference of the notes'' Drawing on the GUI layers: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.osd-drawing
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/osd-drawing.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.gc-create
+  title: GcCreate
+  summary: Creates a gc drawing context.
+  source_refs:
+  - source.em5n.osd-drawing
+  topics:
+  - display
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60c92194'
+  note: 'From the address reference of the notes'' Drawing on the GUI layers: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.osd-drawing
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/osd-drawing.md#address-reference

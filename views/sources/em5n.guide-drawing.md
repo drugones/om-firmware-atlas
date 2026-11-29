@@ -4,11 +4,11 @@
 
 The GUI layers, the 2D draw engine, and the OpenVG vector GPU (c3d) used by the colour-wheel editors.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/drawing-to-the-screen.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/drawing-to-the-screen.md)**
 
 **Kind:** github file. **Locator:** docs/guides/drawing-to-the-screen.md.
 
-**Revision / release:** `b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
 
 **Publication:** public. Attributed synthesis of upstream documentation.
 

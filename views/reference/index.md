@@ -136,39 +136,134 @@ Hardware and layout facts per stock firmware build.
 | Name | Address | Category | Status |
 |---|---|---|---|
 | [Main CPU base](em5-iii-1700.main-cpu-base.md) | `0x60021020` | layout | Camera-confirmed |
+| [Boot main stub](em5-iii-1700.boot-main-stub.md) | `0x600210f9` | function | Single source |
+| [NAND logical to physical page](em5-iii-1700.nand-page-map.md) | `0x600217a9` | function | Single source |
+| [NAND read pages](em5-iii-1700.nand-read-pages.md) | `0x600218c1` | function | Single source |
+| [NAND read blocks](em5-iii-1700.nand-read-blocks.md) | `0x60021ada` | function | Single source |
+| [NAND init](em5-iii-1700.nand-init.md) | `0x6002209e` | function | Single source |
+| [Boot copy routine](em5-iii-1700.boot-copy-routine.md) | `0x60022180` | function | Single source |
+| [Watchdog set](em5-iii-1700.watchdog-set.md) | `0x600226e1` | function | Single source |
 | [Hardware tick counter](em5-iii-1700.tick-counter.md) | `0x60022e5c` | function | Camera-confirmed |
+| [malloc](em5-iii-1700.malloc.md) | `0x600232c5` | function | Single source |
+| [Section table](em5-iii-1700.section-table.md) | `0x600272a4` | table | Single source |
 | [Always-ready range copied by the boot stub](em5-iii-1700.always-ready-range.md) | `0x60030000` | layout | Camera-confirmed |
 | [Current task id](em5-iii-1700.task-id.md) | `0x600317b4` | function | Single source |
 | [Sleep (milliseconds)](em5-iii-1700.sleep-ms.md) | `0x60036eeb` | function | Single source |
 | [Interrupt-context test](em5-iii-1700.in-interrupt.md) | `0x600386ae` | function | Single source |
+| [Interrupt level handler table](em5-iii-1700.interrupt-level-table.md) | `0x6003c354` | table | Single source |
+| [CPU1 static task table](em5-iii-1700.cpu1-task-table.md) | `0x6003c460` | table | Single source |
+| [CPU2 static task table](em5-iii-1700.cpu2-task-table.md) | `0x6003d544` | table | Single source |
+| [Start-up stage 0](em5-iii-1700.startup-stage-0.md) | `0x60045103` | function | Single source |
+| [Start-up stage 1](em5-iii-1700.startup-stage-1.md) | `0x60045841` | function | Single source |
 | [Section ready test](em5-iii-1700.section-ready-test.md) | `0x60045d92` | function | Single source |
+| [Section loader switch](em5-iii-1700.section-loader-switch.md) | `0x60045dc5` | function | Single source |
+| [Section loader](em5-iii-1700.section-loader.md) | `0x60045e2e` | function | Single source |
 | [Take a lock with timeout](em5-iii-1700.lock-take.md) | `0x60051679` | function | Single source |
+| [Give a lock back](em5-iii-1700.lock-give.md) | `0x6005174e` | function | Single source |
+| [Sleep (d0 milliseconds)](em5-iii-1700.sleep-d0-ms.md) | `0x60051a24` | function | Single source |
+| [Create a task](em5-iii-1700.task-create.md) | `0x60051d55` | function | Single source |
+| [CPU0 interrupt controller set-up](em5-iii-1700.cpu0-interrupt-setup.md) | `0x6005210b` | function | Single source |
+| [CPUCONN post](em5-iii-1700.cpuconn-post.md) | `0x60053d86` | function | Single source |
+| [CPU0 inter-core handler](em5-iii-1700.cpu0-intercore-handler.md) | `0x60053f11` | function | Single source |
+| [ARM console input loop](em5-iii-1700.arm-console-loop.md) | `0x600570bd` | function | Single source |
+| [sys_callrequest](em5-iii-1700.sys-callrequest.md) | `0x6005730b` | function | Single source |
+| [CPUCALL call service](em5-iii-1700.cpucall-service.md) | `0x600576e2` | function | Single source |
+| [ARM image loader](em5-iii-1700.arm-image-loader.md) | `0x60058c3c` | function | Single source |
 | [Convert an address for the image engine](em5-iii-1700.engine-address.md) | `0x600590c9` | function | Single source |
+| [ARM power manager call](em5-iii-1700.ca9-power-call.md) | `0x6005978d` | function | Single source |
 | [Settings store save](em5-iii-1700.settings-save.md) | `0x6005aaaf` | function | Single source |
+| [Property getter](em5-iii-1700.property-getter.md) | `0x6005ce6b` | function | Single source |
+| [Fatal error](em5-iii-1700.fatal-error.md) | `0x6005f9c9` | function | Single source |
+| [Write back and invalidate the data cache](em5-iii-1700.dcache-flush.md) | `0x600644ae` | function | Single source |
+| [Image address range check](em5-iii-1700.image-range-check.md) | `0x60064634` | function | Single source |
 | [Enter a critical section](em5-iii-1700.critical-enter.md) | `0x60069e11` | function | Single source |
+| [Leave a critical section](em5-iii-1700.critical-leave.md) | `0x60069e5a` | function | Single source |
+| [NMI handler](em5-iii-1700.nmi-handler.md) | `0x60069f5a` | function | Single source |
 | [Create a timer](em5-iii-1700.timer-create.md) | `0x6006be97` | function | Camera-confirmed |
+| [Serial driver init](em5-iii-1700.serial-driver-init.md) | `0x6006e7aa` | function | Single source |
 | [Flash write guard](em5-iii-1700.flash-write-guard.md) | `0x600c4680` | function | Single source |
 | [Gap before section 1](em5-iii-1700.gap-before-section-1.md) | `0x600d0800` | free space | Single source |
+| [Shutter shell lsnc start](em5-iii-1700.lsnc-start.md) | `0x600e7a11` | function | Single source |
+| [Stabiliser reply handler](em5-iii-1700.stabiliser-reply.md) | `0x601146f2` | function | Single source |
+| [Stabiliser command submit](em5-iii-1700.stabiliser-submit.md) | `0x60116bc5` | function | Single source |
+| [Key state](em5-iii-1700.key-state.md) | `0x60120227` | function | Single source |
 | [Simulated key press](em5-iii-1700.simulated-key.md) | `0x60120327` | function | Single source |
+| [Sensor packet sender](em5-iii-1700.sensor-packet-send.md) | `0x60148165` | function | Single source |
+| [Sensor set-up loader](em5-iii-1700.sensor-setup-loader.md) | `0x6015a42a` | function | Single source |
+| [STB_SEQ task entry](em5-iii-1700.stb-seq-task.md) | `0x6017dfc3` | function | Single source |
+| [STBD_POST](em5-iii-1700.stbd-post.md) | `0x6017ebda` | function | Single source |
+| [DISP request switch](em5-iii-1700.disp-request-switch.md) | `0x6017f904` | function | Single source |
+| [display_update_through_image](em5-iii-1700.update-through-image.md) | `0x601907cb` | function | Single source |
+| [display_vscdrv_update_set_through_addr](em5-iii-1700.set-through-addr.md) | `0x60194e50` | function | Single source |
+| [touchpanel_main](em5-iii-1700.touchpanel-main.md) | `0x60197536` | function | Single source |
+| [Touch event read](em5-iii-1700.touch-event-read.md) | `0x60198ed2` | function | Single source |
+| [FastEndCb](em5-iii-1700.fast-end-cb.md) | `0x6019c68c` | function | Single source |
+| [User shell executor](em5-iii-1700.shell-executor.md) | `0x6019c8d8` | function | Single source |
+| [Firmware update service start](em5-iii-1700.firmup-srv-start.md) | `0x6019de8a` | function | Single source |
+| [Stabiliser packet table](em5-iii-1700.stabiliser-packet-table.md) | `0x601b6598` | table | Single source |
 | [User shell command table](em5-iii-1700.user-shell-table.md) | `0x601fbe38` | table | Camera-confirmed |
 | [Sensor mode request sender](em5-iii-1700.sensor-request.md) | `0x601fce30` | function | Camera-confirmed |
+| [Lens-type check](em5-iii-1700.lens-type-check.md) | `0x60206a03` | function | Single source |
+| [Panasonic lens status check](em5-iii-1700.panasonic-lens-status.md) | `0x6020d094` | function | Single source |
+| [Lens serial block open](em5-iii-1700.lens-serial-open.md) | `0x6021c34c` | function | Single source |
+| [disp shell command table](em5-iii-1700.disp-command-table.md) | `0x60253784` | table | Single source |
+| [Display controller register name table](em5-iii-1700.vsc-register-names.md) | `0x60253888` | table | Single source |
 | [Image-engine job setter table](em5-iii-1700.engine-setter-table.md) | `0x60257b88` | table | Camera-confirmed |
+| [eglGetProcAddress table](em5-iii-1700.egl-proc-table.md) | `0x6028c1d4` | table | Single source |
 | [Shooting-state event dispatcher](em5-iii-1700.state-dispatcher.md) | `0x602a0f90` | function | Camera-confirmed |
+| [seq_set_next_state](em5-iii-1700.seq-set-next-state.md) | `0x602a1341` | function | Single source |
 | [No-op state event handler](em5-iii-1700.state-noop-handler.md) | `0x602a14bb` | function | Camera-confirmed |
+| [Standby take handler](em5-iii-1700.standby-take-handler.md) | `0x602b255f` | function | Single source |
+| [StlTake](em5-iii-1700.stl-take.md) | `0x602b34c6` | function | Single source |
+| [Picture mode loader](em5-iii-1700.picture-mode-loader.md) | `0x602bccd3` | function | Single source |
 | [Setting getter](em5-iii-1700.setting-getter.md) | `0x602e69f9` | function | Single source |
 | [Menu setting getter](em5-iii-1700.menu-setting-getter.md) | `0x602e6a02` | hook site | Camera-confirmed |
+| [Setting lookup](em5-iii-1700.setting-lookup.md) | `0x602e6b2a` | function | Single source |
 | [Submit an image-engine job](em5-iii-1700.engine-job-submit.md) | `0x603185eb` | function | Camera-confirmed |
+| [Raw size set-up](em5-iii-1700.raw-size-setup.md) | `0x60318eed` | function | Single source |
+| [MVR request send](em5-iii-1700.mvr-request-send.md) | `0x60320515` | function | Single source |
+| [MVR_ENC task](em5-iii-1700.mvr-enc-task.md) | `0x60344f67` | function | Single source |
+| [MVR_MAIN task](em5-iii-1700.mvr-main-task.md) | `0x6034804e` | function | Single source |
+| [WB_MOV task entry](em5-iii-1700.wb-mov-task.md) | `0x60352daf` | function | Single source |
+| [Movie recording size switch](em5-iii-1700.movie-size-switch.md) | `0x603ecf4b` | function | Single source |
+| [AVM_FILE_MAIN task](em5-iii-1700.avm-file-main-task.md) | `0x603f1fa5` | function | Single source |
+| [TAKE_EXPOSE task entry](em5-iii-1700.take-expose-task.md) | `0x60442be9` | function | Single source |
 | [Shooting state table](em5-iii-1700.state-table.md) | `0x6044f9e4` | table | Camera-confirmed |
+| [COLOR table](em5-iii-1700.color-table.md) | `0x605229cc` | table | Single source |
+| [Movie bitrate rows](em5-iii-1700.movie-bitrate-rows.md) | `0x6053da84` | table | Single source |
+| [Frame pool table](em5-iii-1700.frame-pool-table.md) | `0x6053e158` | table | Single source |
 | [Section 3 slack](em5-iii-1700.section-3-slack.md) | `0x605d4000` | free space | Camera-confirmed |
 | [fopen (card file)](em5-iii-1700.fopen.md) | `0x60631f63` | function | Single source |
 | [fclose (card file)](em5-iii-1700.fclose.md) | `0x60631f6c` | function | Single source |
 | [fwrite (card file)](em5-iii-1700.fwrite.md) | `0x60631fe8` | function | Camera-confirmed |
 | [fread (card file)](em5-iii-1700.fread.md) | `0x606320f2` | function | Camera-confirmed |
+| [ftell (card file)](em5-iii-1700.ftell.md) | `0x60632180` | function | Single source |
+| [fseek (card file)](em5-iii-1700.fseek.md) | `0x606321ea` | function | Single source |
 | [Focus stacking lens check](em5-iii-1700.focus-stacking-lens-check.md) | `0x6065e5d6` | function | Camera-confirmed |
+| [Audio codec bus sender](em5-iii-1700.audio-codec-bus-send.md) | `0x60794674` | function | Single source |
 | [Section 4 slack](em5-iii-1700.section-4-slack.md) | `0x6079d800` | free space | Camera-confirmed |
+| [Audio converter interrupt handler](em5-iii-1700.audio-converter-irq.md) | `0x607bb643` | function | Single source |
+| [Disp_Start_Histogram_Calculation](em5-iii-1700.histogram-start.md) | `0x608dc23b` | function | Single source |
+| [start_usb_firmup](em5-iii-1700.usb-firmup-start.md) | `0x609ee601` | function | Single source |
+| [EGL set-up](em5-iii-1700.egl-setup.md) | `0x60c26187` | function | Single source |
+| [GcCreate](em5-iii-1700.gc-create.md) | `0x60c92194` | function | Single source |
 | [GUI string lookup](em5-iii-1700.menu-string-lookup.md) | `0x60c9350c` | hook site | Camera-confirmed |
+| [GPIInitPlatform](em5-iii-1700.gpi-init-platform.md) | `0x60c93eee` | function | Single source |
+| [GPISetPalette](em5-iii-1700.gpi-set-palette.md) | `0x60c94f90` | function | Single source |
 | [Show the drawn GUI layers (gpiUpdateDisplay)](em5-iii-1700.gpi-update-display.md) | `0x60c9588b` | function | Single source |
+| [GPISetOsdOrder](em5-iii-1700.gpi-set-osd-order.md) | `0x60c95b1b` | function | Single source |
+| [c3d_exe command table](em5-iii-1700.c3d-exe-commands.md) | `0x60e55ab8` | table | Single source |
+| [Menu tab descriptors](em5-iii-1700.menu-tab-descriptors.md) | `0x610938b0` | table | Single source |
+| [Menu option descriptors](em5-iii-1700.menu-option-descriptors.md) | `0x610d02b8` | table | Single source |
+| [eglSwapBuffers](em5-iii-1700.egl-swap-buffers.md) | `0x6119e454` | function | Single source |
+| [Discard a cache range](em5-iii-1700.cache-discard-range.md) | `0x61206803` | function | Single source |
 | [Start the debug Wi-Fi network](em5-iii-1700.debug-wifi-start.md) | `0x6122e9f6` | function | Camera-confirmed |
+| [Wi-Fi shell command handler](em5-iii-1700.wifi-shell-handler.md) | `0x6122ec89` | function | Single source |
+| [USB PID selection](em5-iii-1700.usb-pid-select.md) | `0x6129ece5` | function | Single source |
+| [play_load_header_exec](em5-iii-1700.play-load-header.md) | `0x612b8815` | function | Single source |
+| [play_load_thumb_exec](em5-iii-1700.play-load-thumb.md) | `0x612b8e01` | function | Single source |
+| [play_load_prim_exec](em5-iii-1700.play-load-prim.md) | `0x612b90c1` | function | Single source |
+| [Playback load kind table](em5-iii-1700.play-load-kinds.md) | `0x613b443c` | table | Single source |
 | [Space after section 10](em5-iii-1700.after-section-10.md) | `0x61478000` | free space | Camera-confirmed |
 | [User settings image (store 50)](em5-iii-1700.settings-image.md) | `0x623d1000` | data | Camera-confirmed |
 | [Section ready bits](em5-iii-1700.section-ready-bits.md) | `0xa26565c0` | data | Camera-confirmed |

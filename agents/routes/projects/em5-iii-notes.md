@@ -2,16 +2,18 @@
 
 # Oly Firmware Notes and Mods (E-M5 Mark III)
 
-Tagged technical notes on E-M5 III 1.7 firmware and hardware, with OM-5 donor feature ports.
+A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods can be made.
 
-[Contribution home](https://github.com/nsud-dev/olympus-firmware-notes/issues). Notes and tools only; no firmware or builds are published. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III.
+[Contribution home](https://github.com/nsud-dev/olympus-firmware-notes/issues). A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code] or [inferred]. Camera results come from one E-M5 III.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 15,979 | ~3,995 |
+| [em5-iii-notes.yaml](../../../records/projects/em5-iii-notes.yaml) | Project scope, related work and contribution destination | 22,124 | ~5,531 |
 | [em5-iii-notes-drawing.yaml](../../../records/sources/em5-iii-notes-drawing.yaml) | Find the relevant source/observation ID; use bounded reads | 5,294 | ~1,324 |
 | [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 7,375 | ~1,844 |
-| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 21,538 | ~5,385 |
+| [em5-iii-notes-research.yaml](../../../records/sources/em5-iii-notes-research.yaml) | Find the relevant source/observation ID; use bounded reads | 18,288 | ~4,572 |
+| [em5-iii-notes-systems.yaml](../../../records/sources/em5-iii-notes-systems.yaml) | Find the relevant source/observation ID; use bounded reads | 7,262 | ~1,816 |
+| [em5-iii-notes.yaml](../../../records/sources/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 21,558 | ~5,390 |
 | [em5-iii-emulator-drawing.yaml](../../../records/evidence/em5-iii-emulator-drawing.yaml) | Find the relevant source/observation ID; use bounded reads | 4,810 | ~1,203 |
 | [em5-iii-notes.yaml](../../../records/evidence/em5-iii-notes.yaml) | Find the relevant source/observation ID; use bounded reads | 7,265 | ~1,817 |
 | [em5-iii-profile-editor.yaml](../../../records/evidence/em5-iii-profile-editor.yaml) | Find the relevant source/observation ID; use bounded reads | 1,673 | ~419 |

@@ -1,0 +1,162 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em5n.lens-communication
+  title: Lens communication
+  summary: "How the body talks to a Micro Four Thirds lens: identification, focus, aperture and power zoom commands, read from the firmware."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/lens-communication.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/lens-communication.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.shutter
+  title: Shutter
+  summary: The mechanical shutter driver (mec), how a photo uses it, and where the shutter count is kept.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/shutter.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/shutter.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.exposure
+  title: Exposure and white balance
+  summary: Where the camera meters, picks shutter speed, ISO and aperture, and sets white balance; read from the firmware, with the OM-5 II program compared.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/exposure.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.cpp-shooting-layer
+  title: C++ shooting layer
+  summary: The model-generated C++ layer that turns button presses into shooting actions, and how it hands work to the shooting sequencer.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/cpp-shooting-layer.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/cpp-shooting-layer.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.still-backend
+  title: Still image back end
+  summary: "What happens after the shutter closes: development, JPEG and raw files, EXIF, and folder and file naming on the card."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/still-backend.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/still-backend.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.movie-stack
+  title: Movie encoder stack
+  summary: "How live frames become an H.264 movie file: which core does what, how settings are chosen, and how the file is written, with the OM-5 II program compared."
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/movie-stack.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.cpu1-cpu2
+  title: CPU1 and CPU2
+  summary: What the second and third control cores do, their memory, how they start and how they hand work to each other.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/cpu1-cpu2.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/cpu1-cpu2.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.audio
+  title: Audio
+  summary: Sound recording for movies and voice memos, and playback of beeps, shutter sounds and music.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/audio.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/hardware/audio.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.maintenance
+  title: Maintenance layer
+  summary: The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/maintenance.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/firmware/maintenance.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
+- type: source
+  id: source.em5n.printing
+  title: Printing
+  summary: Direct printing over USB and print orders saved on the card, with the OM-5 and OM-5 II programs compared.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-11-29'
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/printing.md
+  source_kind: github-file
+  upstream_repo: nsud-dev/olympus-firmware-notes
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
+  locator: docs/features/printing.md
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
+  publication: public
+  reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."

@@ -23,7 +23,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.main-cpu
   title: Main CPU, OM-5 1.2
@@ -47,7 +47,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.arm-coprocessor
   title: ARM co-processor, OM-5 1.2
@@ -71,7 +71,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.memory-class
   title: Image memory class, OM-5 1.2
@@ -95,7 +95,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.container-magic
   title: Update file magic, OM-5 1.2
@@ -119,7 +119,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.firmware-blocks
   title: Firmware blocks, OM-5 1.2
@@ -143,7 +143,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.main-compression
   title: Main program compression, OM-5 1.2
@@ -167,7 +167,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.wifi-chip
   title: Wi-Fi chip, OM-5 1.2
@@ -191,7 +191,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Recorded in the body comparison for OM-5 1.2.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/bodies/comparison.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/comparison.md
 - type: reference
   id: reference.om5-1200.native-nd
   title: Live ND in stock OM-5 1.2
@@ -221,7 +221,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/live-nd.md#how-olympus-does-it-om-5-12-our-donor
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-nd-technical.md#how-olympus-does-it-om-5-12-our-donor
 - type: reference
   id: reference.om5-1200.native-live-gnd
   title: Live GND in stock OM-5 1.2
@@ -251,7 +251,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/live-gnd.md#who-has-it
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/live-gnd-technical.md#who-has-it
 - type: reference
   id: reference.om5-1200.native-hhhr
   title: Handheld High Res Shot in stock OM-5 1.2
@@ -281,7 +281,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/hhhr.md#how-the-om-5-does-it-om-5-12-our-donor
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/hhhr-technical.md#on-the-om-5
 - type: reference
   id: reference.om5-1200.native-starry-sky-af
   title: Starry Sky AF in stock OM-5 1.2
@@ -310,7 +310,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/starry-sky-af.md#what-the-feature-is
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/starry-sky-af-technical.md#feature-on-newer-bodies
 - type: reference
   id: reference.om5-1200.native-subject-detect
   title: AI subject detection AF in stock OM-5 1.2
@@ -340,7 +340,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/af-detect.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/af-detect.md
 - type: reference
   id: reference.om5-1200.native-uvc-webcam
   title: USB webcam (UVC) in stock OM-5 1.2
@@ -369,4 +369,4 @@ records:
     project_id: project.em5-iii-notes
     summary: Listed in the body comparison table.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbefbd4c44894ca134cdb06c6cd1cd1bbfaa22/docs/features/webcam.md
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/webcam-technical.md

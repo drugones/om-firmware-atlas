@@ -29,4 +29,4 @@ records:
     project_id: project.em5-iii-notes
     summary: A 12-frame moving box on layer 2 ran with this call in om-emu.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/c6eaab8f0eaaa21ca2a1af0f4990b79c5b1ddd7a/docs/hardware/osd-drawing.md#3-the-draw-calls
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/osd-drawing.md#the-draw-calls

@@ -3,7 +3,7 @@ records:
 - type: project
   id: project.em5-iii-notes
   title: Oly Firmware Notes and Mods (E-M5 Mark III)
-  summary: Tagged technical notes on E-M5 III 1.7 firmware and hardware, with OM-5 donor feature ports.
+  summary: A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods can be made.
   source_refs:
   - source.em5n.readme
   - source.em5n.overview
@@ -28,12 +28,48 @@ records:
   - source.em5n.histogram
   - source.em5n.failure-patterns
   - source.em5n.hhhr
+  - source.em5n.lens-communication
+  - source.em5n.shutter
+  - source.em5n.exposure
+  - source.em5n.cpp-shooting-layer
+  - source.em5n.still-backend
+  - source.em5n.movie-stack
+  - source.em5n.cpu1-cpu2
+  - source.em5n.audio
+  - source.em5n.maintenance
+  - source.em5n.printing
+  - source.em5n.lineage
+  - source.em5n.autofocus
+  - source.em5n.face-detect
+  - source.em5n.geotagging
+  - source.em5n.model-training
+  - source.em5n.movie
+  - source.em5n.nn-engine-program
+  - source.em5n.shell-commands
+  - source.em5n.subject-detection
+  - source.em5n.subject-tracking
+  - source.em5n.sync-is-panasonic
+  - source.em5n.playback
+  - source.em5n.settings-and-menus
+  - source.em5n.arm-coprocessor
+  - source.em5n.caches
+  - source.em5n.display
+  - source.em5n.flash-strobe
+  - source.em5n.graphics-pipeline
+  - source.em5n.interrupts
+  - source.em5n.memory-and-storage
+  - source.em5n.motion-unit
+  - source.em5n.sensor-link
+  - source.em5n.small-devices
+  - source.em5n.soc-overview
+  - source.em5n.stabiliser
+  - source.em5n.usb
   topics:
   - platform
   - patching
   - tooling
   - capture
-  last_reviewed: '2026-11-24'
+  last_reviewed: '2026-11-29'
   url: https://github.com/nsud-dev/olympus-firmware-notes
   kind: research
   camera_ids:
@@ -41,7 +77,7 @@ records:
   - camera.om5
   - camera.om5-ii
   contribution_home: https://github.com/nsud-dev/olympus-firmware-notes/issues
-  status_summary: Notes and tools only; no firmware or builds are published. Every claim is tagged [camera], [code]
+  status_summary: A research wiki with advice on mods. It ships no mods, builds, firmware or decompiled code. Every claim is tagged [camera], [code]
     or [inferred]. Camera results come from one E-M5 III.
   related_projects:
   - project.ghidra-mn103
@@ -51,20 +87,24 @@ records:
   tagline: How the E-M5 Mark III firmware works, and how much of its design newer bodies share.
   camera_notes:
   - camera_id: camera.em5-iii
-    note: "Notes and tools only; no builds are published. The author's own test builds on one E-M5 III cover focus stacking with any lens, Live ND and its live-view preview ported from the OM-5 (research closed 2026-11-24), a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists, and a parked USB webcam. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only."
+    note: "Research notes and tools; no builds are published. The author's own tests on one E-M5 III covered focus stacking with any lens, a Color / Monochrome Profile editor, card mods loaded from the SD card, display view assists and a parked USB webcam. The Live ND and Handheld High Res research closed on 2026-11-24, and its findings stay in the notes. Drawing your own screens and GPU graphics is so far shown in the om-emu emulator only."
   - camera_id: camera.om5
     note: "Notes read from the stock OM-5 1.2 firmware: the power and watchdog block, the
       E-M5 III and OM-5 settings map, how the OM-5 takes a hand-held High Res shot, the shared hardware, and the
-      histogram and open gate tables it shares with the E-M5 III. No builds or tests on this camera."
+      histogram and open gate tables it shares with the E-M5 III. No builds or tests on this camera. Camera results are
+      verified on the E-M5 III and marked same code in OM-5 (desk check) where the code matches."
   - camera_id: camera.om5-ii
     note: "Notes read from the stock OM-5 II 1.1 firmware: the hardware it shares with the E-M5 III and OM-5, and
-      where it differs. No builds or tests on this camera."
+      where it differs, and that its stabiliser software is the same. No builds or tests on this camera. Camera results
+      are verified on the E-M5 III and marked same code in OM-5 II (desk check) where the code matches."
   description:
   - 'A study of the Olympus OM-D E-M5 Mark III firmware 1.7: container format, boot and section loading, recovery,
-    the MN103 CPU, memory map, image engine, ARM co-processor, display, stabiliser, shooting sequencer, settings and
-    menus, with comparisons against the OM-5, OM-5 II, E-M1 III, OM-1 and PEN-F.'
-  - The project began by porting Live ND and Handheld High Res from the OM-5. Both ports were closed on 2026-11-24,
-    with Live ND working in test builds. The work since documents the camera's systems and how far this hardware
+    the MN103 CPU and its second and third cores, memory map, image engine, ARM co-processor, display, stabiliser,
+    lens communication, shutter, exposure and white balance, the C++ shooting layer, the still and movie back ends,
+    audio, maintenance data, printing, shooting sequencer, settings and menus, with comparisons against the OM-5,
+    OM-5 II, E-M1 III, OM-1 and PEN-F.'
+  - The project began by studying Live ND and Handheld High Res on the OM-5 and testing ports on one E-M5 III. That
+    research closed on 2026-11-24, and its findings stay in the notes. The work since documents the camera's systems and how far this hardware
     shares its design with the OM-5 and OM-5 II. Each page tags claims as seen on the camera, read in the code, or inferred, and gives dates.
   - 'Tools: olyfw.py unpacks E-M5 III update files; ptpinfo.py reads PTP device
     info; osdlab and c3d_vg draw on the GUI layers and the vector GPU in the om-emu emulator; eleven om-emu
@@ -77,7 +117,7 @@ records:
   - label: Notes website
     url: https://nsud-dev.github.io/olympus-firmware-notes/
   - label: Firmware guides
-    url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/guides/README.md
+    url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/guides/README.md
   - label: Overview of everything studied
     url: https://github.com/nsud-dev/olympus-firmware-notes/blob/main/docs/overview.md
   - label: Gotchas
@@ -93,9 +133,9 @@ records:
     source_ref: source.em5n.focus-patch
     capability_id: capability.em5-iii-focus-stacking-any-lens
   - name: Live ND (port from the OM-5)
-    summary: A full Live ND shot from one press, ND2 to ND16, merged by the OM-5's image-engine job 11, with a
-      Noise Reduction dark pass at low ISO, in test builds on one camera. Builds are not published. The research
-      closed on 2026-11-24 with the feature working.
+    summary: Research closed on 2026-11-24. How the OM-5 takes a one-press Live ND shot (ND2 to ND16, frames merged by
+      image-engine job 11, a dark-frame pass at low ISO), and how a test port behaved on one E-M5 III. No builds are
+      published.
     camera_ids:
     - camera.em5-iii
     status: research
@@ -103,8 +143,8 @@ records:
     source_ref: source.em5n.live-nd
     capability_id: capability.em5-iii-live-nd
   - name: Live ND live-view simulation (port from the OM-5)
-    summary: Live view shows the Live ND blur, averaged over up to 240 frames by the OM-5's job 12, with restarts on
-      shutter changes and movement, in test builds. Research closed on 2026-11-24.
+    summary: Research closed on 2026-11-24. How the OM-5 previews the Live ND blur in live view (up to 240 frames
+      averaged by job 12, restarting on shutter changes and movement), and how a test port behaved on one E-M5 III.
     camera_ids:
     - camera.em5-iii
     status: research
@@ -246,6 +286,118 @@ records:
     status: research
     since: null
     source_ref: source.em5n.failure-patterns
+  - name: Lens communication
+    summary: "How the body talks to a Micro Four Thirds lens: identification, focus, aperture and power zoom commands, read from the firmware."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.lens-communication
+  - name: Shutter
+    summary: The mechanical shutter driver (mec), how a photo uses it, and where the shutter count is kept.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.shutter
+  - name: Exposure and white balance
+    summary: Where the camera meters, picks shutter speed, ISO and aperture, and sets white balance; read from the firmware, with the OM-5 II program compared.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.exposure
+  - name: C++ shooting layer
+    summary: The model-generated C++ layer that turns button presses into shooting actions, and how it hands work to the shooting sequencer.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.cpp-shooting-layer
+  - name: Still image back end
+    summary: "What happens after the shutter closes: development, JPEG and raw files, EXIF, and folder and file naming on the card."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.still-backend
+  - name: Movie encoder stack
+    summary: "How live frames become an H.264 movie file: which core does what, how settings are chosen, and how the file is written, with the OM-5 II program compared."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.movie-stack
+  - name: CPU1 and CPU2
+    summary: What the second and third control cores do, their memory, how they start and how they hand work to each other.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.cpu1-cpu2
+  - name: Audio
+    summary: Sound recording for movies and voice memos, and playback of beeps, shutter sounds and music.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.audio
+  - name: Maintenance layer
+    summary: The service data kept next to the settings, how faults are recorded, and the service menus that use it. Read only, nothing written.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.maintenance
+  - name: Printing
+    summary: Direct printing over USB and print orders saved on the card, with the OM-5 and OM-5 II programs compared.
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.printing
+  - name: Own subject detection on the image engine
+    summary: "The authors' own engine program and bird model, measured against the E-M1X detection job: about four times faster per pass, with bit-exact results on the camera. Tracking is not finished."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.subject-detection
+  - name: Autofocus and tracking AF
+    summary: "The AF chain from the shooting sequence to the lens drive, phase and contrast detection, C-AF prediction and the tracking module. Read from the firmware, not tested on the camera."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.autofocus
+  - name: Face and eye detection
+    summary: "The built-in face and face-point detectors and how autofocus uses their results, same on the E-M5 III and OM-5 II (desk check)."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.face-detect
+  - name: Firmware source lineage
+    summary: "Eleven bodies compared function by function: two code lines since the E-M1 II, and most E-M5 III functions shared with the OM-5 and OM-5 II (desk check)."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.lineage
+  - name: User shell commands
+    summary: "What each of the 58 debug shell commands does and which ones write to flash. Read from the firmware."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.shell-commands
+  - name: Playback and in-camera editing
+    summary: "How playback shows, zooms, edits and converts pictures and movies."
+    camera_ids:
+    - camera.em5-iii
+    status: research
+    since: null
+    source_ref: source.em5n.playback
   - name: Firmware and hardware notes
     summary: Tagged, dated pages on the container, boot, recovery, CPU, memory map, image engine, ARM side, display,
       stabiliser, settings and menus.

@@ -31,7 +31,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Values written in the tail survive power-off.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbb287c7e5f39f9e8d3b382eede5951d7ecb00/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
 - type: reference
   id: reference.em5-iii-1700.settings-save
   title: Settings store save
@@ -56,7 +56,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Read from the store code and its callers.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbb287c7e5f39f9e8d3b382eede5951d7ecb00/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/saved-settings-and-menu-rows.md#where-the-values-live
 - type: reference
   id: reference.em5-iii-1700.menu-setting-getter
   title: Menu setting getter
@@ -83,7 +83,7 @@ records:
     project_id: project.em5-iii-notes
     summary: Hooked for ids 16000-16002 behind a ready-bit guard; boots and serves the new rows.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbb287c7e5f39f9e8d3b382eede5951d7ecb00/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
 - type: reference
   id: reference.em5-iii-1700.menu-string-lookup
   title: GUI string lookup
@@ -108,7 +108,7 @@ records:
     project_id: project.em5-iii-notes
     summary: New row titles and help text shown on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbb287c7e5f39f9e8d3b382eede5951d7ecb00/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/saved-settings-and-menu-rows.md#how-the-menu-rows-are-added
 - type: reference
   id: reference.em5-iii-1700.section-3-slack
   title: Section 3 slack
@@ -134,4 +134,4 @@ records:
     project_id: project.em5-iii-notes
     summary: End raised to 0x605da000 for menu code and tables; loads and runs on the camera.
   conflicts: []
-  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/3fcbb287c7e5f39f9e8d3b382eede5951d7ecb00/docs/features/saved-settings-and-menu-rows.md#where-the-code-goes-the-boot-lesson
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/saved-settings-and-menu-rows.md#where-the-code-goes-the-boot-lesson

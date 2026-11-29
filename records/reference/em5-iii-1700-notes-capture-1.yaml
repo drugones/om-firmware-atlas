@@ -1,0 +1,414 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.seq-set-next-state
+  title: seq_set_next_state
+  summary: Sets the shooting sequencer's next state.
+  source_refs:
+  - source.em5n.sequencer
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x602a1341'
+  note: 'From the address reference of the notes'' Shooting sequencer: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.sequencer
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/shooting-sequencer.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.standby-take-handler
+  title: Standby take handler
+  summary: Sequencer handler for a take request in Standby.
+  source_refs:
+  - source.em5n.sequencer
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x602b255f'
+  note: 'From the address reference of the notes'' Shooting sequencer: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.sequencer
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/shooting-sequencer.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.stl-take
+  title: StlTake
+  summary: The still take block of the shooting sequencer.
+  source_refs:
+  - source.em5n.shutter
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x602b34c6'
+  note: 'From the address reference of the notes'' Shutter: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.shutter
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/shutter-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.lsnc-start
+  title: Shutter shell lsnc start
+  summary: Handler of the mec shell's lsnc start command.
+  source_refs:
+  - source.em5n.shutter
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x600e7a11'
+  note: 'From the address reference of the notes'' Shutter: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.shutter
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/shutter-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.take-expose-task
+  title: TAKE_EXPOSE task entry
+  summary: Entry of the TAKE_EXPOSE exposure task.
+  source_refs:
+  - source.em5n.exposure
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60442be9'
+  note: 'From the address reference of the notes'' Exposure and white balance: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.exposure
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.wb-mov-task
+  title: WB_MOV task entry
+  summary: Entry of the WB_MOV white balance task.
+  source_refs:
+  - source.em5n.exposure
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60352daf'
+  note: 'From the address reference of the notes'' Exposure and white balance: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.exposure
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.stb-seq-task
+  title: STB_SEQ task entry
+  summary: Entry of the STB_SEQ task.
+  source_refs:
+  - source.em5n.exposure
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6017dfc3'
+  note: 'From the address reference of the notes'' Exposure and white balance: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.exposure
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.mvr-main-task
+  title: MVR_MAIN task
+  summary: Main movie recorder task.
+  source_refs:
+  - source.em5n.movie-stack
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6034804e'
+  note: 'From the address reference of the notes'' Movie encoder stack: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.movie-stack
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.mvr-enc-task
+  title: MVR_ENC task
+  summary: Movie encoder task.
+  source_refs:
+  - source.em5n.movie-stack
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60344f67'
+  note: 'From the address reference of the notes'' Movie encoder stack: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.movie-stack
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.avm-file-main-task
+  title: AVM_FILE_MAIN task
+  summary: Movie file writer task.
+  source_refs:
+  - source.em5n.movie-stack
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x603f1fa5'
+  note: 'From the address reference of the notes'' Movie encoder stack: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.movie-stack
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.mvr-request-send
+  title: MVR request send
+  summary: Sends a request to the movie recorder.
+  source_refs:
+  - source.em5n.movie-stack
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60320515'
+  note: 'From the address reference of the notes'' Movie encoder stack: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.movie-stack
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/movie-stack-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.movie-size-switch
+  title: Movie recording size switch
+  summary: Switch on the movie recording size.
+  source_refs:
+  - source.em5n.movie
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x603ecf4b'
+  note: 'From the address reference of the notes'' Movie recording: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.movie
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/movie-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.movie-bitrate-rows
+  title: Movie bitrate rows
+  summary: Bitrate rows of the movie modes.
+  source_refs:
+  - source.em5n.movie
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6053da84'
+  note: 'From the address reference of the notes'' Movie recording: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.movie
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/movie-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.audio-codec-bus-send
+  title: Audio codec bus sender
+  summary: Sends to the audio codec chip over its bus.
+  source_refs:
+  - source.em5n.audio
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60794674'
+  note: 'From the address reference of the notes'' Audio: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.audio
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/audio-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.audio-converter-irq
+  title: Audio converter interrupt handler
+  summary: Interrupt handler of the audio sample converter.
+  source_refs:
+  - source.em5n.audio
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x607bb643'
+  note: 'From the address reference of the notes'' Audio: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.audio
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/audio-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.lens-serial-open
+  title: Lens serial block open
+  summary: Opens the lens serial block.
+  source_refs:
+  - source.em5n.lens-communication
+  topics:
+  - capture
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6021c34c'
+  note: 'From the address reference of the notes'' Lens communication: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.lens-communication
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/lens-communication-technical.md#address-reference

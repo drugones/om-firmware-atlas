@@ -11,7 +11,7 @@ records:
   - source.gmn103.ptrregs
   topics:
   - tooling
-  last_reviewed: '2026-11-24'
+  last_reviewed: '2026-11-29'
   url: https://github.com/nsud-dev/ghidra-mn103
   kind: tool
   camera_ids: &id001
@@ -70,6 +70,14 @@ records:
     camera_ids:
     - camera.em5-iii
     - camera.om5
+    status: released
+    since: null
+    source_ref: source.gmn103.readme
+  - name: Lens record structure
+    summary: A script builds the lens record structure from a field-map CSV and applies it to the lens record pointer and
+      its getter. The CSV is not published; the field offsets are on the notes' lens communication page.
+    camera_ids:
+    - camera.em5-iii
     status: released
     since: null
     source_ref: source.gmn103.readme

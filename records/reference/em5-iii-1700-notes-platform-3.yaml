@@ -1,0 +1,209 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.nand-page-map
+  title: NAND logical to physical page
+  summary: Maps a logical page to a physical page through the bad-block table.
+  source_refs:
+  - source.em5n.memory-and-storage
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x600217a9'
+  note: 'From the address reference of the notes'' Memory and storage controllers: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.memory-and-storage
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-and-storage-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.nand-read-pages
+  title: NAND read pages
+  summary: Reads pages one DMA operation per page, with remapping and ECC check.
+  source_refs:
+  - source.em5n.memory-and-storage
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x600218c1'
+  note: 'From the address reference of the notes'' Memory and storage controllers: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.memory-and-storage
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-and-storage-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.nand-read-blocks
+  title: NAND read blocks
+  summary: Reads whole blocks as 64-page operations, with remapping and ECC check.
+  source_refs:
+  - source.em5n.memory-and-storage
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60021ada'
+  note: 'From the address reference of the notes'' Memory and storage controllers: technical notes page. Block0
+    runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.memory-and-storage
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/memory-and-storage-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.property-getter
+  title: Property getter
+  summary: Stock property getter.
+  source_refs:
+  - source.em5n.exposure
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6005ce6b'
+  note: 'From the address reference of the notes'' Exposure and white balance: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.exposure
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/exposure-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.serial-driver-init
+  title: Serial driver init
+  summary: Initialises the serial channel driver.
+  source_refs:
+  - source.em5n.small-devices
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6006e7aa'
+  note: 'From the address reference of the notes'' Small body devices: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.small-devices
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/small-devices-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.arm-image-loader
+  title: ARM image loader
+  summary: Loads the ARM co-processor's Linux image.
+  source_refs:
+  - source.em5n.arm-coprocessor
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x60058c3c'
+  note: 'From the address reference of the notes'' ARM co-processor: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.arm-coprocessor
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/arm-coprocessor-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.ca9-power-call
+  title: ARM power manager call
+  summary: Calls the ARM (CA9) power manager.
+  source_refs:
+  - source.em5n.arm-coprocessor
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6005978d'
+  note: 'From the address reference of the notes'' ARM co-processor: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.arm-coprocessor
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/arm-coprocessor-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.frame-pool-table
+  title: Frame pool table
+  summary: Frame pool table, 8 bytes per class.
+  source_refs:
+  - source.em5n.gotchas
+  topics:
+  - platform
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6053e158'
+  note: 'From the address reference of the notes'' Gotchas: technical notes page. Block0 runtime address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.gotchas
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/gotchas-technical.md#address-reference

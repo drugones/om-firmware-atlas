@@ -356,8 +356,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em5-iii-notes.yaml": {
-      "approx_tokens": 3995,
-      "bytes": 15979,
+      "approx_tokens": 5531,
+      "bytes": 22124,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/epm2mod.yaml": {
@@ -371,8 +371,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/ghidra-mn103.yaml": {
-      "approx_tokens": 936,
-      "bytes": 3741,
+      "approx_tokens": 1028,
+      "bytes": 4111,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/manual-update.yaml": {
@@ -430,9 +430,19 @@
       "bytes": 7375,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/sources/em5-iii-notes-research.yaml": {
+      "approx_tokens": 4572,
+      "bytes": 18288,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/em5-iii-notes-systems.yaml": {
+      "approx_tokens": 1816,
+      "bytes": 7262,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/sources/em5-iii-notes.yaml": {
-      "approx_tokens": 5385,
-      "bytes": 21538,
+      "approx_tokens": 5390,
+      "bytes": 21558,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/emu.yaml": {

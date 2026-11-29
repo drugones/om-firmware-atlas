@@ -1,0 +1,80 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em5-iii-1700.setting-lookup
+  title: Setting lookup
+  summary: Looks a setting id up over all id ranges.
+  source_refs:
+  - source.em5n.settings-and-menus
+  topics:
+  - colour
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x602e6b2a'
+  note: 'From the address reference of the notes'' Settings and menus: technical notes page. Block0 runtime address,
+    base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.settings-and-menus
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/settings-and-menus.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.picture-mode-loader
+  title: Picture mode loader
+  summary: Mode loader of the picture profile back end.
+  source_refs:
+  - source.em5n.profiles
+  topics:
+  - colour
+  last_reviewed: '2026-11-29'
+  category: function
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x602bccd3'
+  note: 'From the address reference of the notes'' Color and Monochrome Profiles: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.profiles
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/pen-f-profiles-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.color-table
+  title: COLOR table
+  summary: Colour table used by the profile back end.
+  source_refs:
+  - source.em5n.profiles
+  topics:
+  - colour
+  last_reviewed: '2026-11-29'
+  category: table
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x605229cc'
+  note: 'From the address reference of the notes'' Color and Monochrome Profiles: technical notes page. Block0 runtime
+    address, base 0x60021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.profiles
+    project_id: project.em5-iii-notes
+    summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/pen-f-profiles-technical.md#address-reference

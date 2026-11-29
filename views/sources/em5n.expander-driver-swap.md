@@ -4,11 +4,11 @@
 
 A bug of our own: a driver moved between firmware versions without one of its functions. Symptoms, root cause and the check that now catches it.
 
-**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/bodies/expander-driver-swap.md)**
+**[Open original source](https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/expander-driver-swap.md)**
 
 **Kind:** github file. **Locator:** docs/bodies/expander-driver-swap.md.
 
-**Revision / release:** `b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `4adfbf1a0bb749f05bd8cf35649af84ec94c78bc`. **Retrieved:** 2026-11-29. **Last source check:** 2026-11-29.
 
 **Publication:** public. Written by the notes' author; CC BY 4.0 per the repo licence.
 

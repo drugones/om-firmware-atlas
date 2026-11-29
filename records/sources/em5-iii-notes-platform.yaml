@@ -7,13 +7,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/hardware/power-block-technical.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/hardware/power-block-technical.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/hardware/power-block-technical.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -23,13 +23,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/firmware/os-and-framework.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/firmware/os-and-framework.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/firmware/os-and-framework.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -39,13 +39,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/bodies/settings-map-om5.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/settings-map-om5.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/bodies/settings-map-om5.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -55,13 +55,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/bodies/om5-family-hardware.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/om5-family-hardware.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/bodies/om5-family-hardware.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -71,13 +71,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/bodies/expander-driver-swap.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/bodies/expander-driver-swap.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/bodies/expander-driver-swap.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -87,13 +87,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/features/open-gate.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/open-gate.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/features/open-gate.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -103,13 +103,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/features/histogram.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/histogram.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/features/histogram.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -119,13 +119,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/reference/failure-patterns.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/reference/failure-patterns.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/reference/failure-patterns.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -135,13 +135,13 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/docs/tools/om-emu-additions-technical.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/tools/om-emu-additions-technical.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: docs/tools/om-emu-additions-technical.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Written by the notes' author; CC BY 4.0 per the repo licence."
 - type: source
@@ -151,12 +151,12 @@ records:
   source_refs: []
   topics: []
   last_reviewed: '2026-11-25'
-  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c/tools/om-emu-c3d/patches/README.md
+  url: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/tools/om-emu-c3d/patches/README.md
   source_kind: github-file
   upstream_repo: nsud-dev/olympus-firmware-notes
-  revision: b2c9a6116e9221d6cffa7f5ec04e084cdbf2a73c
+  revision: 4adfbf1a0bb749f05bd8cf35649af84ec94c78bc
   locator: tools/om-emu-c3d/patches/README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-11-29'
+  last_checked: '2026-11-29'
   publication: public
   reuse_note: "Patches to MIT code, shipped with om-emu's licence notice; our additions MIT."
