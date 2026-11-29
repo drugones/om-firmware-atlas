@@ -66,12 +66,12 @@ every git repository; the workbench refuses otherwise.
 
 ```sh
 W="python workbench/workbench.py"
-$W query function 0x60023818 --fw om5-ii-1100     # Ghidra facts, Atlas records, research, cross-body candidates
-$W query code malloc --fw om5-ii-1100             # pseudocode
+$W query function 0x60631f63 --fw em5-iii-1700    # Ghidra facts, Atlas records, research, cross-body candidates
+$W query code atlas_fopen --fw em5-iii-1700       # pseudocode (names from Atlas records start with atlas_)
 $W query equivalents atlas_malloc --fw om3-1100   # the same routine in other bodies (candidates)
-$W query path FUN_6041521b --to atlas_malloc --fw om3-1100
-$W query research 0x6041521b --fw om3-1100        # public files mentioning addresses in this function
-$W query patches 0x6041521b --fw om3-1100         # the same, limited to patch, hook and release files
+$W query path 0x60518573 --to 0x60518381 --fw om3-1100    # shortest direct-call path
+$W query research 0x60518615 --fw om3-1100        # public files mentioning addresses in this function
+$W query patches 0x60518615 --fw om3-1100         # the same, limited to patch, hook and release files
 $W query search '"LOOKS.BIN"' --scope research    # FTS5 over research | decomp | strings
 ```
 
