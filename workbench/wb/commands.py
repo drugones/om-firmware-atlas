@@ -83,7 +83,10 @@ def cmd_setup(ws, args):
                 report.setdefault('saved', {})[target['id']] = cache.save(ws, target['id'])
     report['index'] = cmd_index(ws, _Args(firmware=[t['id'] for t in targets], camera=None, repo=None,
                                           no_research=args.no_research, no_gortex=args.no_gortex,
-                                          firmware_graph=args.firmware_graph))
+                                          firmware_graph=args.firmware_graph,
+                                          restored_graphs={scope for scope, key in (('public', 'research_bundle'),
+                                                           ('private', 'firmware_graph_bundle'))
+                                                           if (report.get(key) or {}).get('gortex') == 'restored'}))
     report['seconds'] = round(time.time() - started)
     write_json(ws.root / 'last-setup.json', report)
     return report
@@ -142,9 +145,12 @@ def cmd_index(ws, args):
             if row['status'] != 'unavailable':
                 row['files'] = repos.index(ws, entry)
             result['public'][entry['repo']] = {k: row.get(k) for k in ('status', 'revision', 'files', 'error')}
-    if not args.no_research and not args.no_gortex:
+    restored = getattr(args, 'restored_graphs', set())
+    # A graph restored in this run is complete for its pinned revisions; the daemon reconciles newer files
+    # itself when it starts, so re-tracking here would only repeat minutes of work.
+    if not args.no_research and not args.no_gortex and 'public' not in restored:
         result['gortex_research'] = _try(lambda: gortex.index_public(ws, args.repo or _related_repos(targets)))
-    if args.firmware_graph:
+    if args.firmware_graph and 'private' not in restored:
         result['gortex_firmware'] = _try(lambda: gortex.index_private(
             ws, [t['id'] for t in targets if _complete(ws, t['id'])]))
     return result
