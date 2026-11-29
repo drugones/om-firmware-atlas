@@ -309,7 +309,10 @@ def cmd_gortex(ws, args):
     if args.action == 'start':
         gortex.start(ws, args.scope)
         return 0
-    if args.action == 'run':  # pass-through, e.g. `gortex run --scope private -- query symbol FUN_60021020`
+    if args.action == 'run':  # pass-through, e.g. `gortex run --scope private -- call search_text --arg query=x`
+        if not args.rest or args.rest[0] != 'daemon':
+            gortex.start(ws, args.scope)  # a restored graph has no daemon yet
+            gortex.wait_ready(ws, args.scope)
         result = gortex.gortex(ws, args.scope, *args.rest, check=False)
         print(result.stdout, end='')
         return result.returncode
