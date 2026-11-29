@@ -167,6 +167,49 @@ class IndexTests(unittest.TestCase):
         self.assertEqual([m.group(1) for m in repos.ADDRESS.finditer(line)], ['6041521b', '60023818'])
 
 
+class ResearchLinkTests(unittest.TestCase):
+    """Mentions are scoped to the camera's projects and repeated lines collapse, using synthetic indexes."""
+
+    def setUp(self):
+        self.folder = tempfile.TemporaryDirectory()
+        self.ws = Workspace(self.folder.name)
+        db = store.connect(self.ws.private_index(), store.PRIVATE_SCHEMA)
+        db.execute("INSERT INTO functions(fw, addr, end, name) VALUES ('om3-1100', ?, ?, 'f')",
+                   (0x60518573, 0x60518700))
+        db.commit()
+        db.close()
+        public = store.public_db(self.ws, create=True)
+        rows = [('androidfanman/caduceus-om3', 'releases/v%d/patch.json' % v, 216, 0x60518615, '"addr": "0x60518615"',
+                 'camera.om3') for v in range(5)]
+        rows.append(('androidfanman/caduceus-om3', 'firmware/build.py', 34, 0x60518615, "HOOKS = {0x60518615}",
+                     'camera.om3'))
+        rows.append(('cakelesscoder/caduceus-ep7', 'notes.md', 1, 0x60518615, 'same number, other camera',
+                     'camera.ep7'))
+        public.executemany("INSERT INTO mentions VALUES (?,'r',?,?,?,?,?)", rows)
+        public.commit()
+        public.close()
+
+    def tearDown(self):
+        self.folder.cleanup()
+
+    def test_mentions_are_camera_scoped_and_collapsed(self):
+        from wb import query
+        result = query.research(self.ws, 'om3-1100', 0x60518573)
+        self.assertEqual(result['raw_mentions'], 6)  # the E-P7 file is another coordinate system
+        self.assertEqual(len(result['mentions']), 2)
+        patch = next(m for m in result['mentions'] if m['path'].endswith('patch.json'))
+        self.assertEqual(patch['copies'], 5)
+
+    def test_update_maps_new_mentions_to_functions(self):
+        from wb import commands
+        entry = {'repo': 'androidfanman/caduceus-om3', 'projects': ['project.caduceus-om3']}
+        before = {m for m in commands._mention_set(self.ws, entry['repo']) if 'HOOKS' not in m[1]}
+        with mock.patch.object(commands, '_complete', return_value=True):
+            added = commands._new_mentions(self.ws, entry, before)
+        self.assertEqual(added['count'], 1)
+        self.assertEqual(added['items'][0]['functions'], {'om3-1100': '0x60518573'})
+
+
 class McpTests(unittest.TestCase):
     def test_initialize_and_list_tools(self):
         with tempfile.TemporaryDirectory() as folder:
