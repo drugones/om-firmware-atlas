@@ -69,6 +69,13 @@ def cmd_setup(ws, args):
         if not args.no_research and not ws.public_index().is_file():
             report['research_bundle'] = _try(lambda: cache.restore_bundle(ws, 'research'))
         if args.firmware_graph and not gortex.private_sources(ws).is_dir():
+            # The graph covers a fixed set of firmware; restore any of those analyses not selected here,
+            # so the whole graph is usable (a few tens of seconds each from the same cache).
+            every = catalog.targets()
+            for fw in _try(lambda: cache.bundle_requires(ws, 'firmware-graph')) or []:
+                if fw in every and not _complete(ws, fw):
+                    report['firmware'][fw] = 'restored for the firmware graph' if _try(
+                        lambda: cache.restore(ws, every[fw])) == 0 else 'not restored'
             report['firmware_graph_bundle'] = _try(lambda: cache.restore_bundle(ws, 'firmware-graph'))
     if args.save and cache.remote(ws):
         for target in pending:

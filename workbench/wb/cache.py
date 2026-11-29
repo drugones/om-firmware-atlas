@@ -399,6 +399,18 @@ def save_bundle(ws, kind, keep=2):
     return {'branch': branch, 'bytes': manifest['archive_bytes'], 'seconds': round(time.time() - started)}
 
 
+def bundle_requires(ws, kind):
+    """Firmware the newest compatible bundle of KIND was built over ([] for research bundles)."""
+    url = remote(ws)
+    fields, key = bundle_compat(kind)
+    for snapshot in [s for s in snapshots(url, '_' + kind) if s['compat_key'] == key] if url else []:
+        work, manifest = _download(ws, url, snapshot)
+        shutil.rmtree(work)
+        if manifest:
+            return manifest.get('firmware', [])
+    return []
+
+
 def restore_bundle(ws, kind):
     """Restore the newest compatible bundle. Returns a summary, or None when there is none."""
     from . import gortex, repos
