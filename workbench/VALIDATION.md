@@ -114,6 +114,14 @@ the cache keeps it as the `firmware-graph` bundle. Gortex's inferred edges are n
 
 | **Fresh container, the next session's setup**: `setup --camera om5-ii --camera om3 --firmware-graph` | OM-5 Mark II and OM-3 restored (14-15 s each), plus E-M5 III and OM-5 which the firmware graph covers (13-14 s each); research bundle 53 s; firmware graph 26 s; toolchain and Gortex installs | **setup 225-263 s**; first workbench query under 1 s; first Gortex query 160 s (the daemon warms the restored 1.4 GB research graph on first use) |
 
+| **Fresh container without any cache** (`fresh-container.sh generate epm2-1600`): download from OM, verify, analyse, export | 790 s, no other analyses running; first query 1 s |
+
+**Reproducibility.** The no-cache container run of E-PM2 produced the same program SHA-256 (`1b7c4bb1…468d`),
+43,410 functions, 2,310,409 instructions and 179,535 calls as the analysis on the host earlier in the
+night: with the same pins on Linux, a fresh analysis reproduces the cached one. (caduceus-om5 recorded
+50,430 functions on Windows against 49,468 on Linux for E148 with its own recipe, so platform or JVM
+differences can still change discovery; compare `meta.json` counts when mixing sources.)
+
 An earlier run of that scenario took 805 s: setup re-indexed both Gortex graphs it had just restored
 (548 s). It now leaves them to the daemon, which reconciles newer files itself.
 

@@ -43,8 +43,8 @@ repository. `workbench.py cache status` lists it. As of 2026-11-29:
 
 - `flat-main/1` maps the whole expanded main image; inter-section padding is mapped, overlays are not
   separated. A body-specific recipe (like caduceus-om5's E148 native sections) is more precise.
-- Fresh analyses are not bit-for-bit reproducible across runs or platforms (see VALIDATION.md);
-  snapshots make a shared view, not a deterministic one.
+- Same pins on Linux reproduced an analysis exactly (E-PM2, fresh container vs host); caduceus-om5 saw
+  Windows and Linux differ for E148. Compare `meta.json` counts when mixing analyses from elsewhere.
 - E-PM2 (E101): the container stops parsing after the main component.
 - E-M10 Mark IV: no Atlas firmware record yet, so it is not analysed (OM serves
   `OLY_E_140_1100_0000_0000.BIN`, SHA-256 `73b42ea5…12cd`, if someone adds a sourced record).
