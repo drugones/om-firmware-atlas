@@ -155,8 +155,8 @@ def version_tracking(ws, source, dest):
         timings['import_' + fw] = round(seconds)
     vt_scripts = toolchain.ghidra_home(ws) / 'Ghidra/Features/VersionTracking/ghidra_scripts'
     _, seconds = ghidra(ws, work / 'project', 'vt', [
-        '-process', dest + '.gzf', '-noanalysis', '-scriptPath', '%s;%s' % (vt_scripts, GHIDRA_SCRIPTS),
-        '-postScript', 'AutoVersionTrackingScript.java', '/', 'session', '/' + source + '.gzf',
+        '-process', dest, '-noanalysis', '-scriptPath', '%s;%s' % (vt_scripts, GHIDRA_SCRIPTS),
+        '-postScript', 'AutoVersionTrackingScript.java', '/', 'session', '/' + source,
         '-postScript', 'WbVtDump.java', '/session', work / 'matches.jsonl'], work / 'autovt.log', maxmem='6G')
     timings['auto_vt'] = round(seconds)
     matches = [json.loads(line) for line in open(work / 'matches.jsonl')]

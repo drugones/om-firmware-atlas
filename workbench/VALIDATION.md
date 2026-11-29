@@ -58,3 +58,18 @@ comments, tables, linker scripts and prose, which this corpus is mostly made of.
 repositories' own tooling (Python, C, assembly, JavaScript), and for agents that prefer its MCP tools. The default research path is Ghidra's
 exports in SQLite plus the public FTS index, served by the workbench's own MCP server. Gortex's graphs are
 never treated as evidence.
+
+## Restore and initialisation
+
+| Path | What ran | Time |
+|---|---|---|
+| Existing workflow, E148 (caduceus-om5 `cache.py restore`) | restore of one project | 22 s |
+| Workbench save, E-M5 III | 2 parts, 104.9 MB (project 372 MB + exports 86 MB unpacked) | 36 s |
+| Workbench save, OM-3 | 127.6 MB | 38 s |
+| Restore into a new workspace on the same host, E-M5 III | toolchain install (about 55 s), verified restore 19 s, index 3 s | 79 s total |
+| **Fresh container** (`validation/fresh-container.sh restore em5-iii-1700`): stock `python:3.12` image, public clone of the Atlas branch, nothing mounted from the host but the proxy CA | clone + dependencies 9 s; setup 103 s (toolchain, restore 31 s, clone and index the camera's research repositories); first query under 1 s | **about 2 minutes** |
+| Fresh analysis instead (no cache), same body | analysis 751 s + export 341 s, here with three analyses competing for 4 cores | about 18 minutes |
+
+The restored container's export matched the saved one exactly: program SHA-256 `4097f577…f4be`, 47,250
+functions, 3,138,891 instructions, 234,582 calls. A restore checks every part's and the archive's SHA-256,
+then reopens the project read-only and compares its program SHA-256 and function count with the manifest.

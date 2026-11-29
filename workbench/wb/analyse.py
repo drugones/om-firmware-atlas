@@ -181,6 +181,7 @@ def run_target(ws, target, stock_dirs=(), download=True, export=True, threads=No
                 if out.exists():
                     shutil.rmtree(out)
                 threads = threads or max(1, (os.cpu_count() or 2) - 1)
+                state.record('export', 'running', export_key, started=now())
                 text, seconds = ghidra(ws, project_dir, project, [
                     '-process', 'main.bin', '-readOnly', '-noanalysis', '-scriptPath', GHIDRA_SCRIPTS,
                     '-postScript', 'WbExport.java', out, '-threads', threads, '-firmware', slug],
