@@ -31,14 +31,30 @@ prints as calls and calls it removes as dead code. This agreement is expected: t
 Ghidra's own call targets, so Gortex re-derives Ghidra's graph and adds no binary evidence. It also adds
 inferred `similar_to` (124) and `semantically_related` (44) edges, which are leads only.
 
-**Public research (18 repositories).** 356 s, 1.3 GB store, against 35 s and 302 MB for the SQLite FTS
-index of the same files. On name lookups typical of this research, Gortex's symbol search found code
-symbols only: `scheap_phyalloc` (named in comments and driver tables) 0 results against 12 FTS hits in 4
-repositories; `color_builder` (a linker-script symbol) returned unrelated fuzzy matches against 20 FTS
-hits in caduceus-om3; `fopen` returned only the Atlas's generated `views/`. The corpus is mostly prose,
-tables, linker scripts and assembly, where text search with address extraction serves better.
+**Full firmware (E-M5 III, 47,250 functions).** 56 s to index, 455 MB store (47,433 nodes, 335,811 edges),
+against 4 s and about 100 MB for the same firmware in SQLite. Direct callers of the Atlas-documented `fopen`
+(`0x60631f63`): Gortex 28, Ghidra 28, all common. `get_callers` returns a three-hop neighbourhood (84 edges,
+47 KB); the workbench's whole `query function` answer, with research mentions and cross-body candidates, is
+4.8 KB.
 
-**Decision.** Gortex stays optional (`--gortex`), for navigating the research repositories' own tooling
-(Python, C, JavaScript) and for agents that prefer its MCP tools. The default research path is Ghidra's
+**Public research (18 repositories).** 356 s, 1.3 GB store, against 35 s and 302 MB for the SQLite FTS
+index of the same files. Scoping matters: a Gortex session opened inside one repository sees only that
+repository, so the workbench runs Gortex from the directory that contains all of them (a first comparison
+run from the Atlas checkout searched only the Atlas, and is discarded). Correctly scoped:
+
+| Term | Gortex `search_symbols` | SQLite FTS (files, repositories) |
+|---|---|---|
+| `scheap_phyalloc` | 8 symbols in 2 repos, 4 KB | 12 files in 4 repos |
+| `color_builder` | 1 symbol (fishcu) | 136 files in 6 repos |
+| `fopen` | 19 symbols in 5 repos, 9 name matches, 9.7 KB | 254 files in 13 repos |
+| `malloc` | 16 symbols in 4 repos, 6 name matches | 357 files in 13 repos |
+
+Gortex returns definitions as structured symbols, a compact answer to "where is this implemented". FTS
+returns every mention, the right answer to "who has written about this", and catches names that live in
+comments, tables, linker scripts and prose, which this corpus is mostly made of. Queries take 0.1-3.5 s
+(Gortex) and 0.1-0.9 s (FTS).
+
+**Decision.** Gortex stays optional (`--gortex`): for definitions and code navigation in the research
+repositories' own tooling (Python, C, assembly, JavaScript), and for agents that prefer its MCP tools. The default research path is Ghidra's
 exports in SQLite plus the public FTS index, served by the workbench's own MCP server. Gortex's graphs are
 never treated as evidence.

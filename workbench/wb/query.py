@@ -197,7 +197,22 @@ def research(ws, fw, entry, end=None, db=None, patches_only=False):
     public.close()
     if own:
         db.close()
-    return {'firmware': fw, 'function': _addr(entry), 'mentions': mentions,
+    # One row per distinct (repo, line text): the same patch line in every release's patch.json, or two
+    # addresses on one line, collapse into one mention that lists where else it appears.
+    collapsed = collections.OrderedDict()
+    for m in mentions:
+        key = (m['repo'], m['context'])
+        if key in collapsed:
+            first = collapsed[key]
+            if m['path'] != first['path'] or m['line'] != first['line']:
+                first.setdefault('also_in', [])
+                if len(first['also_in']) < 5:
+                    first['also_in'].append('%s:%d' % (m['path'], m['line']))
+                first['copies'] = first.get('copies', 1) + 1
+            continue
+        collapsed[key] = m
+    return {'firmware': fw, 'function': _addr(entry), 'mentions': list(collapsed.values()),
+            'raw_mentions': len(mentions),
             'note': 'text mentions are leads: confirm the firmware version in the file before relying on them'}
 
 
