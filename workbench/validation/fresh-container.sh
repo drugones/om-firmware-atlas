@@ -2,6 +2,7 @@
 # Set up the workbench in a brand-new container, from a public clone of the Atlas only.
 #   workbench/validation/fresh-container.sh restore  FIRMWARE [BRANCH]   restore from $OMFW_PRIVATE_CACHE
 #   workbench/validation/fresh-container.sh generate FIRMWARE [BRANCH]   no cache: download from OM and analyse
+# SETUP_ARGS replaces the selection, e.g. SETUP_ARGS='--camera "OM-5 Mark II" --camera OM-3 --firmware-graph'
 # Nothing from the host is mounted except, when set, a CA bundle for an intercepting proxy ($CA_BUNDLE).
 # The container's workspace is discarded when it exits, so no private material stays behind.
 set -e
@@ -25,7 +26,7 @@ exec docker run --rm --network host $CA_ARGS $CACHE_ARGS \
     git clone -q --depth 1 --branch $BRANCH https://github.com/xulfr/om-firmware-atlas /atlas
     cd /atlas && pip install -q -r requirements.txt 2>/dev/null
     t0=\$(date +%s)
-    python workbench/workbench.py setup --firmware $FW $NOCACHE --threads 3 > /tmp/setup.json
+    python workbench/workbench.py setup ${SETUP_ARGS:---firmware $FW} $NOCACHE --threads 3 > /tmp/setup.json
     t1=\$(date +%s)
     python workbench/workbench.py query function image_entry --fw $FW > /tmp/q.json
     t2=\$(date +%s)

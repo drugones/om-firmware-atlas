@@ -116,6 +116,12 @@ the known address is among the candidates for the other body, and as top when it
 | Pairs | Result |
 |---|---|
 | E-P7 ↔ OM-3, Atlas records (`malloc`, `free`, section loader), both directions | **6/6 top**, 11-34 ms each |
+| OM-5 Mark II ↔ OM-3, names shared by caduceus-om5/OMKit and caduceus-om3 linker scripts, both directions | 8/12 top (`color_builder`, `get_tid`, `malloc`, `trig`); 4 no candidate (`fwrite`, `str_lang`) |
+| **All pairs where both addresses are function entries** | **14/18 top (78%), 0 wrong, 4 without a candidate** |
+
+Sixteen further linker names (`MS_A..C`, `stock_get`, `stock_default`, `str_back`, `pm_back`, `trig_resume`)
+are data, tables or mid-function sites in at least one analysis, so they are not function-to-function
+pairs. When the workbench gave a candidate, it was right.
 
 Evidence was always `fid-full` (same instruction shape, different embedded constants, as expected when
 addresses differ between bodies) and/or a shared error string (`scheap_phyalloc: Size Over :`,
@@ -126,6 +132,15 @@ Ghidra Function ID was used through its hashing service directly (`FidService.ha
 function of every body, stored in SQLite and compared across all bodies at once. Building FID databases
 (`.fidb`) would add nothing here: they match against *named* library functions, while most firmware
 functions are unnamed and the comparison wanted is body to body.
+
+## Generic recipe against a body-specific one
+
+Same firmware (E148 1.1, program SHA-256 `7ae7d4c6…1c61` in both), two recipes: caduceus-om5's native
+sections (8 seeds, ten loaded sections mapped) and the workbench's `flat-main/1` (whole image mapped, Atlas
+seeds). The generic analysis contains **49,435 of the native project's 49,468 function entries (99.93%)**
+and finds 1,186 more, largely in areas the native recipe deliberately leaves unmapped (padding and space
+outside loaded sections), where a function may be an artefact. Analysis took 1,442 s, export 318 s, with
+other analyses running.
 
 ## Ghidra Version Tracking
 
