@@ -81,6 +81,23 @@ def sync(ws, entry):
     return row
 
 
+def checkout_path(path, url, revision):
+    """Make PATH a shallow clone of URL at exactly REVISION (fetched by commit id)."""
+    path = Path(path)
+    if not (path / '.git').is_dir():
+        path.mkdir(parents=True, exist_ok=True)
+        _git('init', '-q', path)
+        _git('-C', path, 'remote', 'add', 'origin', url)
+    if head(path) != revision:
+        _git('-C', path, 'fetch', '-q', '--depth', '1', 'origin', revision, timeout=900)
+        _git('-C', path, '-c', 'advice.detachedHead=false', 'checkout', '-q', '--force', 'FETCH_HEAD')
+    return head(path)
+
+
+def checkout(ws, entry, revision):
+    return checkout_path(local_path(ws, entry), entry['url'], revision)
+
+
 def licence(path):
     for name in ('LICENSE', 'LICENSE.md', 'LICENSE.txt', 'COPYING', 'LICENCE'):
         candidate = Path(path) / name

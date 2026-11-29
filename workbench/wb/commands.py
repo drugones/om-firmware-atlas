@@ -65,15 +65,29 @@ def cmd_setup(ws, args):
             failed = {s: v.get('error') or v.get('reason') for s, v in steps.items()
                       if v.get('status') not in ('done', 'restored')}
             report['firmware'][result['firmware']] = 'generated' if not failed else {'incomplete': failed}
+    if not args.no_cache and cache.remote(ws):
+        if not args.no_research and not ws.public_index().is_file():
+            report['research_bundle'] = _try(lambda: cache.restore_bundle(ws, 'research'))
+        if args.firmware_graph and not gortex.private_sources(ws).is_dir():
+            report['firmware_graph_bundle'] = _try(lambda: cache.restore_bundle(ws, 'firmware-graph'))
     if args.save and cache.remote(ws):
         for target in pending:
             if _complete(ws, target['id']):
                 report.setdefault('saved', {})[target['id']] = cache.save(ws, target['id'])
     report['index'] = cmd_index(ws, _Args(firmware=[t['id'] for t in targets], camera=None, repo=None,
-                                          no_research=args.no_research, gortex=args.gortex, remote=False))
+                                          no_research=args.no_research, no_gortex=args.no_gortex,
+                                          firmware_graph=args.firmware_graph))
     report['seconds'] = round(time.time() - started)
     write_json(ws.root / 'last-setup.json', report)
     return report
+
+
+def _try(action):
+    try:
+        return action()
+    except (WorkbenchError, OSError) as exc:
+        log('optional step skipped: %s' % exc)
+        return {'error': str(exc)}
 
 
 class _Args:
@@ -121,9 +135,11 @@ def cmd_index(ws, args):
             if row['status'] != 'unavailable':
                 row['files'] = repos.index(ws, entry)
             result['public'][entry['repo']] = {k: row.get(k) for k in ('status', 'revision', 'files', 'error')}
-    if args.gortex:
-        result['gortex'] = {'public': gortex.index_public(ws, args.repo or _related_repos(targets)),
-                            'private': gortex.index_private(ws, [t['id'] for t in targets if _complete(ws, t['id'])])}
+    if not args.no_research and not args.no_gortex:
+        result['gortex_research'] = _try(lambda: gortex.index_public(ws, args.repo or _related_repos(targets)))
+    if args.firmware_graph:
+        result['gortex_firmware'] = _try(lambda: gortex.index_private(
+            ws, [t['id'] for t in targets if _complete(ws, t['id'])]))
     return result
 
 
@@ -182,7 +198,7 @@ def cmd_update(ws, args):
             report['applied_firmware'] = cmd_setup(ws, _Args(
                 firmware=report['firmware_not_set_up'], camera=None, force=False, no_cache=False,
                 stock_dir=args.stock_dir, no_download=False, threads=None, jobs=1, save=args.save,
-                no_research=True, gortex=False))
+                no_research=True, no_gortex=True, firmware_graph=False))
     return report
 
 
@@ -263,6 +279,10 @@ def cmd_cache(ws, args):
         return {t['id']: cache.save(ws, t['id']) for t in targets if _complete(ws, t['id'])}
     if args.action == 'restore':
         return {t['id']: 'restored' if cache.restore(ws, t) == 0 else 'no compatible snapshot' for t in targets}
+    if args.action == 'save-bundle':
+        return cache.save_bundle(ws, args.url)
+    if args.action == 'restore-bundle':
+        return cache.restore_bundle(ws, args.url) or 'no compatible bundle'
     raise WorkbenchError('unknown cache action')
 
 
@@ -303,7 +323,9 @@ def register(sub):
     p.add_argument('--no-cache', action='store_true', help='ignore a configured private cache')
     p.add_argument('--save', action='store_true', help='save newly generated analyses to the private cache')
     p.add_argument('--no-research', action='store_true', help='skip cloning and indexing research repositories')
-    p.add_argument('--gortex', action='store_true', help='also build the Gortex indexes')
+    p.add_argument('--no-gortex', action='store_true', help='skip the Gortex graph of the research repositories')
+    p.add_argument('--firmware-graph', action='store_true',
+                   help='also build a (private) Gortex graph of the pseudocode')
     p.add_argument('--force', action='store_true')
     p.add_argument('--jobs', type=int, default=1, help='targets analysed in parallel (each JVM takes ~4 GB)')
     p.add_argument('--threads', type=int, help='decompiler threads per export')
@@ -323,7 +345,8 @@ def register(sub):
     _add_selection(p)
     p.add_argument('--repo', action='append', help='research repository (owner/name), repeatable')
     p.add_argument('--no-research', action='store_true')
-    p.add_argument('--gortex', action='store_true')
+    p.add_argument('--no-gortex', action='store_true', help='skip the Gortex graph of the research repositories')
+    p.add_argument('--firmware-graph', action='store_true', help='also build the Gortex graph of the pseudocode')
     p.set_defaults(func=cmd_index)
 
     p = sub.add_parser('status', help='coverage, freshness and failures')
@@ -347,9 +370,9 @@ def register(sub):
     p.add_argument('--scope', choices=('decomp', 'strings', 'research'), default='decomp')
     p.set_defaults(func=cmd_query)
 
-    p = sub.add_parser('cache', help='status | configure URL | save | restore')
-    p.add_argument('action', choices=('status', 'configure', 'save', 'restore'))
-    p.add_argument('url', nargs='?')
+    p = sub.add_parser('cache', help='status | configure URL | save | restore | save-bundle KIND | restore-bundle KIND')
+    p.add_argument('action', choices=('status', 'configure', 'save', 'restore', 'save-bundle', 'restore-bundle'))
+    p.add_argument('url', nargs='?', help='configure: the remote URL; *-bundle: research or firmware-graph')
     p.add_argument('--confirmed-private', action='store_true')
     _add_selection(p)
     p.set_defaults(func=cmd_cache)

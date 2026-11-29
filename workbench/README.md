@@ -10,7 +10,8 @@ environment:
   data references and pseudocode;
 - a private SQLite index over those exports, and a separate public index over the Atlas and every research
   repository it cites, with each firmware address those files mention;
-- optional Gortex graphs (public and private, isolated) and MCP servers for agents.
+- a Gortex graph of the Atlas and research repositories (code, docs sections and text, searchable across all
+  of them), optionally a private Gortex graph of the pseudocode, and MCP servers for agents.
 
 Restoring from a private cache and generating from scratch produce the same layout. The cache only saves
 time.
@@ -37,7 +38,9 @@ python workbench/workbench.py status
 3. Decode the container, expand the main program, import it at its runtime base and run full analysis
    (15-40 minutes per firmware), then export (2-5 minutes).
 4. Load the exports into the private index; clone or update the research repositories for those cameras
-   and index them. `--gortex` also builds the Gortex graphs.
+   and index them, including their Gortex graph (`--no-gortex` skips it). `--firmware-graph` also builds a
+   private Gortex graph of the pseudocode. With a private cache, both graphs and the research index are
+   restored from it first and then brought up to date.
 
 Selection: `--camera` takes a camera name, Atlas id or model code (`"OM-5 Mark II"`, `om5-ii`, `E148`);
 `--firmware` takes an Atlas firmware id (`om5-ii-1100`). Without either, everything the Atlas lists. Run
@@ -99,6 +102,18 @@ anything the pseudocode marks with `unaff_`, `extraout_` or a failed decompile. 
 `analyzeHeadless <dir> <firmware> -process main.bin -readOnly -noanalysis`; caduceus-om5's
 `tools/ghidra/query.py` scripts work on it unchanged.
 
+### Searching the research repositories
+
+Two indexes cover the same public files and answer different questions:
+
+- **Gortex** (`om-research-graph` below): "where is this implemented" and "which document discusses this".
+  `search_symbols` finds definitions in code across all repositories; with `corpus: "docs"` it ranks
+  Markdown *sections* for a natural-language question ("Live ND boot loop" returns the Live ND and boot
+  sections of three projects); `search_text` greps every file and reports the enclosing symbol.
+- **The workbench FTS index** (`query search --scope research`, `query research`, `query patches`):
+  every mention, every firmware address each file mentions, scoped to the projects of the camera whose
+  firmware you are studying, and linked to the function that contains it.
+
 ## Agents and MCP
 
 Any agent can use the CLI. For MCP clients, the workbench server and Gortex (one instance per scope):
@@ -121,6 +136,8 @@ $W cache configure https://github.com/OWNER/PRIVATE-REPO   # stored in the works
 $W cache status
 $W setup --camera OM-3 --save                              # generate if needed, then save
 $W cache save --firmware om3-1100
+$W cache save-bundle research                              # research index + research Gortex graph
+$W cache save-bundle firmware-graph                        # the private pseudocode Gortex graph
 ```
 
 `OMFW_PRIVATE_CACHE` overrides the configured remote. Saving checks GitHub's view of the repository and

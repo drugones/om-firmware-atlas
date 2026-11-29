@@ -179,40 +179,15 @@ def save(ws, slug, keep=2):
     existing = [s for s in snapshots(url, slug) if s['compat_key'] == key]
     generation = 1 + max([s['generation'] for s in existing] or [0])
     branch = 'workbench/%s/%s/g%04d' % (slug, key, generation)
-    work = ws.private / 'cache-upload' / slug
-    if work.exists():
-        shutil.rmtree(work)
-    work.mkdir(parents=True)
     started = time.time()
-    writer = PartWriter(work)
-    with tarfile.open(fileobj=writer, mode='w|gz', compresslevel=6) as archive:
-        for name in ENTRIES:
-            if (directory / name).exists():
-                archive.add(directory / name, arcname=name,
-                            filter=lambda info: None if '.lock' in Path(info.name).name else info)
-    writer.close()
     inventory = read_json(directory / 'inventory.json')
     export = read_json(directory / 'export/meta.json')
     manifest = {'schema': 'om-workbench-snapshot/1', 'compat': fields, 'compat_key': key, 'generation': generation,
                 'firmware': slug, 'stock_sha256': inventory['stock_sha256'],
                 'program_sha256': export['program_sha256'], 'functions': export['functions'],
                 'decompiled': export['decompiled'], 'analysis_key': state.get('inventory').get('analysis_key'),
-                'parts': writer.parts, 'archive_sha256': writer.total.hexdigest(),
-                'archive_bytes': sum(p['bytes'] for p in writer.parts), 'created_at': now(),
-                'remote_visibility_at_save': seen}
-    log('%s: packed %d parts, %.1f MB' % (slug, len(writer.parts), manifest['archive_bytes'] / 1e6))
-    git('init', '-q', work)
-    git('-C', work, 'checkout', '-q', '--orphan', 'snapshot')
-    identity = ['-c', 'user.name=om workbench cache', '-c', 'user.email=cache@invalid']
-    for part in writer.parts:  # one part per push keeps each request small
-        git('-C', work, 'add', part['file'])
-        git('-C', work, *identity, 'commit', '-q', '-m', '%s %s' % (branch, part['file']))
-        _push(work, url, branch)
-    write_json(work / 'manifest.json', manifest)
-    git('-C', work, 'add', 'manifest.json')
-    git('-C', work, *identity, 'commit', '-q', '-m', 'Complete ' + branch)
-    _push(work, url, branch)
-    shutil.rmtree(work)
+                'created_at': now(), 'remote_visibility_at_save': seen}
+    manifest = _upload(ws, url, branch, [(name, directory / name) for name in ENTRIES], manifest)
     for old in existing[max(keep - 1, 0):]:
         result = git('push', '-q', url, '--delete', old['branch'], check=False, capture_output=True)
         log(('pruned ' if result.returncode == 0 else 'could not delete (prune it from a local clone): ')
@@ -220,6 +195,80 @@ def save(ws, slug, keep=2):
     state.record('cache', 'done', key, branch=branch, saved_at=now(), seconds=round(time.time() - started),
                  archive_bytes=manifest['archive_bytes'])
     return {'branch': branch, 'bytes': manifest['archive_bytes'], 'seconds': round(time.time() - started)}
+
+
+def _upload(ws, url, branch, entries, manifest):
+    """Pack ENTRIES ([(arcname, path)]) into 95 MB parts and push them, one part per push, to BRANCH; then
+    MANIFEST (with the part list added) last, so a half-uploaded branch is never restored."""
+    work = ws.private / 'cache-upload' / branch.replace('/', '__')
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    writer = PartWriter(work)
+
+    def keep(info):  # regular files and folders only: no sockets, locks or links
+        if '.lock' in Path(info.name).name or not (info.isfile() or info.isdir()):
+            return None
+        return info
+
+    with tarfile.open(fileobj=writer, mode='w|gz', compresslevel=6) as archive:
+        for arcname, path in entries:
+            if Path(path).exists():
+                archive.add(path, arcname=arcname, filter=keep)
+    writer.close()
+    manifest = dict(manifest, parts=writer.parts, archive_sha256=writer.total.hexdigest(),
+                    archive_bytes=sum(p['bytes'] for p in writer.parts))
+    log('%s: packed %d parts, %.1f MB' % (branch, len(writer.parts), manifest['archive_bytes'] / 1e6))
+    git('init', '-q', work)
+    git('-C', work, 'checkout', '-q', '--orphan', 'snapshot')
+    identity = ['-c', 'user.name=om workbench cache', '-c', 'user.email=cache@invalid']
+    for part in writer.parts:
+        git('-C', work, 'add', part['file'])
+        git('-C', work, *identity, 'commit', '-q', '-m', '%s %s' % (branch, part['file']))
+        _push(work, url, branch)
+        (work / part['file']).unlink()  # pushed: free the space now
+    write_json(work / 'manifest.json', manifest)
+    git('-C', work, 'add', 'manifest.json')
+    git('-C', work, *identity, 'commit', '-q', '-m', 'Complete ' + branch)
+    _push(work, url, branch)
+    shutil.rmtree(work)
+    return manifest
+
+
+def _download(ws, url, snapshot):
+    """Fetch one snapshot branch. Returns (work dir, manifest), manifest None when incomplete."""
+    work = ws.private / 'cache-download' / snapshot['branch'].replace('/', '__')
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    git('init', '-q', work)
+    git('-C', work, 'fetch', '-q', '--depth', '1', url, snapshot['ref'])
+    git('-C', work, '-c', 'advice.detachedHead=false', 'checkout', '-q', 'FETCH_HEAD')
+    manifest = read_json(work / 'manifest.json')
+    if not manifest:
+        log('skipping incomplete snapshot ' + snapshot['branch'])
+    return work, manifest
+
+
+def _extract(work, manifest, branch, staging):
+    """Check every part and the whole archive, then unpack into STAGING (replaced)."""
+    total = hashlib.sha256()
+    for part in manifest['parts']:
+        path = work / part['file']
+        if sha256_file(path) != part['sha256'] or path.stat().st_size != part['bytes']:
+            raise WorkbenchError('part %s of %s is corrupt' % (part['file'], branch))
+        with open(path, 'rb') as handle:
+            for block in iter(lambda: handle.read(1 << 20), b''):
+                total.update(block)
+    if total.hexdigest() != manifest['archive_sha256']:
+        raise WorkbenchError('archive checksum mismatch in ' + branch)
+    if staging.exists():
+        shutil.rmtree(staging)
+    staging.mkdir(parents=True)
+    reader = io.BufferedReader(PartReader(work / p['file'] for p in manifest['parts']), 1 << 20)
+    with tarfile.open(fileobj=reader, mode='r|gz') as archive:
+        _safe_extract(archive, staging)
+    shutil.rmtree(work)
 
 
 def _push(work, url, branch):
@@ -249,16 +298,8 @@ def restore(ws, target):
     directory = ws.analysis_dir(slug)
     for snapshot in candidates:
         started = time.time()
-        work = ws.private / 'cache-download' / slug
-        if work.exists():
-            shutil.rmtree(work)
-        work.mkdir(parents=True)
-        git('init', '-q', work)
-        git('-C', work, 'fetch', '-q', '--depth', '1', url, snapshot['ref'])
-        git('-C', work, '-c', 'advice.detachedHead=false', 'checkout', '-q', 'FETCH_HEAD')
-        manifest = read_json(work / 'manifest.json')
+        work, manifest = _download(ws, url, snapshot)
         if not manifest:
-            log('skipping incomplete snapshot ' + snapshot['branch'])
             continue
         if manifest.get('compat') != fields:
             log('skipping snapshot with a mismatched manifest: ' + snapshot['branch'])
@@ -266,24 +307,8 @@ def restore(ws, target):
         if target['expected_sha256'] and manifest['stock_sha256'] != target['expected_sha256']:
             raise WorkbenchError('%s was made from stock %s, not the recorded %s' % (
                 snapshot['branch'], manifest['stock_sha256'], target['expected_sha256']))
-        total = hashlib.sha256()
-        for part in manifest['parts']:
-            path = work / part['file']
-            if sha256_file(path) != part['sha256'] or path.stat().st_size != part['bytes']:
-                raise WorkbenchError('part %s of %s is corrupt' % (part['file'], snapshot['branch']))
-            with open(path, 'rb') as handle:
-                for block in iter(lambda: handle.read(1 << 20), b''):
-                    total.update(block)
-        if total.hexdigest() != manifest['archive_sha256']:
-            raise WorkbenchError('archive checksum mismatch in ' + snapshot['branch'])
         staging = directory.with_name(directory.name + '.restoring')
-        if staging.exists():
-            shutil.rmtree(staging)
-        staging.mkdir(parents=True)
-        reader = io.BufferedReader(PartReader(work / p['file'] for p in manifest['parts']), 1 << 20)
-        with tarfile.open(fileobj=reader, mode='r|gz') as archive:
-            _safe_extract(archive, staging)
-        shutil.rmtree(work)
+        _extract(work, manifest, snapshot['branch'], staging)
         meta = read_json(staging / 'export/meta.json') or {}
         if meta.get('program_sha256') != manifest['program_sha256'] or meta.get('functions') != manifest['functions']:
             raise WorkbenchError('restored export disagrees with its manifest: ' + snapshot['branch'])
@@ -316,3 +341,115 @@ def status(ws):
     except WorkbenchError as exc:
         return {'configured': True, 'error': str(exc)}
     return {'configured': True, 'snapshots': [{k: s[k] for k in ('firmware', 'branch', 'compat_key')} for s in found]}
+
+
+# ---------------------------------------------------------------- bundles: indexes, not analyses
+#
+# research        the public research index (SQLite) and the public Gortex graph, with the revision of every
+#                 repository they were built from. Restore re-clones those revisions (public, fast) and
+#                 unpacks the indexes, so both describe exactly the files on disk.
+# firmware-graph  the private Gortex graph of pseudocode for the firmware it lists. Restore needs those
+#                 firmware's exports (restored or generated first) and re-stages them before unpacking.
+#
+# Gortex graphs record absolute paths, so they are reused only in a workspace at the same path (the
+# default ~/.cache/om-firmware-workbench in every cloud session); elsewhere the indexes are rebuilt.
+
+BUNDLES = ('research', 'firmware-graph')
+
+
+def bundle_compat(kind):
+    fields = {'schema': SCHEMA, 'bundle': kind, 'gortex': toolchain.PINS['gortex_version']}
+    return fields, hashlib.sha256(json.dumps(fields, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def save_bundle(ws, kind, keep=2):
+    from . import gortex, repos
+    if kind not in BUNDLES:
+        raise WorkbenchError('bundle is one of ' + ', '.join(BUNDLES))
+    url = remote(ws)
+    if not url:
+        raise WorkbenchError('no private cache configured')
+    seen = require_private(ws, url)
+    fields, key = bundle_compat(kind)
+    existing = [s for s in snapshots(url, '_' + kind) if s['compat_key'] == key]
+    branch = 'workbench/_%s/%s/g%04d' % (kind, key, 1 + max([s['generation'] for s in existing] or [0]))
+    started = time.time()
+    manifest = {'schema': 'om-workbench-bundle/1', 'bundle': kind, 'compat': fields, 'compat_key': key,
+                'workspace_root': str(ws.root), 'created_at': now(), 'remote_visibility_at_save': seen}
+    if kind == 'research':
+        import sqlite3
+        db = sqlite3.connect(str(ws.public_index()))
+        manifest['repositories'] = dict(db.execute('SELECT repo, revision FROM repositories'))
+        db.close()
+        mirror = ws.repos_dir() / 'xulfr__om-firmware-atlas'
+        if (mirror / '.git').is_dir():
+            manifest['gortex_atlas_mirror'] = repos.head(mirror)
+        gortex.stop(ws, 'public')  # a consistent store on disk
+        entries = [('index/research.sqlite', ws.public_index()), ('gortex-home', gortex.home(ws, 'public'))]
+    else:
+        source = gortex.private_sources(ws)
+        manifest['firmware'] = sorted(p.name for p in source.iterdir() if p.is_dir()) if source.is_dir() else []
+        if not manifest['firmware']:
+            raise WorkbenchError('no firmware in the private Gortex graph (workbench.py index --gortex first)')
+        manifest['program_sha256'] = {fw: read_json(ws.analysis_dir(fw) / 'export/meta.json')['program_sha256']
+                                      for fw in manifest['firmware']}
+        gortex.stop(ws, 'private')
+        entries = [('gortex-home', gortex.home(ws, 'private'))]
+    manifest = _upload(ws, url, branch, entries, manifest)
+    return {'branch': branch, 'bytes': manifest['archive_bytes'], 'seconds': round(time.time() - started)}
+
+
+def restore_bundle(ws, kind):
+    """Restore the newest compatible bundle. Returns a summary, or None when there is none."""
+    from . import gortex, repos
+    url = remote(ws)
+    if not url:
+        return None
+    fields, key = bundle_compat(kind)
+    for snapshot in [s for s in snapshots(url, '_' + kind) if s['compat_key'] == key]:
+        started = time.time()
+        if kind == 'firmware-graph':
+            peek, manifest = _download(ws, url, snapshot)
+            missing = [fw for fw in (manifest or {}).get('firmware', [])
+                       if (read_json(ws.analysis_dir(fw) / 'export/meta.json') or {}).get('program_sha256')
+                       != manifest['program_sha256'][fw]]
+            if not manifest or missing:
+                shutil.rmtree(peek)
+                log('firmware graph %s needs these analyses first: %s' % (snapshot['branch'], ', '.join(missing)))
+                return None
+            work = peek
+        else:
+            work, manifest = _download(ws, url, snapshot)
+            if not manifest:
+                continue
+        staging = ws.root / ('bundle-%s.restoring' % kind)
+        _extract(work, manifest, snapshot['branch'], staging)
+        same_place = manifest['workspace_root'] == str(ws.root)
+        result = {'branch': snapshot['branch'], 'gortex': 'restored' if same_place else
+                  'not reused: built for %s; rebuild with `index --gortex`' % manifest['workspace_root']}
+        if kind == 'research':
+            entries = {e['repo']: e for e in repos.entries()}
+            for repo, revision in manifest['repositories'].items():
+                if repo in entries and repos.local_path(ws, entries[repo]) != repos.ATLAS:
+                    repos.checkout(ws, entries[repo], revision)
+            if manifest.get('gortex_atlas_mirror'):
+                repos.checkout_path(ws.repos_dir() / 'xulfr__om-firmware-atlas',
+                                    'https://github.com/xulfr/om-firmware-atlas', manifest['gortex_atlas_mirror'])
+            ws.public_index().parent.mkdir(parents=True, exist_ok=True)
+            (staging / 'index/research.sqlite').replace(ws.public_index())
+            scope = 'public'
+        else:
+            for fw in manifest['firmware']:
+                gortex.stage_firmware(ws, fw, ws.analysis_dir(fw) / 'export')
+            scope = 'private'
+        if same_place:
+            gortex.stop(ws, scope)
+            target = gortex.home(ws, scope)
+            if target.exists():
+                shutil.rmtree(target)
+            (staging / 'gortex-home').replace(target)
+        shutil.rmtree(staging)
+        result['seconds'] = round(time.time() - started)
+        log('%s bundle restored from %s in %d s' % (kind, snapshot['branch'], result['seconds']))
+        return result
+    return None
