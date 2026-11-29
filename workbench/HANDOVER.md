@@ -11,8 +11,8 @@ Read this first when continuing the workbench. Plan and decisions: [PLAN.md](PLA
   validation harness, fresh-container script. `atlas.py check` and all tests pass.
 - **Atlas integration**: `firmware` job in `agents/jobs.yaml`, workflow `agents/workflows/firmware.md`,
   routing case, decision 0010, a pointer in `docs/research-with-ai.md`.
-- **Analyses**: see `python workbench/workbench.py status` in a workspace that has them, and the table in
-  VALIDATION.md. The maintainer's private cache holds the saved snapshots (`workbench/<firmware>/…`
+- **Analyses**: all ten Atlas firmware records analysed, exported, indexed and cached (table in
+  VALIDATION.md); `python workbench/workbench.py status` in a workspace that has them. The maintainer's private cache holds the saved snapshots (`workbench/<firmware>/…`
   branches); restore them with `workbench.py setup` once `OMFW_PRIVATE_CACHE` is set.
 
 ## What the private cache holds
@@ -20,9 +20,9 @@ Read this first when continuing the workbench. Plan and decisions: [PLAN.md](PLA
 Configured per workspace (`workbench.py cache configure URL`, or `OMFW_PRIVATE_CACHE`), never in a
 repository. `workbench.py cache status` lists it. As of 2026-11-29:
 
-- Ghidra analyses with exports, one branch each (`workbench/<firmware>/<compat>/g0001`): see
-  `cache status` for the current list (OM-3 1.1, OM-5 Mark II 1.1, OM-5 1.2, E-M5 III 1.7, E-P7 1.1,
-  E-M10 1.4, PEN-F 3.1 and the later ones as they finished).
+- Ghidra analyses with exports, one branch each (`workbench/<firmware>/<compat>/g0001`), for all ten
+  Atlas firmware records: OM-3 1.1, OM-5 Mark II 1.1, OM-5 1.2, E-M5 III 1.7, E-M1 III 1.6, E-P7 1.1,
+  PEN-F 3.1, E-M10 1.4, E-M10 II 1.4 and E-PM2 1.6.
 - `workbench/_research/…`: the research index, the research Gortex graph and the revision of every
   repository (re-cloned on restore).
 - `workbench/_firmware-graph/…`: the private Gortex graph of pseudocode for E-M5 III, OM-3, OM-5 and

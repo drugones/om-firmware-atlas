@@ -23,6 +23,33 @@ pointer-minus-string-offset histogram recovers the recorded bases exactly (E148 
 bases are labelled in `config/targets.json`. After analysis, the inferred E-M10 base scored 0.179 against the full image (732 of 4,090
 pointers land on string starts), the highest of any body, and gave 43,281 functions.
 
+## Coverage: every Atlas firmware record
+
+All ten firmware records were acquired, verified, analysed with `flat-main/1`, exported, indexed and saved
+to the private cache in one night, three analyses at a time on 4 cores (so times include contention).
+"Atlas addresses in functions" counts runtime addresses from Atlas reference records that fall inside an
+analysed function; the rest are tables, data, free space, or code that auto-analysis did not turn into a
+function (for example the OM-3 half-press hook at `0x60415216`, reported as `unmapped`). Base "config"
+means `config/targets.json` (inference or caduceus-om5), "record" an Atlas reference record.
+
+| Firmware | Base (source) | Functions | Decompile failures | Atlas addresses in functions | Analysis s | Export s | Cache MB |
+|---|---|---|---|---|---|---|---|
+| em1-iii-1600 | `0x60021020` (config) | 51174 | 35 | 0 / 0 | 1245 | 317 | 115 |
+| em10-1400 | `0x7d991020` (config) | 43281 | 1 | 0 / 0 | 887 | 289 | 83 |
+| em10-ii-1400 | `0x60021020` (record) | 42475 | 0 | 1 / 8 | 959 | 190 | 83 |
+| em5-iii-1700 | `0x60021020` (record) | 47250 | 4 | 27 / 37 | 751 | 341 | 105 |
+| ep7-1100 | `0x60020020` (record) | 49820 | 93 | 7 / 13 | 936 | 1276 | 111 |
+| epm2-1600 (container partly parsed) | `0x7e421020` (record) | 43410 | 1 | 1 / 1 | 666 | 217 | 73 |
+| om3-1100 | `0x60021020` (config) | 53957 | 1 | 12 / 21 | 1080 | 379 | 128 |
+| om5-1200 | `0x60021020` (record) | 50150 | 0 | 1 / 4 | 1074 | 340 | 116 |
+| om5-ii-1100 | `0x60021020` (config) | 50621 | 1 | 5 / 12 | 1442 | 318 | 116 |
+| pen-f-3101 | `0x60021020` (record) | 43281 | 1 | 5 / 8 | 887 | 201 | 87 |
+
+PEN-F and E-M10 having equal function counts and analysis times is a coincidence: instructions (2,593,446
+against 2,579,866), calls, strings, bases and program SHA-256 all differ. E-P7's long export comes from one
+shard of very large functions (93 decompile timeouts at 30 s). Total cache: about 1.0 GB of analyses
+plus the two index bundles (326 MB research, 310 MB firmware graph).
+
 ## Gortex
 
 **Pseudocode (E148, 5,000 functions, 20 shards).** Indexed in about 5 s: 5,020 nodes, 30,640 edges. Its
