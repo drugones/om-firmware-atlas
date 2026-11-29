@@ -1,0 +1,12 @@
+{
+  "schema": "om-workbench-observed/1",
+  "note": "SHA-256 and size of the update file OM's update server returned to the workbench, for firmware records that publish no SHA-256. An observation by this tool, not an Atlas fact: the Atlas records stay the authority and win when they state a digest. Every other file the workbench downloaded on the same day matched its Atlas digest.",
+  "observed_on": "2026-11-28",
+  "method": "OM update server (fw01.om-digitalsolutions.net firmware_demand request, as OM Workspace sends it)",
+  "firmware": {
+    "em10-1400": {"file": "OLY_E_113_1400_0000_0000.BIN", "bytes": 70254592, "sha256": "84d81b2dbd80ea2e94ec70e35acbba0e3193ccee8b51db14976fd0d9c4e3590c"},
+    "ep7-1100": {"file": "OLY_E_142_1100_0000_0000.BIN", "bytes": 111017984, "sha256": "9d1610124ad98f6edae4540182205f06c9c703d9033ef0c4f19847193f95eaeb"},
+    "om3-1100": {"file": "OLY_E_147_1100_0000_0000.BIN", "bytes": 240517120, "sha256": "8c133084414533159f587bf46bfb4152714c4074312a47c8d8503e33d605696d"},
+    "om5-1200": {"file": "OLY_E_144_1200_0000_0000.BIN", "bytes": 92274688, "sha256": "a0c91f3ac7caaf0925b2af609e711183cf3b5982b3333224bcef26c0c5943d11"}
+  }
+}
