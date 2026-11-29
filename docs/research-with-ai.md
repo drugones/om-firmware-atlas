@@ -19,3 +19,7 @@ Update https://github.com/xulfr/om-firmware-atlas with my findings from [commit,
 ```
 
 The repository instructions guide the agent through preparing a pull request for review. You can also [submit a source or correction](https://github.com/xulfr/om-firmware-atlas/issues/new?template=source.yml) or [report a camera result](report.md).
+
+## Analyse firmware yourself
+
+Developers who need the firmware itself, such as functions, calls or the same routine on another camera, can set up the [research workbench](https://github.com/xulfr/om-firmware-atlas/blob/main/workbench/README.md). It analyses OM's own update files with Ghidra on your computer and links what it finds to the Atlas and to community research. The firmware and everything made from it stay on your computer.

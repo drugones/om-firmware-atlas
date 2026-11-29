@@ -4,3 +4,11 @@ site/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Research workbench: private material belongs in the workspace outside this repository.
+# These patterns are a second line of defence (tests/test_workbench.py is the first).
+.workbench/
+*.gpr
+*.rep/
+OLY_E_*.BIN
+*.sqlite

@@ -13,5 +13,8 @@ jobs:
     workflow: agents/workflows/review-freshness.md
   write:
     role: agents/roles/editor.md
+  firmware:
+    role: agents/roles/researcher.md
+    workflow: agents/workflows/firmware.md
   community:
     role: agents/roles/researcher.md
