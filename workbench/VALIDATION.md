@@ -125,3 +125,16 @@ Ghidra Function ID was used through its hashing service directly (`FidService.ha
 function of every body, stored in SQLite and compared across all bodies at once. Building FID databases
 (`.fidb`) would add nothing here: they match against *named* library functions, while most firmware
 functions are unnamed and the comparison wanted is body to body.
+
+## Ghidra Version Tracking
+
+`validation/run.py vt A B` packs two analysed bodies into a scratch private project and runs Ghidra's
+`AutoVersionTrackingScript` headless (`WbPackGzf.java`, `WbVtDump.java`). Packing and importing each
+program takes about a minute. With the default correlator set, E-M5 III → OM-3 (47,250 and 53,957
+functions) had not finished after 18 minutes and the JVM (6 GB heap) was killed for lack of memory,
+with three analyses running alongside. Version Tracking is built for two versions of one program; across
+bodies, with tens of thousands of unnamed functions, its duplicate-function and reference correlators are
+the expensive part. The workbench's Function ID hash comparison answers the same first question (which
+functions have the same shape in another body) for all pairs of bodies at once, in milliseconds per
+function, from the exports. Use Version Tracking deliberately, on two firmware versions of one body or on
+a narrowed function set, when you need its implied matches and markup transfer.
