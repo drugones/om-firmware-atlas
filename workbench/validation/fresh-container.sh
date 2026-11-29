@@ -30,6 +30,8 @@ exec docker run --rm --network host $CA_ARGS $CACHE_ARGS \
     t1=\$(date +%s)
     python workbench/workbench.py query function image_entry --fw $FW > /tmp/q.json
     t2=\$(date +%s)
+    python workbench/workbench.py gortex run --scope public -- call search_symbols --arg query=malloc --arg limit=3 --quiet > /tmp/g.json || true
+    t3=\$(date +%s)
     python - <<'EOF'
 import json
 setup = json.load(open('/tmp/setup.json'))
@@ -43,5 +45,5 @@ print(json.dumps({'mode': '$MODE', 'firmware': '$FW', 'setup': setup['firmware']
                             for k, v in setup.get('index', {}).items() if k != 'public'},
                   'bundles': {k: setup.get(k) for k in ('research_bundle', 'firmware_graph_bundle')}}, indent=1))
 EOF
-    echo \"wall: clone+deps \$((t0-start)) s, setup \$((t1-t0)) s, first query \$((t2-t1)) s\"
+    echo \"wall: clone+deps \$((t0-start)) s, setup \$((t1-t0)) s, first query \$((t2-t1)) s, first Gortex query \$((t3-t2)) s (\$(wc -c < /tmp/g.json) bytes)\"
   "
