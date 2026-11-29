@@ -15,11 +15,28 @@ Read this first when continuing the workbench. Plan and decisions: [PLAN.md](PLA
   VALIDATION.md. The maintainer's private cache holds the saved snapshots (`workbench/<firmware>/…`
   branches); restore them with `workbench.py setup` once `OMFW_PRIVATE_CACHE` is set.
 
+## What the private cache holds
+
+Configured per workspace (`workbench.py cache configure URL`, or `OMFW_PRIVATE_CACHE`), never in a
+repository. `workbench.py cache status` lists it. As of 2026-11-29:
+
+- Ghidra analyses with exports, one branch each (`workbench/<firmware>/<compat>/g0001`): see
+  `cache status` for the current list (OM-3 1.1, OM-5 Mark II 1.1, OM-5 1.2, E-M5 III 1.7, E-P7 1.1,
+  E-M10 1.4, PEN-F 3.1 and the later ones as they finished).
+- `workbench/_research/…`: the research index, the research Gortex graph and the revision of every
+  repository (re-cloned on restore).
+- `workbench/_firmware-graph/…`: the private Gortex graph of pseudocode for E-M5 III, OM-3, OM-5 and
+  OM-5 Mark II.
+- Unchanged: caduceus-om5's own E148 native-section snapshot (`snapshots/E148-1100/…`).
+
 ## How to continue in a new session
 
 1. `pip install -r requirements.txt`; run the tests (`python -m unittest discover -s tests`).
-2. For firmware work, set `OMFW_PRIVATE_CACHE` (maintainers) and run
-   `python workbench/workbench.py setup --camera …`. Without a cache it regenerates.
+2. For firmware work, maintainers configure the cache, then set up only what the task needs:
+   `python workbench/workbench.py cache configure https://github.com/OWNER/PRIVATE-CACHE` and
+   `python workbench/workbench.py setup --camera "OM-5 Mark II" --camera OM-3 --firmware-graph`.
+   This restores analyses, indexes and both Gortex graphs in a few minutes. Without a cache it
+   regenerates (15-40 minutes per firmware).
 3. Record measurements in VALIDATION.md and update this file before ending the session.
 
 ## Known limits and follow-ups
