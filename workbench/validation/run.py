@@ -135,6 +135,54 @@ def tasks(ws, fw, address, name):
     return report
 
 
+def version_tracking(ws, source, dest):
+    """Run Ghidra's Auto Version Tracking between two analysed bodies in a scratch private project, then compare
+    its function matches with the workbench's Function ID / string candidates."""
+    import shutil
+    from wb.analyse import ghidra
+    work = ws.private / 'vt' / ('%s__%s' % (source, dest))
+    if work.exists():
+        shutil.rmtree(work)
+    (work / 'project').mkdir(parents=True)
+    timings = {}
+    for fw in (source, dest):
+        project_dir, project, program = project_for(ws, fw)
+        _, seconds = ghidra(ws, project_dir, project, ['-process', program, '-readOnly', '-noanalysis', '-scriptPath',
+                            GHIDRA_SCRIPTS, '-postScript', 'WbPackGzf.java', work / (fw + '.gzf')], work / (fw + '-pack.log'))
+        timings['pack_' + fw] = round(seconds)
+        _, seconds = ghidra(ws, work / 'project', 'vt', ['-import', work / (fw + '.gzf'), '-noanalysis'],
+                            work / (fw + '-import.log'))
+        timings['import_' + fw] = round(seconds)
+    vt_scripts = toolchain.ghidra_home(ws) / 'Ghidra/Features/VersionTracking/ghidra_scripts'
+    _, seconds = ghidra(ws, work / 'project', 'vt', [
+        '-process', dest + '.gzf', '-noanalysis', '-scriptPath', '%s;%s' % (vt_scripts, GHIDRA_SCRIPTS),
+        '-postScript', 'AutoVersionTrackingScript.java', '/', 'session', '/' + source + '.gzf',
+        '-postScript', 'WbVtDump.java', '/session', work / 'matches.jsonl'], work / 'autovt.log', maxmem='6G')
+    timings['auto_vt'] = round(seconds)
+    matches = [json.loads(line) for line in open(work / 'matches.jsonl')]
+    accepted = {(int(m['source'], 16), int(m['dest'], 16)) for m in matches if m['status'] == 'ACCEPTED'}
+    db = store.private_db(ws)
+    fid = set()
+    for addr, full, specific in db.execute('SELECT addr, fid_full, fid_specific FROM functions WHERE fw=? AND '
+                                           'fid_units>=8 AND fid_full IS NOT NULL', (source,)):
+        rows = db.execute('SELECT addr FROM functions WHERE fw=? AND fid_full=? AND fid_specific=?',
+                          (dest, full, specific)).fetchall()
+        mine = db.execute('SELECT count(*) FROM functions WHERE fw=? AND fid_full=? AND fid_specific=?',
+                          (source, full, specific)).fetchone()[0]
+        if len(rows) == 1 and mine == 1:
+            fid.add((addr, rows[0][0]))
+    sizes = dict(db.execute('SELECT fw, count(*) FROM functions WHERE fw IN (?,?) GROUP BY fw', (source, dest)))
+    db.close()
+    for path in work.glob('*.gzf'):
+        path.unlink()  # firmware copies; the scratch project stays private until removed
+    by_correlator = collections.Counter(m['correlator'] for m in matches)
+    return {'source': source, 'dest': dest, 'functions': sizes, 'timings_s': timings,
+            'vt_matches': len(matches), 'vt_accepted': len(accepted), 'by_correlator': dict(by_correlator),
+            'fid_exact_unique_pairs': len(fid), 'agree': len(fid & accepted),
+            'fid_only': len(fid - accepted), 'vt_only': len(accepted - fid),
+            'disagree_same_source': len({s for s, d in fid} & {s for s, d in accepted - fid})}
+
+
 def determinism(a, b):
     left, right = (json.loads(Path(p).read_text()) for p in (a, b))
     keys = ('program_sha256', 'functions', 'instructions', 'calls', 'strings', 'fid_hashed')
@@ -151,6 +199,8 @@ def main():
             ('om5-ii-1100', '0x60023818', 'malloc'), ('om3-1100', '0x60518381', 'colour builder'),
             ('ep7-1100', '0x60022782', 'malloc'), ('em5-iii-1700', '0x60021020', 'image entry'))
             if (ws.analysis_dir(row[0]) / 'export').is_dir()]
+    elif what == 'vt':
+        result = version_tracking(ws, sys.argv[2], sys.argv[3])
     elif what == 'determinism':
         result = determinism(sys.argv[2], sys.argv[3])
     else:
