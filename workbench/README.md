@@ -136,6 +136,8 @@ attached to the session.
 ```sh
 $W update                         # new Atlas firmware records, new OM releases, changed research repositories
 $W update --apply                 # re-sync and re-index only the repositories that changed
+                                  # and list the firmware addresses they newly mention, with the
+                                  # analysed function each falls in
 $W update --apply --analyse-new   # also set up firmware records that are new to this workspace
 $W status --remote                # coverage, failures, cache contents and upstream freshness
 ```

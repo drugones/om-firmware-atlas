@@ -172,9 +172,11 @@ def cmd_update(ws, args):
         applied = {}
         if changed:
             for entry in repos.entries(changed):
+                before = _mention_set(ws, entry['repo'])
                 row = repos.sync(ws, entry)
                 applied[entry['repo']] = dict(status=row['status'], files=repos.index(ws, entry)
                                               if row['status'] != 'unavailable' else 0)
+                applied[entry['repo']]['new_addresses'] = _new_mentions(ws, entry, before)
         report['applied_research'] = applied
         if args.analyse_new and report['firmware_not_set_up']:
             report['applied_firmware'] = cmd_setup(ws, _Args(
@@ -182,6 +184,35 @@ def cmd_update(ws, args):
                 stock_dir=args.stock_dir, no_download=False, threads=None, jobs=1, save=args.save,
                 no_research=True, gortex=False))
     return report
+
+
+def _mention_set(ws, repo):
+    db = store.public_db(ws, create=True)
+    rows = {(a, c) for a, c in db.execute('SELECT address, context FROM mentions WHERE repo=?', (repo,))}
+    db.close()
+    return rows
+
+
+def _new_mentions(ws, entry, before, limit=50):
+    """Address mentions the update added, each mapped to the containing function in every analysed firmware
+    of the repository's cameras: what an upstream change means for the firmware already studied."""
+    added = sorted(_mention_set(ws, entry['repo']) - before)
+    cameras = {c for p in entry['projects'] for c in repos._project_cameras(p)}
+    slugs = [t['id'] for t in catalog.targets().values() if t['camera_id'] in cameras and _complete(ws, t['id'])]
+    result = []
+    try:
+        db = store.private_db(ws) if slugs else None
+    except WorkbenchError:
+        db = None
+    for address, context in added[:limit]:
+        row = {'address': '0x%08x' % address, 'context': context[:160]}
+        if db:
+            row['functions'] = {s: '0x%08x' % f for s in slugs
+                                if (f := store.containing(db, s, address)) is not None}
+        result.append(row)
+    if db:
+        db.close()
+    return {'count': len(added), 'items': result}
 
 
 # ---------------------------------------------------------------- queries
