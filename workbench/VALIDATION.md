@@ -20,7 +20,8 @@ Runtime bases: six come from Atlas records. A string-pointer score (the share of
 land on string starts) is 0.05-0.12 at the right base and at most 0.015 at wrong ones; a
 pointer-minus-string-offset histogram recovers the recorded bases exactly (E148 `0x60021020`, E101
 `0x7e421020`) and gives `0x7d991020` for the E-M10 (E113), which matches none of the others. Inferred
-bases are labelled in `config/targets.json`.
+bases are labelled in `config/targets.json`. After analysis, the inferred E-M10 base scored 0.179 against the full image (732 of 4,090
+pointers land on string starts), the highest of any body, and gave 43,281 functions.
 
 ## Gortex
 
