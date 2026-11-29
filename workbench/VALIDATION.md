@@ -73,3 +73,41 @@ never treated as evidence.
 The restored container's export matched the saved one exactly: program SHA-256 `4097f577…f4be`, 47,250
 functions, 3,138,891 instructions, 234,582 calls. A restore checks every part's and the archive's SHA-256,
 then reopens the project read-only and compares its program SHA-256 and function count with the manifest.
+
+## Research tasks: workbench against the existing workflow
+
+The existing workflow is caduceus-om5's: a headless Ghidra JVM per query against a saved project
+(`find_refs.py`), and `grep -rn` over local clones for research. Same container, load average about 6
+(analyses running), so absolute times are pessimistic for both.
+
+| Task | Existing workflow | Workbench |
+|---|---|---|
+| OM-3 colour builder `0x60518381`: references | 23.5 s, refs only (83 tokens) | 0.7 s: callers, callees, strings, Atlas, 17 research mentions, 2 cross-body candidates (1,573 tokens) |
+| E-P7 `malloc` `0x60022782`: references | 17.0 s (715 tokens) | 1.1 s: 390 callers, 25 research mentions, 4 candidates (2,619 tokens) |
+| E-M5 III image entry: references | 17.4 s (69 tokens) | 2.0 s (2,356 tokens) |
+| Research mentioning the OM-3 builder | grep 1.95 s, 82 lines, 3,448 tokens, not camera-scoped | 0.28 s, 17 camera-scoped mentions, 1,458 tokens |
+| Research mentioning E-P7 `malloc` | grep 1.4 s, 534 lines, **152,123 tokens** (matches inside large JSON lines) | 0.45 s, 44 mentions, 3,648 tokens |
+| Research mentioning the E-M5 III base address | grep 1.4 s, 545 lines, **2,132,033 tokens** | 0.32 s, 162 mentions, 13,212 tokens |
+
+Repeated lines collapse: the OM-3 call site `0x60518615` appears in 279 places (every release's
+`patch.json`), returned as 47 distinct mentions, the live `firmware/build.py` hook first.
+
+## Cross-body discovery
+
+Ground truth from public sources only: functions the Atlas records on two bodies, and routine names shared
+by public linker scripts of different bodies (`validation/run.py crossbody`). A pair counts as found when
+the known address is among the candidates for the other body, and as top when it ranks first.
+
+| Pairs | Result |
+|---|---|
+| E-P7 ↔ OM-3, Atlas records (`malloc`, `free`, section loader), both directions | **6/6 top**, 11-34 ms each |
+
+Evidence was always `fid-full` (same instruction shape, different embedded constants, as expected when
+addresses differ between bodies) and/or a shared error string (`scheap_phyalloc: Size Over :`,
+`UserSub_FlashReadErr:`). No pair matched `fid-exact`: across bodies the specific hash, which includes
+constants, is not the useful signal.
+
+Ghidra Function ID was used through its hashing service directly (`FidService.hashFunction`) on every
+function of every body, stored in SQLite and compared across all bodies at once. Building FID databases
+(`.fidb`) would add nothing here: they match against *named* library functions, while most firmware
+functions are unnamed and the comparison wanted is body to body.

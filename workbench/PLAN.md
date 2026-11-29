@@ -59,7 +59,9 @@ Telemetry is off by default. Tested here on Ghidra pseudocode; see VALIDATION.md
 |---|---|---|
 | 0 | Review, plan, blocker check (firmware downloadable, toolchain, Gortex, private cache) | done |
 | 1 | CLI, Atlas catalogue, workspace and privacy guards, tests | done |
-| 2 | Acquisition, container inventory, generic import/analysis, export (functions, FID, calls, strings, pseudocode) for every Atlas firmware | see HANDOVER |
-| 3 | Private cache save/restore of analyses and exports | see HANDOVER |
-| 4 | Gortex validation on a subset, public and private indexes, research-to-function links, MCP | see HANDOVER |
-| 5 | Incremental update, Atlas integration (AGENTS.md, routes, decision), validation report, PR | see HANDOVER |
+| 2 | Acquisition, container inventory, generic import/analysis, export (functions, FID, calls, strings, pseudocode) for every Atlas firmware | done for the bodies listed in VALIDATION.md; the rest are queued or failed with a recorded reason |
+| 3 | Private cache save/restore of analyses and exports | done; fresh-container restore verified |
+| 4 | Gortex validation, public and private indexes, research-to-function links, MCP | done; Gortex kept optional (VALIDATION.md) |
+| 5 | Incremental update, Atlas integration (AGENTS routing, decision 0010), validation report, PR | done |
+
+Follow-ups are listed in [HANDOVER.md](HANDOVER.md).
