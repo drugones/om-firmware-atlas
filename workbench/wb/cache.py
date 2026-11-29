@@ -24,7 +24,7 @@ import urllib.error
 import urllib.request
 
 from . import analyse, toolchain
-from .common import SCHEMA, State, WorkbenchError, log, now, read_json, sha256_file, write_json
+from .common import GHIDRA_SCRIPTS, SCHEMA, State, WorkbenchError, log, now, read_json, sha256_file, write_json
 
 PART_BYTES = 95 * 1024 * 1024
 ENTRIES = ('projects', 'export', 'inventory.json', 'state.json')
@@ -287,6 +287,14 @@ def restore(ws, target):
         meta = read_json(staging / 'export/meta.json') or {}
         if meta.get('program_sha256') != manifest['program_sha256'] or meta.get('functions') != manifest['functions']:
             raise WorkbenchError('restored export disagrees with its manifest: ' + snapshot['branch'])
+        text, _ = analyse.ghidra(ws, staging / 'projects', slug, [
+            '-process', 'main.bin', '-readOnly', '-noanalysis', '-scriptPath', GHIDRA_SCRIPTS,
+            '-postScript', 'WbCheck.java'], staging / 'logs/restore-check.log')
+        check = analyse.marker(text, 'WB_CHECK') or {}
+        if check.get('program_sha256') != manifest['program_sha256'] or check.get('functions') != manifest['functions']:
+            rejected = directory.with_name(directory.name + '.rejected-%d' % time.time())
+            staging.rename(rejected)
+            raise WorkbenchError('restored project does not match its manifest (%s); moved to %s' % (check, rejected))
         if directory.exists():
             shutil.move(str(directory), str(directory.with_name(directory.name + '.replaced-%d' % time.time())))
         staging.rename(directory)
