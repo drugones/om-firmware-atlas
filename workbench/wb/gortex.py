@@ -110,8 +110,11 @@ def atlas_mirror(ws):
     mirror = ws.repos_dir() / 'xulfr__om-firmware-atlas'
     if not (mirror / '.git').is_dir():
         subprocess.run(['git', 'clone', '-q', '--depth', '1', 'file://' + str(ATLAS), str(mirror)], check=True)
-    else:
-        subprocess.run(['git', '-C', str(mirror), 'pull', '-q', '--ff-only'], check=False)
+    else:  # a restored mirror is detached at a pinned commit: move it to the checkout's current commit
+        subprocess.run(['git', '-C', str(mirror), 'fetch', '-q', '--depth', '1', 'file://' + str(ATLAS), 'HEAD'],
+                       check=False, capture_output=True)
+        subprocess.run(['git', '-C', str(mirror), '-c', 'advice.detachedHead=false', 'checkout', '-q', '--force',
+                        'FETCH_HEAD'], check=False, capture_output=True)
     return mirror
 
 

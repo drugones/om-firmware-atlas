@@ -38,7 +38,10 @@ q = json.load(open('/tmp/q.json'))
 print(json.dumps({'mode': '$MODE', 'firmware': '$FW', 'setup': setup['firmware'], 'seconds_setup': setup['seconds'],
                   'program_sha256': meta['program_sha256'], 'functions': meta['functions'],
                   'instructions': meta['instructions'], 'calls': meta['calls'], 'decompiled': meta['decompiled'],
-                  'first_query_callees': q['callees']['count']}, indent=1))
+                  'first_query_callees': q['callees']['count'],
+                  'index': {k: (v if not isinstance(v, dict) else {x: y for x, y in v.items() if x in ('seconds', 'error', 'status')})
+                            for k, v in setup.get('index', {}).items() if k != 'public'},
+                  'bundles': {k: setup.get(k) for k in ('research_bundle', 'firmware_graph_bundle')}}, indent=1))
 EOF
     echo \"wall: clone+deps \$((t0-start)) s, setup \$((t1-t0)) s, first query \$((t2-t1)) s\"
   "
