@@ -49,15 +49,29 @@ run from the Atlas checkout searched only the Atlas, and is discarded). Correctl
 | `fopen` | 19 symbols in 5 repos, 9 name matches, 9.7 KB | 254 files in 13 repos |
 | `malloc` | 16 symbols in 4 repos, 6 name matches | 357 files in 13 repos |
 
-Gortex returns definitions as structured symbols, a compact answer to "where is this implemented". FTS
-returns every mention, the right answer to "who has written about this", and catches names that live in
-comments, tables, linker scripts and prose, which this corpus is mostly made of. Queries take 0.1-3.5 s
-(Gortex) and 0.1-0.9 s (FTS).
+That table compares Gortex's *symbol* search only. Gortex indexes more than code symbols, and its other
+two search modes change the picture:
 
-**Decision.** Gortex stays optional (`--gortex`): for definitions and code navigation in the research
-repositories' own tooling (Python, C, assembly, JavaScript), and for agents that prefer its MCP tools. The default research path is Ghidra's
-exports in SQLite plus the public FTS index, served by the workbench's own MCP server. Gortex's graphs are
-never treated as evidence.
+| Term | Gortex `search_text` (files, repos) | SQLite FTS (files, repos) |
+|---|---|---|
+| `scheap_phyalloc` | 13 files, 5 repos (1.0 s) | 12 files, 4 repos |
+| `color_builder` | 137 files, 7 repos, 30 hits with enclosing symbol (1.0 s) | 136 files, 6 repos |
+| `0x60518615` | 182 files, 5 repos (6.8 s) | 182 files, 5 repos |
+| `LOOKS.BIN`, `Live ND` | truncated by its response budget (164 and 144 rows) | 543 and 150 files |
+
+`search_text` reaches the same files as FTS and, for code, names the enclosing function. `search_symbols`
+with `corpus: "docs"` ranks Markdown *sections* across repositories for a natural-language question,
+which the FTS index (ranking whole files) does not: "Live ND boot loop" returns the Live ND sections of
+olympus-firmware-notes, tadejs/caduceus-om5 and caduceus-ep7 and the notes' boot-and-sections page;
+"focus stacking lens check" returns the feature, patch and technical pages for it.
+
+**Decision (revised after this test).** For the research repositories, Gortex is the default search
+layer: `setup` builds its graph (`--no-gortex` skips it) and the private cache keeps it as the `research`
+bundle. The FTS index stays for what Gortex does not do: every firmware address mentioned in every
+file, scoped to the camera's projects and linked to the containing function (`query research`,
+`query patches`). For pseudocode, Gortex re-derives Ghidra's graph exactly and adds nothing Ghidra's
+exports lack, so the firmware graph is opt-in (`--firmware-graph`) for agents that prefer its tools;
+the cache keeps it as the `firmware-graph` bundle. Gortex's inferred edges are never treated as evidence.
 
 ## Restore and initialisation
 

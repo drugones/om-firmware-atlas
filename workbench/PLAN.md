@@ -42,7 +42,8 @@ Telemetry is off by default. Tested here on Ghidra pseudocode; see VALIDATION.md
    The workbench's config adds only what the records lack, each value labelled as a workbench
    observation or inference (`config/acquisition-observed.json`, `config/targets.json`).
 2. **Ghidra is the authority for binary relationships**; its exports go into an SQLite index with explicit
-   provenance labels. Gortex is a navigation and search layer, and its inferred edges are leads.
+   provenance labels. Gortex is the search layer for the research repositories (code, docs sections,
+   text) and optional over pseudocode; its inferred edges are leads (VALIDATION.md).
 3. **One generic recipe for every body** (`flat-main/1`), so results are comparable across bodies. It maps
    the whole expanded main image, which is less precise than caduceus-om5's E148 native-section recipe:
    that project remains the reference for E148 placement work.
