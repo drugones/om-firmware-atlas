@@ -2,16 +2,16 @@
 
 # EPM2Mod releases
 
-Installer releases through the final v2026.11.20 and the pre-releases v2026.11.20-rc.6 and v2026.11.25-rc.1.
+Installer releases through the final v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02.
 
 **[Open original source](https://github.com/cfu288/EPM2Mod/releases)**
 
-**Kind:** github release. **Locator:** Release listing through v2026.11.25-rc.1.
+**Kind:** github release. **Locator:** Release listing through v2026.11.30; the release pages could not be fetched on 2026-12-02, so v2026.11.30 was reviewed from the repository at its tag (source.epm2.install-v20261130) and tags from git.
 
-**Revision / release:** `v2026.11.25-rc.1`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `v2026.11.30`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.

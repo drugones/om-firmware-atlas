@@ -12,7 +12,7 @@ Open only the matching route.
 | [Caduceus port for the original OM-5 (tadejs)](caduceus-om5-tadejs.md) | Original OM-5 1.2 port work on a Caduceus E-P7 fork; camera safety ladder passed, no features released. |
 | [OM-3 downstream experiments](camera-stuff.md) | Downstream experiments intended to send fixes upstream. |
 | [db firmware / om-c-firmware](db-firmware.md) | Release-centred controls, localisation and other modifications. |
-| [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mod builder for E-M1 III firmware 1.6; after a short pause the author reports the project continuing, with Fill and Manual flash in handheld High Res in 1.18. |
+| [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md) | Mod builder for E-M1 III firmware 1.6; the latest is mod-builder-1.24, and from 2026-11-30 the author says they will work on it only sporadically. |
 | [Oly Firmware Notes and Mods (E-M5 Mark III)](em5-iii-notes.md) | A research wiki on E-M5 III 1.7 firmware and hardware, with advice on how mods can be made. |
 | [EPM2Mod](epm2mod.md) | Firmware mod for the 2012 PEN E-PM2 with film simulations, interval shooting, level gauge and focus peaking. |
 | [fenykl](fenykl.md) | Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4. |

@@ -2,16 +2,16 @@
 
 # E-M1 III mod pack
 
-The builder's 19 mods on the main branch on 2026-11-24, with plainer titles and descriptions and the SHA-256 it requires of stock 1.6. The per-mod camera notes are now empty; the builder README keeps the camera status table.
+The builder's 21 mods on the main branch on 2026-11-29, adding an untested Art Filter stage editor and a second long-press option after mod-builder-1.24, with the SHA-256 required of stock 1.6 and the owner's camera note per mod where given.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/builder/mods.json)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/builder/mods.json)**
 
 **Kind:** github file. **Locator:** builder/mods.json: firmware and each mod's title, description and camera fields.
 
-**Revision / release:** `64ebb28d23e4d5aa11d3350774aa9c76a137fea0`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `eea9212fc375276e0a1d57bb1694e8ccac9972e6`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Summarised metadata only; no edit lists, code or firmware imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.

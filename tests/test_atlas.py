@@ -280,7 +280,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("[Ghidra MN103", research)
         self.assertNotIn("[Ghidra MN103", showcase)
         self.assertNotIn("v0.2.0-alpha1", showcase)
-        self.assertIn("dbv0.4.6", showcase)
+        self.assertIn(latest_release(self.catalogue.records["project.db-firmware"], "camera.om5")["tag"], showcase)
         self.assertIn("No camera test recorded for this release.", showcase)
         self.assertIn("## In development", showcase)
         self.assertIn("Read release notes", showcase)
@@ -338,6 +338,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_latest_release_is_chronological_and_camera_specific(self):
         project = copy.deepcopy(self.catalogue.records["project.db-firmware"])
+        # Start from dbv0.4.6 so later releases do not change the scenario: OM-3 skips it for an older shared release.
+        project["releases"] = project["releases"][next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.6"):]
         release = latest_release(project)
         historical = next(r for r in project["releases"] if r["tag"] == "dbv0.4.3")
         newest = next(r for r in project["releases"] if r["tag"] == "dbv0.4.6")
@@ -364,6 +366,7 @@ class AtlasTests(unittest.TestCase):
         # Recreate the catalogue before the follow-up releases.
         failed_index = next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.3")
         project["releases"] = project["releases"][failed_index:]
+        failed_date = project["releases"][0]["date"]
         pages = render(self.catalogue)
         warning = "The project reports that this build does not work on this camera."
         for camera in ("om5", "om5-ii"):
@@ -376,6 +379,10 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(warning, project)
             self.assertIn("Read release notes", project)
             self.assertNotIn("**Get it:**", project)
+        # The directory lists only the newest few releases; keep other projects' later releases out of that window.
+        for other in self.catalogue.of_type("project"):
+            if other["id"] != "project.db-firmware":
+                other["releases"] = [r for r in other.get("releases", []) if r["date"] <= failed_date]
         self.assertIn(warning, camera_updates(self.catalogue, "views/cameras/index.md"))
         latest_release(self.catalogue.records["project.db-firmware"])["camera_limits"]["camera.pen-f"] = "features-unspecified"
         self.assertTrue(any("limitation outside" in error for error in self.catalogue.validate()))

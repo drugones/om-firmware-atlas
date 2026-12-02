@@ -4,12 +4,12 @@
 
 Loader flashed once; core and modules then run from the SD card.
 
-[Contribution home](https://github.com/necrostaz/omkit/issues). Release v0.1.0 (2026-11-20) for the OM-5 Mark II on firmware 1.1. The developers report the loader patch running on their camera since 2026-10-30 and starting core on every full power-on. Wi-Fi and USB start paths are not verified, and the project calls itself young software.
+[Contribution home](https://github.com/necrostaz/omkit/issues). Release v0.2.0 (2026-11-27) for the OM-5 Mark II on firmware 1.1 adds Bloom and Halation to the film look's stills and makes releases slimmer release builds; v0.1.0 came out on 2026-11-20. The developers report the loader patch running on their camera since 2026-10-30 and starting core on every full power-on, and say the power-lever issue (#2) no longer happens on the camera with the 0.2.0 release build, though its mechanism is not proven. Wi-Fi and USB start paths are not verified, and the project calls itself young software.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [omkit.yaml](../../../records/projects/omkit.yaml) | Project scope, related work and contribution destination | 5,981 | ~1,496 |
-| [omkit.yaml](../../../records/sources/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 9,028 | ~2,257 |
+| [omkit.yaml](../../../records/projects/omkit.yaml) | Project scope, related work and contribution destination | 7,684 | ~1,921 |
+| [omkit.yaml](../../../records/sources/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 9,425 | ~2,357 |
 | [omkit.yaml](../../../records/evidence/omkit.yaml) | Find the relevant source/observation ID; use bounded reads | 2,273 | ~569 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -4,14 +4,14 @@
 
 Current stable release, camera scope, features and owner installation guidance.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/d14f4e3dcc77a22385b3c7d36d65189c000dd175/README.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `d14f4e3dcc77a22385b3c7d36d65189c000dd175`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `5f5d972cc326873ebee7c3011651140319a5e474`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.

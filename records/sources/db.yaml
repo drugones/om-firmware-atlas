@@ -21,18 +21,20 @@ records:
 - type: source
   id: source.db.releases
   title: db firmware releases
-  summary: Beta release notes through v0.4.6, in Korean and English.
+  summary: Beta release notes through v0.4.7, in Korean and English.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
+  last_reviewed: '2026-12-02'
   url: https://github.com/azqeurio/om-c-firmware/releases
   source_kind: github-release
   upstream_repo: azqeurio/om-c-firmware
-  revision: dbv0.4.6
-  locator: Release listing through dbv0.4.6
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
-  published_on: '2026-11-25'
+  revision: dbv0.4.7
+  locator: Release listing through dbv0.4.7; the v0.4.7 notes were reviewed from the project's support server
+    (source.db.catalog047) because the GitHub release pages could not be fetched on 2026-12-02. dbv0.4.6b is listed
+    upstream but its notes were not reviewed.
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-28'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -175,3 +177,23 @@ records:
   last_checked: '2026-11-24'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.db.catalog047
+  title: db firmware support server, v0.4.7 notes and feature catalogue
+  summary: The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list
+    used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for
+    the OM-5 Mark II features on 2026-12-02.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-02'
+  url: https://db-firmware-support.vercel.app/api/catalog
+  source_kind: web-page
+  upstream_repo: azqeurio/om-c-firmware
+  revision: null
+  locator: JSON fields notes (release db firmware 0.4.7) and catalog (entries om5ii-1.1, om5-om5iiport-1.2, om3-1.1,
+    em1iii-1.6, ep7-1.1); the report page at https://db-firmware-support.vercel.app/en
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-27'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes and feature list; no code, firmware or executables imported.

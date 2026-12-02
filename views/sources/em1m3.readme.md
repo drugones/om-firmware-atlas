@@ -2,16 +2,16 @@
 
 # E-M1 III repository status note
 
-The author states the project continues, now worked on locally, and that the newest version adds Fill Flash to handheld High Res. Replaces the 2026-11-20 inactive note.
+From 2026-11-30 the README says the author would rather not continue, will work on it only sporadically, and calls the firmware fully functional without major bugs; it lists the latest release's features and notes a Windows virus warning the author calls a false positive. Replaces the 2026-11-21 note that the project continues.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/README.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `ae16f3d2836e7273164c7cd3497237117c8b9ff9`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `eea9212fc375276e0a1d57bb1694e8ccac9972e6`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and summarised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.

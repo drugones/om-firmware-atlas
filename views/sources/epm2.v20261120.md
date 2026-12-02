@@ -2,7 +2,7 @@
 
 # EPM2Mod 2026.11.20
 
-Final release of the 2026.11.20 installer, with its firmware digest and the features of the films-twelve-off build.
+Final release of the 2026.11.20 installer, with its firmware digest and the features of the films-twelve-off build. Historical: the v2026.11.20 tag was no longer in the repository on 2026-12-02 and the release page returned 404 to the 2026-11-30 check.
 
 **[Open original source](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20)**
 

@@ -4,14 +4,14 @@
 
 Advertised modifications and feature-specific limitations.
 
-**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/README.md)**
+**[Open original source](https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `6b421a4a06c47f635bf84d4940e2cdb660dabb06`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `1bda928f9740299937e95f37d3d0cbe38220a360`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/ep7.yaml) · Substantively reviewed: 2026-12-02.

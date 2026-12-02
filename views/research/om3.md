@@ -27,9 +27,9 @@ E147 · Stock firmware 1.1 · build 1100
 
 **No camera test recorded**
 
-Claim · [OM-3 Film Rolls from the card, v0.41-beta2 and beta3](../capabilities/om3-film-rolls.md)
+Claim · [OM-3 Film Rolls from the card, v0.41-beta2 to beta4](../capabilities/om3-film-rolls.md)
 
-Project and build · [Caduceus for OM-3](../projects/caduceus-om3.md#for-om3) / v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1)
+Project and build · [Caduceus for OM-3](../projects/caduceus-om3.md#for-om3) / v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1); v0.41-beta4 (framing-lines-3)
 
 Availability · published release
 

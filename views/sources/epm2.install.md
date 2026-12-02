@@ -2,16 +2,16 @@
 
 # EPM2Mod pinned build
 
-The pinned build film-tables-fix (cold-start-fix before 2026-11-25), its feature set, the camera-test date and the stock and as-tested build SHA-256s.
+The pinned build snap-focus (light-box-dial at v2026.11.30, film-tables-fix on 2026-11-25), the camera-test date and the stock and as-tested build SHA-256s.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/e1ef5acc1962d89d2f0d3c4b622e5f675c76320f/docs/user/install.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/user/install.md)**
 
 **Kind:** github file. **Locator:** docs/user/install.md.
 
-**Revision / release:** `e1ef5acc1962d89d2f0d3c4b622e5f675c76320f`. **Retrieved:** 2026-11-26. **Last source check:** 2026-11-26.
+**Revision / release:** `1a491e2a341a667bee605d041252389e422f36c3`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.

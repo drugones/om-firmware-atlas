@@ -21,15 +21,15 @@ Model E142
 
 On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.
 
-**v0.35** · Stock firmware 1.1
+**v0.36.1**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Beta. Known issue, the full Colour Profile page does not show film names properly; pick films from the colour wheel in the Super Control Panel. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
+Beta. The maintainer's notes report emulator checks for this release, not a camera test. Known issue from v0.36, in XPan (65:24) moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
-[Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/7ae6366e1c48a5557f586728c2148f71ee61016f/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35)
+[Read release notes](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -55,19 +55,19 @@ Eight Standard 1.2 looks, rendered by the Control Panel's preview. The preview a
 
 Quasi-LUT and DBLink, Hybrid Shutter.
 
-**dbv0.4.6**
+**dbv0.4.7**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes give no test result, on a camera or in simulation, for these changes.
+Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Quasi-LUT and DBLink.** Quasi-LUT with DBLink transfer. On OM-3, v0.4.3b adds power-cycle persistence for the on/off state and selected slot. v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
 - **Hybrid Shutter.** Switches to the electronic shutter on overexposure in P or A mode and, since v0.4.3, below the slowest mechanical speed in S or M mode. In v0.4.3b the project adds retention of the selected mode across power cycles.
 
 </details>

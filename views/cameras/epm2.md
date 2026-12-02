@@ -21,15 +21,15 @@ Model E101
 
 Film simulations, Interval shooting, Level gauge.
 
-**v2026.11.25-rc.1 (pre-release)**
+**v2026.12.02-rc.1 (pre-release)**
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [film-tables-fix](../evidence/epm2-film-tables-fix.md).
 
-Unofficial pre-release for the Olympus PEN E-PM2. The owner's test bodies never showed the slow start.
+Unofficial pre-release for the Olympus PEN E-PM2.
 { .release-warning }
 
-[Read release notes](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.25-rc.1)
+[Read release notes](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

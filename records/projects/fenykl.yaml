@@ -21,7 +21,7 @@ records:
   - platform
   - capture
   - tooling
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-02'
   url: https://github.com/atx/fenykl
   kind: mod
   camera_ids:
@@ -99,6 +99,13 @@ records:
     camera_ids: *id001
     status: testing
     source_ref: source.fenykl.devmon
+  - name: Pixel-art Picture Modes
+    summary: Three extra entries in the stock Picture Mode list (Pixel Crisp, Arcade-32, Handheld-4) that pixelize
+      the live view and stills with the camera's DSP. The SDK notes say the preview, stills and Rec View ran on the
+      camera with all three looks.
+    camera_ids: *id001
+    status: testing
+    source_ref: source.fenykl.sdk
   images:
   - path: assets/projects/fenykl/main-info-screen.jpg
     alt: The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped

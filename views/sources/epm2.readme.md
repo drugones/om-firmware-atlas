@@ -2,16 +2,16 @@
 
 # EPM2Mod overview
 
-Features, install routes, the landscape of other projects and the AI-assistance note.
+Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS and experimental snap focus), install routes, the landscape of other projects and the AI-assistance note.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/ccbad1a4637a3fa17d1fbedc2db3923513c0314d/README.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `ccbad1a4637a3fa17d1fbedc2db3923513c0314d`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `1a491e2a341a667bee605d041252389e422f36c3`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.

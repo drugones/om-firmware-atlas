@@ -2,16 +2,16 @@
 
 # Caduceus OM-5 roadmap
 
-Implemented, planned, deferred and open work for the OM-5 Mark II and original OM-5, with the v0.2.0 priorities.
+Implemented, planned, deferred and open work for the OM-5 Mark II and original OM-5, with the v0.2.0 priorities, the owner's 2026-11-28 choice of OM-3 Caduceus parity as the next step, and a bird-detection AF feasibility note.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/ROADMAP.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/ROADMAP.md)**
 
 **Kind:** github file. **Locator:** ROADMAP.md: first priority and second stage.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-20. **Last source check:** 2026-11-21.
+**Revision / release:** `a4a59df2f49527a26f7d901c80fede4b5e162fca`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Attributed summary; statuses are the owner's own.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-02.

@@ -2,16 +2,16 @@
 
 # OM-5 Mark II v0.2.0 development handover
 
-v0.2.0 development log: owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved) and the v0.2.0-alpha1 result.
+v0.2.0 development log: owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/HANDOVER.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/HANDOVER.md)**
 
 **Kind:** github file. **Locator:** HANDOVER.md.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `a4a59df2f49527a26f7d901c80fede4b5e162fca`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Attributed synthesis of upstream documentation.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-02.

@@ -5,6 +5,7 @@ records:
   title: db firmware / om-c-firmware
   summary: Release-centred controls, localisation and other modifications.
   source_refs:
+  - source.db.catalog047
   - source.db.release041
   - source.db.releases
   - source.db.release042
@@ -19,7 +20,7 @@ records:
   - capture
   - colour
   - patching
-  last_reviewed: '2026-11-25'
+  last_reviewed: '2026-12-02'
   url: https://github.com/azqeurio/om-c-firmware
   kind: mod
   camera_ids:
@@ -30,9 +31,11 @@ records:
   - camera.pen-f
   - camera.em1-iii
   contribution_home: https://github.com/azqeurio/om-c-firmware/issues
-  status_summary: The latest reviewed release is v0.4.6 beta, which lists Quasi-LUT on six more bodies, most of a
-    new user interface ported to the E-M1 Mark III, and focus stacking with any lens on bodies that support it. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other
-    models are checked in offline simulation. The release notes add no physical-camera result.
+  status_summary: The latest reviewed release is v0.4.7 beta (2026-11-28). It gives Quasi LUT one set of on-screen
+    controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user
+    interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the
+    OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only;
+    other models are checked in offline simulation.
   related_projects: []
   tagline: Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst
     rates.
@@ -40,7 +43,9 @@ records:
   - camera_id: camera.om5
     note: "Beta patches include Panasonic aperture rings, Korean menus and Hybrid Shutter. The Mark II-based port’s boot fix has only simulator and emulator results in the release notes."
   - camera_id: camera.om5-ii
-    note: "Korean menus and Hybrid Shutter, both beta."
+    note: "Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom
+      files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and
+      AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only."
   - camera_id: camera.pen-f
     note: "No PEN-F feature is catalogued."
   - camera_id: camera.em1-iii
@@ -61,6 +66,10 @@ records:
   - The maintainer reports power-cycle persistence for Hybrid Shutter and Quasi-LUT in v0.4.3b, then a simulated OM-5 boot fix in v0.4.4 and follow-up fixes in v0.4.4b.
   - v0.4.6 adds Quasi-LUT to the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7. The Korean
     notes say most of the new user interface is ported to the E-M1 Mark III; the English notes leave out "most".
+  - 'v0.4.7 unifies the Quasi LUT controls on seven bodies: a Q1 to Q8 badge in live view and the viewfinder, a
+    selection bar on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness. It also ports the
+    OM-5 Mark II / OM-1 style interface to eight bodies and changes AF tracking on the Mark II-based OM-1. The notes
+    mark all of these emulator-tested and unverified on hardware.'
   maintainers:
   - label: azqeurio
     url: https://github.com/azqeurio
@@ -86,8 +95,11 @@ records:
     since: null
     source_ref: source.db.releases
   - name: Quasi-LUT and DBLink
-    summary: Quasi-LUT with DBLink transfer. On OM-3, v0.4.3b adds power-cycle persistence for the on/off state and
-      selected slot. v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
+    summary: Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate
+      presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves),
+      so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds
+      power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1
+      Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
     camera_ids:
     - camera.om3
     - camera.om5
@@ -96,7 +108,16 @@ records:
     - camera.ep7
     status: beta
     since: dbv0.4.1
-    source_ref: source.db.release046
+    source_ref: source.db.catalog047
+  - name: Flash/drive and AF/metering buttons on the dials
+    summary: The OM-5 Mark II's Flash/drive and AF/Meter buttons appear in Button Function and set flash mode and
+      drive, or metering and AF mode, with the dials; also on the Mark II-based OM-5.
+    camera_ids:
+    - camera.om5-ii
+    - camera.om5
+    status: beta
+    since: dbv0.4.7
+    source_ref: source.db.catalog047
   - name: Focus stacking with any lens
     summary: v0.4.6 removes the lens restriction on in-camera focus stacking on the bodies that support it. The notes do
       not list those bodies.
@@ -142,6 +163,26 @@ records:
     since: dbv0.4.2
     source_ref: source.db.release043b
   releases:
+  - tag: dbv0.4.7
+    title: db firmware v0.4.7 beta
+    date: '2026-11-28'
+    url: https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7
+    prerelease: false
+    camera_ids:
+    - camera.om5
+    - camera.om5-ii
+    - camera.om3
+    - camera.em1-iii
+    - camera.ep7
+    highlights:
+    - 'Quasi LUT gets the same controls on seven bodies, including the OM-5 Mark II: a Q1 to Q8 badge, a selection bar
+      on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness.'
+    - Ports the OM-5 Mark II / OM-1 style interface to eight bodies, among them the E-P7, E-M5 Mark III and E-M10
+      Mark IV, and adds dial functions for the OM-5 Mark II's Flash/drive and AF/Meter buttons.
+    - Reports focus stacking with any lens working on the Mark II-based OM-1 and repackaged for 13 profiles.
+    warning: Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as
+      emulator-tested and unverified on hardware.
+    source_ref: source.db.catalog047
   - tag: dbv0.4.6
     title: db firmware v0.4.6 beta
     date: '2026-11-25'

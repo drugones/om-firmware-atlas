@@ -55,15 +55,15 @@ A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
 
 Card-loaded core and modules, Creative profiles (CREATPRF), Film look (FILMLOOK).
 
-**v0.1.0** · Stock firmware 1.1
+**v0.2.0** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Never interrupt the firmware update; a power loss while writing leaves no known recovery path.
+Unofficial; only for the OM-5 Mark II on firmware 1.1. Updating copies the release's OMKIT.INI over the card's, so save your own settings first. Going back to 0.1.0 drops FILMLOOK edits made since the update.
 { .release-warning }
 
-[Install guide](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.1.0)
+[Install guide](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.2.0)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -81,23 +81,23 @@ Unofficial; only for the OM-5 Mark II on firmware 1.1. Never interrupt the firmw
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-Korean menus and Hybrid Shutter, both beta.
+Korean menus, Hybrid Shutter and, since v0.4.6, Quasi LUT looks converted from .cube, .xmp or Lightroom files on the desktop; v0.4.7 adds Quasi LUT's on-screen slot controls and dial functions for the Flash/drive and AF/metering buttons. All beta; the 0.4.7 changes are emulator-tested only.
 
-**dbv0.4.6**
+**dbv0.4.7**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes give no test result, on a camera or in simulation, for these changes.
+Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
 - **Korean menus.** Korean language support on several bodies.
-- **Quasi-LUT and DBLink.** Quasi-LUT with DBLink transfer. On OM-3, v0.4.3b adds power-cycle persistence for the on/off state and selected slot. v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
-- **Hybrid Shutter.** Switches to the electronic shutter on overexposure in P or A mode and, since v0.4.3, below the slowest mechanical speed in S or M mode. In v0.4.3b the project adds retention of the selected mode across power cycles.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
+- **Flash/drive and AF/metering buttons on the dials.** The OM-5 Mark II's Flash/drive and AF/Meter buttons appear in Button Function and set flash mode and drive, or metering and AF mode, with the dials; also on the Mark II-based OM-5.
 
 </details>
 

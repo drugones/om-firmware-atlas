@@ -2,16 +2,16 @@
 
 # Caduceus OM-3 releases
 
-Release notes through test version v0.41-beta. The project lists v0.40.3 as the current stable release.
+Release notes through test version v0.41-beta7. The project lists v0.40.3 as the current stable release.
 
 **[Open original source](https://github.com/androidfanman/caduceus-om3/releases)**
 
-**Kind:** github release. **Locator:** Release listing through v0.41-beta.
+**Kind:** github release. **Locator:** Release listing through v0.41-beta7; v0.41-beta4 to beta7 reviewed from releases/<tag>/NOTES.md at each tag commit because the release pages could not be fetched on 2026-12-02.
 
-**Revision / release:** `v0.41-beta`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `v0.41-beta7`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Attributed summary of mutable release notes; no code, firmware or executables imported.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.

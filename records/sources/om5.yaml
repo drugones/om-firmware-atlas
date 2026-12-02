@@ -100,17 +100,17 @@ records:
 - type: source
   id: source.om5.roadmap
   title: Caduceus OM-5 roadmap
-  summary: Implemented, planned, deferred and open work for the OM-5 Mark II and original OM-5, with the v0.2.0 priorities.
+  summary: Implemented, planned, deferred and open work for the OM-5 Mark II and original OM-5, with the v0.2.0 priorities, the owner's 2026-11-28 choice of OM-3 Caduceus parity as the next step, and a bird-detection AF feasibility note.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/ROADMAP.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/ROADMAP.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
+  revision: a4a59df2f49527a26f7d901c80fede4b5e162fca
   locator: 'ROADMAP.md: first priority and second stage'
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   published_on: null
   publication: public
   reuse_note: Attributed summary; statuses are the owner's own.
@@ -165,17 +165,17 @@ records:
 - type: source
   id: source.om5.v020-dev
   title: OM-5 Mark II v0.2.0 development handover
-  summary: 'v0.2.0 development log: owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved) and the v0.2.0-alpha1 result.'
+  summary: 'v0.2.0 development log: owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/HANDOVER.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/HANDOVER.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
+  revision: a4a59df2f49527a26f7d901c80fede4b5e162fca
   locator: HANDOVER.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.

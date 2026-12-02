@@ -6,30 +6,30 @@ records:
   summary: 'Supported camera, the two bundled modules, install in short, the preset programs and licences.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/README.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.omkit.changelog
   title: 'OMKit changelog'
-  summary: 'Contents of release 0.1.0 (2026-11-20), the first public release.'
+  summary: 'Contents of releases 0.1.0 (2026-11-20), the first public release, and 0.2.0 (2026-11-27): Bloom and Halation, release builds, the update procedure and the power-lever fix.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/CHANGELOG.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/CHANGELOG.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: CHANGELOG.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: 'How the loader, core, driver and modules fit together: card files, boot sequence, hooks, services and failure handling.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/architecture.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/architecture.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: docs/architecture.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -70,14 +70,14 @@ records:
   summary: 'Firmware tool, one-time loader flash, the OMKIT card folder, updating by copying files, what to expect, going back and troubleshooting.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/install.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: docs/platform/om5m2/fw1100/install.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -118,30 +118,30 @@ records:
   summary: 'Memory layout, sections, heaps, the free DRAM gap OMKit uses, protection and RTOS entries, with basis labels.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/system.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/system.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: docs/platform/om5m2/fw1100/system.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.omkit.filmlook
   title: 'FILMLOOK module'
-  summary: 'Film look in one picture mode slot, .ISP presets on the card, tone curve, grain, settings, store and limits.'
+  summary: 'Film look in one picture mode slot, .ISP presets on the card, tone curve, grain, Bloom and Halation (0.2.0), settings, store and limits.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/modules/filmlook/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/modules/filmlook/README.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: docs/modules/filmlook/README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -150,14 +150,14 @@ records:
   summary: 'Three colour and three monochrome profiles shown and applied from memory, their editors and OM Workspace import.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/modules/creatprf/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/modules/creatprf/README.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: docs/modules/creatprf/README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -166,14 +166,14 @@ records:
   summary: 'Card format of FILMLOOK presets: a set of the camera''s own colour tables with a name and cassette picture.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/formats/isp.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/formats/isp.md
   source_kind: github-file
   upstream_repo: necrostaz/omkit
-  revision: a29db07f4cab2f9f9688462975ffa510b4d6fd97
+  revision: cc55893a23cefe05b9b0203cc52c7625a0e51114
   locator: docs/formats/isp.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -195,17 +195,20 @@ records:
 - type: source
   id: source.omkit.releases
   title: OMKit releases
-  summary: One release, v0.1.0 (core 1.32, CREATPRF 1.5, FILMLOOK 1.12), published 2026-11-20 and marked Latest, with the ZIP's SHA-256.
+  summary: Releases v0.1.0 (core 1.32, CREATPRF 1.5, FILMLOOK 1.12, 2026-11-20) and v0.2.0 (core 1.46, CREATPRF 1.6,
+    FILMLOOK 1.13, 2026-11-27).
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-02'
   url: https://github.com/necrostaz/omkit/releases
   source_kind: github-release
   upstream_repo: necrostaz/omkit
-  revision: v0.1.0
-  locator: Releases page; release v0.1.0 at commit 22b3f102d35dad68cde98fe5843155a5848bf016
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
-  published_on: '2026-11-20'
+  revision: v0.2.0
+  locator: Releases page; release v0.1.0 at commit 22b3f102d35dad68cde98fe5843155a5848bf016 and v0.2.0 at commit
+    cc55893a23cefe05b9b0203cc52c7625a0e51114. The v0.2.0 page could not be fetched on 2026-12-02; its notes were
+    reviewed from CHANGELOG.md at the tag (source.omkit.changelog), from which the project builds the release text.
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-27'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.

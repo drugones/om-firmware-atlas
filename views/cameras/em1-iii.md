@@ -19,23 +19,23 @@ Model E139
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-Panorama 65:24, Multiple Exposure with 3 and 4 frames, Focus stacking with any lens.
+Panorama 65:24, Focus stacking with any lens, Key Line II in black and white.
 
-**mod-builder-1.19** · Stock firmware 1.6
+**mod-builder-1.24**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Unofficial firmware builder. The apps are unsigned.
+Unofficial firmware builder; the apps are unsigned.
 { .release-warning }
 
-[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ba87b5f4358b6ee518cf133676d69698db6ef83e/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)
+[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build).
-- **Multiple Exposure with 3 and 4 frames.** Creates 3- and 4-frame multiple exposures correctly; the live preview is missing between frames 2–3 and 3–4. Worked on the camera (1.5 build). Removed from the main branch on 2026-11-24; still in mod-builder-1.19.
+- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
 - **Focus stacking with any lens.** Removes the lens check for in-camera focus stacking. Worked on the camera (1.5 build).
+- **Key Line II in black and white.** Key Line II gets grey toning instead of colour. Worked on the camera (1.5 build).
 
 </details>
 
@@ -49,19 +49,19 @@ Unofficial firmware builder. The apps are unsigned.
 
 v0.4.6 lists Quasi-LUT and most of a new user interface for this body, both beta. The notes give no test result.
 
-**dbv0.4.6**
+**dbv0.4.7**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Upstream calls this a beta. The notes give no test result, on a camera or in simulation, for these changes.
+Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface port and AF change as emulator-tested and unverified on hardware.
 { .release-warning }
 
-[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6)
+[Read release notes](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Quasi-LUT and DBLink.** Quasi-LUT with DBLink transfer. On OM-3, v0.4.3b adds power-cycle persistence for the on/off state and selected slot. v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
+- **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
 - **New user interface on the E-M1 Mark III.** The Korean notes say most of a new user interface is ported to the E-M1 Mark III; the English notes call it a new UI port. No list of screens is given.
 
 </details>

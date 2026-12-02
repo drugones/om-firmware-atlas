@@ -30,26 +30,31 @@ records:
   - source.om3.v041-beta3
   - source.om3.film-rolls-using
   - source.om3.film-rolls-roadmap
+  - source.om3.v041-beta4
+  - source.om3.v041-beta5
+  - source.om3.v041-beta6
+  - source.om3.v041-beta7
   topics:
   - colour
   - interfaces
   - capture
   - emulation
-  last_reviewed: '2026-11-26'
+  last_reviewed: '2026-12-02'
   url: https://github.com/androidfanman/caduceus-om3
   kind: mod
   camera_ids:
   - camera.om3
   contribution_home: https://github.com/androidfanman/caduceus-om3/issues
   status_summary: The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-tested by the
-    maintainer as v0.40.3-beta4. The newest test release, v0.41-beta3, carries v0.41-beta2's Film Rolls (24, 36 or
-    72 exposures at a fixed film and ISO, no review until the rewind, turned on by a folder on the card) and fixes
-    custom mode C5. Both write photo code om3.2, which older readers need updating for. On 2026-11-25 the owner made
-    the port photo-only.
+    maintainer as v0.40.3-beta4. The newest test release, v0.41-beta7 (2026-12-01), adds Cross and Ticks grid lines,
+    film grain and halation radius carried from LookLab, and films that follow the card; the maintainer reports a
+    camera test of each beta. Film Rolls, introduced in v0.41-beta2, was left out from v0.41-beta5 while it is
+    reworked. The v0.41 betas write photo code om3.2, which older readers need updating for. On 2026-11-25 the owner
+    made the port photo-only.
   related_projects:
   - project.caduceus-ep7
   - project.om-emu
-  tagline: Film looks, a full colour editor and film rolls, built into the OM SYSTEM OM-3.
+  tagline: Film looks and a full colour editor, built into the OM SYSTEM OM-3.
   description:
   - 'Caduceus for OM-3 adds 20 film simulations and a colour editor to the OM-3''s own Picture Mode. The
     films appear as FILM 1–20 after COLOR 1–4, each with its name on screen, and you can fine-tune any
@@ -58,9 +63,9 @@ records:
   - Looks are made and shared in LookLab, a browser tool that previews a film on sample photos or your
     own and saves one file for the card. Since v0.29 the films and your changes live in the camera's own
     memory, so any card works, or none at all.
-  - 'Film Rolls, new in the v0.41-beta2 test version, makes the camera shoot like a roll of film: pick a film and 24,
-    36 or 72 exposures, and the roll keeps that film and its ISO, counts down the frames and hides your photos until
-    you wind it back. It lives in a folder on the card; without the folder the camera behaves as usual.'
+  - 'Film Rolls, tried in the v0.41-beta2 to beta4 test versions, made the camera shoot like a roll of film: pick a
+    film and 24, 36 or 72 exposures, and the roll kept that film and its ISO, counted down the frames and hid your
+    photos until you wound it back. It was left out from v0.41-beta5 (2026-11-30) while it is reworked.'
   - 'It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus for the E-P7. The
     project calls it experimental: it can crash or freeze the camera, and the launcher keeps a restore
     file so you can go back to OM''s firmware.'
@@ -69,8 +74,8 @@ records:
     complete.
   - Photos only. On 2026-11-25 the owner closed the video requests (films in video, 10-bit, H.265, open gate) as not
     planned; video keeps working as stock, and a change that breaks it is still treated as a bug.
-  - Film Rolls is a test feature; the owner's roadmap lists a full release, a frame tag in Playback after the rewind
-    and, later, your own film shelf from the card.
+  - Film Rolls is being reworked after it was left out of v0.41-beta5; its separate roadmap file was removed from
+    the repository by 2026-12-01.
   - Panasonic aperture-ring and lens stabilisation support were marked not planned on 2026-11-25; until mid-November
     the roadmap had the aperture ring as planned.
   maintainers:
@@ -88,17 +93,22 @@ records:
   - label: Roadmap
     url: https://androidfanman.github.io/caduceus-om3/pages/roadmap/
   features:
-  - name: Film Rolls
-    summary: Load a roll of 24, 36 or 72 exposures on Picture Mode's film row. The roll fixes the film and ISO (the
-      film's box speed, at least 200), counts the frames left, keeps Playback and Image Review closed until you wind it
-      back, locks the shutter at the end and logs every roll on the card.
+  - name: Centre lines in the grid list
+    summary: Cross and Ticks join Displayed Grid, to help keep the horizon level; inside the crop in XPan, 21:9 and
+      5:4, and shown in video like the camera's own grids.
     camera_ids: &id001
     - camera.om3
     status: testing
-    since: v0.41-beta2
-    source_ref: source.om3.film-rolls-using
-    capability_id: capability.om3-film-rolls
-    spotlight_until: '2026-12-24'
+    since: v0.41-beta4
+    source_ref: source.om3.v041-beta4
+  - name: Films that follow the card
+    summary: The camera takes a card's LOOKS.BIN whenever its films differ from the camera's own, so swapping cards
+      swaps film sets; a LOOKS.BIN left on any card replaces differing films. Film grain, grain size and halation
+      radius come with each film from LookLab (CURVES.BIN v2, v0.41-beta6 or later).
+    camera_ids: *id001
+    status: testing
+    since: v0.41-beta7
+    source_ref: source.om3.v041-beta7
   - name: Your films in Picture Mode
     summary: FILM 1–20 appear after COLOR 1–4, with their names on the title, quick menu, shooting screen
       and viewfinder.
@@ -183,8 +193,8 @@ records:
     since: null
     source_ref: source.om3.looklab-current
   - name: Films from your LUTs and Lightroom presets
-    summary: LookLab finds the camera settings closest to a .cube LUT or a Lightroom preset, with a match
-      score.
+    summary: LookLab finds the camera settings closest to a .cube LUT, a Lightroom preset or, since 2026-11-27, a
+      Capture One style, with a match score; since 2026-11-30 the fit includes RGB curves and Color Mix.
     camera_ids: *id001
     status: released
     since: null
@@ -214,7 +224,73 @@ records:
     status: released
     since: v0.40
     source_ref: source.om3.v040-release
+  - name: Film Rolls
+    summary: Tried in v0.41-beta2 to beta4 and left out from beta5 while it is reworked. Load a roll of 24, 36 or 72 exposures on Picture Mode's film row. The roll fixes the film and ISO (the
+      film's box speed, at least 200), counts the frames left, keeps Playback and Image Review closed until you wind it
+      back, locks the shutter at the end and logs every roll on the card.
+    camera_ids: *id001
+    status: in-development
+    since: v0.41-beta2
+    source_ref: source.om3.v041-beta5
+    capability_id: capability.om3-film-rolls
   releases:
+  - tag: v0.41-beta7
+    title: Caduceus for OM-3 v0.41-beta7 (test version)
+    date: '2026-12-01'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta7
+    prerelease: true
+    camera_ids: *id001
+    installation:
+      camera.om3:
+        firmware_id: firmware.om3-1100
+        url: https://github.com/androidfanman/caduceus-om3/blob/aa3b17b44e07877ef5a191da9bb77b64a7df4347/releases/v0.41-beta7/NOTES.md
+    highlights:
+    - The camera takes a card's films whenever they differ from its own, so swapping cards swaps films. A LOOKS.BIN
+      left on any card now replaces differing films; films that are the same keep your on-camera changes.
+    - The maintainer reports a camera test on an OM-3 on 1 December.
+    warning: Test release; Film Rolls is not included. Known issues, EVF Style 1 is misaligned, and RAW Data Edit once
+      lost a film's grain. Upstream keeps v0.40.3 as its current version; roll back by making v0.41-beta6 or v0.40.3.
+    source_ref: source.om3.v041-beta7
+  - tag: v0.41-beta6
+    title: Caduceus for OM-3 v0.41-beta6 (test version)
+    date: '2026-12-01'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta6
+    prerelease: true
+    camera_ids: *id001
+    highlights:
+    - Film Grain, Grain Size and Halation Radius come with each film from LookLab in a new CURVES.BIN (choose
+      "v0.41-beta6 or later" when exporting); earlier firmware refuses that file.
+    - Resetting a film restores its own Halation Radius. The maintainer reports a camera test on an OM-3 on 1 December.
+    warning: Test release; Film Rolls is not included. Known issues, EVF Style 1 is misaligned, and RAW Data Edit once
+      lost a film's grain. A CURVES.BIN saved for beta6 is refused by older firmware.
+    source_ref: source.om3.v041-beta6
+  - tag: v0.41-beta5
+    title: Caduceus for OM-3 v0.41-beta5 (test version)
+    date: '2026-11-30'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta5
+    prerelease: true
+    camera_ids: *id001
+    highlights:
+    - Fixes a restart loop after switching on at the viewfinder (#124) by halving what the camera copies at switch-on.
+    - A card's CURVES.BIN is taken only when it fits one of the camera's films, so it no longer wipes your films'
+      curves and Color Mix (#125).
+    - Film Rolls is left out while it is reworked. The maintainer reports a camera test on an OM-3 on 30 November.
+    warning: Test release. Remove OM3MOD/FILMROLL/FILMROLL.BIN from the card. Known issues, EVF Style 1 is misaligned,
+      and RAW Data Edit once lost a film's grain.
+    source_ref: source.om3.v041-beta5
+  - tag: v0.41-beta4
+    title: Caduceus for OM-3 v0.41-beta4 (test version)
+    date: '2026-11-27'
+    url: https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta4
+    prerelease: true
+    camera_ids: *id001
+    highlights:
+    - Cross and Ticks centre lines in Displayed Grid (#104).
+    - Fixes restarts with a film's Film Grain and ART BKT (#114); ART BKT no longer offers COLOR 1-4.
+    - The maintainer reports a camera test on an OM-3 on 27 November as build framing-lines-3.
+    warning: Test release. Film Rolls users need this version's own FILMROLL.BIN. Known issues, EVF Style 1 is
+      misaligned, and RAW Data Edit once lost a film's grain.
+    source_ref: source.om3.v041-beta4
   - tag: v0.41-beta3
     title: Caduceus for OM-3 v0.41-beta3 (test version)
     date: '2026-11-26'
