@@ -19,23 +19,23 @@ Model E139
 
 ## E-M1 Mark III Mod Builder { #em1-iii-mod-builder }
 
-Panorama 65:24, Multiple Exposure with 3 and 4 frames, Focus stacking with any lens.
+Panorama 65:24, Focus stacking with any lens, Key Line II in black and white.
 
-**mod-builder-1.19** · Stock firmware 1.6
+**mod-builder-1.24**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Unofficial firmware builder. The apps are unsigned.
+Unofficial firmware builder; the apps are unsigned.
 { .release-warning }
 
-[Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ba87b5f4358b6ee518cf133676d69698db6ef83e/builder/README.md){ .btn .btn-primary } · [Release notes & files](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19)
+[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
-- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build).
-- **Multiple Exposure with 3 and 4 frames.** Creates 3- and 4-frame multiple exposures correctly; the live preview is missing between frames 2–3 and 3–4. Worked on the camera (1.5 build). Removed from the main branch on 2026-11-24; still in mod-builder-1.19.
+- **Panorama 65:24.** Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
 - **Focus stacking with any lens.** Removes the lens check for in-camera focus stacking. Worked on the camera (1.5 build).
+- **Key Line II in black and white.** Key Line II gets grey toning instead of colour. Worked on the camera (1.5 build).
 
 </details>
 

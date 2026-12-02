@@ -10,15 +10,13 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 <div class="cta-row" markdown="1">
 
-[Read the install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ba87b5f4358b6ee518cf133676d69698db6ef83e/builder/README.md){ .btn .btn-primary }
-[Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-ghost }
-[Ask or report issues](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-ghost }
-[Builder guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/builder/README.md){ .btn .btn-ghost }
-[Latest release](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19){ .btn .btn-ghost }
+[Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-primary }
+[Builder guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/builder/README.md){ .btn .btn-ghost }
+[Latest release](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19), 22 Nov 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
+**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24), 28 Nov 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
 { .facts }
 
 ## Cameras
@@ -29,10 +27,10 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 21 features, including Panorama 65:24, Multiple Exposure with 3 and 4 frames and Focus stacking with any lens.
+**For this camera:** 24 features, including Panorama 65:24, Focus stacking with any lens and Key Line II in black and white.
 { .card-for }
 
-**Get it:** [mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19), 22 Nov 2026 · [Install guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ba87b5f4358b6ee518cf133676d69698db6ef83e/builder/README.md)
+**Get it:** [mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24), 28 Nov 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
@@ -42,11 +40,11 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 ## About
 
-The author paused the project on 2026-11-20 and resumed it the next day, now working locally. They report the firmware functional. The one known issue, no Multiple Exposure preview between frames 2–3 and 3–4, went away with the mod itself, removed from the main branch on 2026-11-24.
+The author paused the project on 2026-11-20 and resumed it the next day. Since 2026-11-30 the README says they would rather not continue and will work on it sporadically, when inspired; they describe the firmware as fully functional, without glitches, reboots or freezes. It also says Microsoft flags the app as a virus, which the author calls a false positive.
 
 The E-M1 III Mod Builder is a small Mac and Windows app. It downloads the official E-M1 Mark III firmware 1.6 from OM Digital Solutions' update server, checks its SHA-256, lets you tick the mods you want and writes an E1399999.BIN for the camera's card updater. The mods are stored as edit lists, so no OM firmware is kept in the app.
 
-The mods in mod-builder-1.19 cover a 65:24 Panorama aspect, 3- and 4-frame Multiple Exposure, focus stacking with any lens, High Res with flash and art filters, a linear Sharpness scale, Custom Modes in video, ISO-Auto down to 64, a 9-hour recording limit, extra Gradation curves, a plain white Frame effect, and film looks in Custom from Caduceus's recipes. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
+The mods in mod-builder-1.24 cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter, a linear Sharpness scale, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour recording limit, extra and custom Gradation curves, a plain white Frame effect and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
 
 ### What it's working towards
 
@@ -63,19 +61,7 @@ As the project describes them. Status is the project's own; linked evidence is t
 **Panorama 65:24** <span class="pill pill-released">Available</span>
 { .feature-head #feature-panorama-65-24 }
 
-Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build).
-
-[OM-D E-M1 Mark III](../cameras/em1-iii.md)
-{ .card-meta }
-
-</div>
-
-<div class="feature-card" markdown="1">
-
-**Multiple Exposure with 3 and 4 frames** <span class="pill pill-released">Available</span>
-{ .feature-head #feature-multiple-exposure-with-3-and-4-frames }
-
-Creates 3- and 4-frame multiple exposures correctly; the live preview is missing between frames 2–3 and 3–4. Worked on the camera (1.5 build). Removed from the main branch on 2026-11-24; still in mod-builder-1.19.
+Replaces the 7:6 aspect with 65:24 in the menu, live-view frame, AF areas and raw frame. Worked on the camera (1.5 build). From mod-builder-1.21 it includes the XPAN icons as one option.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md)
 { .card-meta }
@@ -123,9 +109,9 @@ The arrow keys can take 25 functions for stills and 15 for movies. Not tested on
 **Picture Mode on a custom button** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-picture-mode-on-a-custom-button }
 
-Adds Picture Mode to the custom-button picker. The mod list of 2026-11-22 had the button cycle i-Enhance to Custom and a five-profile version working in test 1.755; the rewritten list of 2026-11-24 says it cycles through Art Filters and has no camera note. On the main branch, not in a release yet.
+Adds Picture Mode to the custom-button picker. The mod list of 2026-11-22 had the button cycle i-Enhance to Custom and a five-profile version working in test 1.755; the list in mod-builder-1.24 says it cycles through Art Filters and has no camera note.
 
-[OM-D E-M1 Mark III](../cameras/em1-iii.md)
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.20
 { .card-meta }
 
 </div>
@@ -255,7 +241,7 @@ The Frame art effect becomes a plain white border, with a width setting. Worked 
 **White frame in Panorama** <span class="pill pill-released">Available</span>
 { .feature-head #feature-white-frame-in-panorama }
 
-White-border Frame masks for Panorama, where stock has none and froze. Worked on the camera (test build 1.665). On the main branch after 1.19 it is part of the White Frame mod.
+White-border Frame masks for Panorama, where stock has none and froze. Worked on the camera (test build 1.665). Part of the White Frame mod from mod-builder-1.20.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md)
 { .card-meta }
@@ -267,19 +253,7 @@ White-border Frame masks for Panorama, where stock has none and froze. Worked on
 **XPAN icons for Panorama** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-xpan-icons-for-panorama }
 
-XPAN icons in the Super Control Panel option lists; the main cell still showed a 17:9 label on the camera (1.666).
-
-[OM-D E-M1 Mark III](../cameras/em1-iii.md)
-{ .card-meta }
-
-</div>
-
-<div class="feature-card" markdown="1">
-
-**Film looks in Custom** <span class="pill pill-released">Available</span>
-{ .feature-head #feature-film-looks-in-custom }
-
-Custom becomes a film-look mode with six of Caduceus's film recipes picked in the builder. Worked on the camera (test build 1.691). Removed from the main branch on 2026-11-24, with its Caduceus credit; still in mod-builder-1.19.
+XPAN icons in the Super Control Panel option lists; the main cell still showed a 17:9 label on the camera (1.666). Part of the Panorama mod from mod-builder-1.21.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md)
 { .card-meta }
@@ -300,10 +274,70 @@ The Shooting Menu 1 title shows your own text, up to 36 characters. Worked on th
 
 <div class="feature-card" markdown="1">
 
+**Digital Teleconverter in High Res** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-digital-teleconverter-in-high-res }
+
+Keeps the Digital Teleconverter available in High Res and the other drive modes where stock turns it off. The mod notes report a camera test (1.F) in which the shot completes and plays back; output resolution not yet measured.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.20
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**ISO-Auto up to ISO 25600** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-iso-auto-up-to-iso-25600 }
+
+ISO-Auto Upper Limit also offers 12800 and 25600 for photo and movie; ISO-Auto Default still stops at 6400. Combines with the ISO 64 mod. The owner reports it camera-tested on 1.6.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.23
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Mechanical Single checkbox** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-mechanical-single-checkbox }
+
+A Single checkbox in Custom Menu D2 that, unchecked, greys mechanical Single out of the Super Control Panel Drive picker. In the v2 camera test the option greyed out but its row was still shown.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.24
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Multiple Exposure with 3 and 4 frames** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-multiple-exposure-with-3-and-4-frames }
+
+Creates 3- and 4-frame multiple exposures correctly; the live preview is missing between frames 2–3 and 3–4. Worked on the camera (1.5 build). Not in mod-builder-1.20 or later; last offered in 1.19.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Film looks in Custom** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-film-looks-in-custom }
+
+Custom becomes a film-look mode with six of Caduceus's film recipes picked in the builder. Worked on the camera (test build 1.691). Removed with its Caduceus credit; not in mod-builder-1.20 or later, last offered in 1.19.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **Monochrome II** <span class="pill pill-released">Available</span>
 { .feature-head #feature-monochrome-ii }
 
-Replaces i-Finish with a separate monochrome profile. The author reports the profile and labels worked in test 1.7.7.8.
+Replaces i-Finish with a separate monochrome profile. The author reports the profile and labels worked in test 1.7.7.8. Removed from the builder in mod-builder-1.22; last offered in 1.21.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.19
 { .card-meta }
@@ -313,6 +347,21 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 </div>
 
 ## Releases
+
+<div class="release-item" markdown="1">
+
+**[E-M1 III Mod Builder mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)** · 28 Nov 2026
+{ .release-head }
+
+- Adds a mechanical Single checkbox test mod (v2), which greyed Single out on the camera but still showed its row.
+- Since 1.19 (tags 1.20 to 1.23, 2026-11-27 and 28) the builder added Digital Teleconverter in High Res and ISO-Auto up to 25600, merged the XPAN icons into Panorama and White frame in Panorama into White Frame, and dropped Multiple Exposure, Caduceus film looks and Monochrome II.
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.24)
+
+Unofficial firmware builder; the apps are unsigned.
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 
@@ -368,7 +417,7 @@ Unofficial; flashing modified firmware is at your own risk. The apps are unsigne
 
 ## Research notes
 
-The latest packaged builder is mod-builder-1.19 for stock firmware 1.6. The project is active again. On 2026-11-20 the author had declared the project ended; on 2026-11-21 the README says it continues and release mod-builder-1.18 adds Fill In next to Manual flash in handheld High Res (test 1.745). On the main branch after 1.19, a Picture Mode button mod and a Monochrome II change that removes and disables the Star Light art effect await camera re-tests. On 2026-11-24 the main branch also removed the Multiple Exposure and Caduceus film-look mods, folded White frame in Panorama into White Frame, fixed a restart with HDR in the linear Sharpness mod, and gave the builder a new layout. None of this is in a release yet.
+The latest packaged builder is mod-builder-1.24 (2026-11-28) for stock firmware 1.6. Since 1.19 the builder has added Digital Teleconverter in High Res, ISO-Auto up to 25600 and a mechanical Single checkbox test, and dropped Multiple Exposure, Caduceus film looks and Monochrome II. From 2026-11-30 the README says the author would rather not continue and will work on it only sporadically, calling the firmware fully functional without major bugs. Historical, on 2026-11-20 the author asked for the project to be recorded as inactive and on 2026-11-21 said it continued. The main branch after 1.24 adds an Art Filter stage editor that is not camera-tested.
 
 - [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) — paused; owner: not assigned here.
 
@@ -383,5 +432,6 @@ The latest packaged builder is mod-builder-1.19 for stock firmware 1.6. The proj
 - [E-M1 III Mod Builder releases](../sources/em1m3.releases.md)
 - [E-M1 III Mod Builder mod-builder-1.19](../sources/em1m3.release119.md)
 - [E-M1 III mod pack at builder 1.19](../sources/em1m3.mods119.md)
+- [E-M1 III mod pack at builder 1.24](../sources/em1m3.mods124.md)
 
-[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.

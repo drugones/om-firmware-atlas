@@ -4,14 +4,14 @@
 
 Model ports, patch overlays and named stand-ins.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/README.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `cafd92d94126006b3099e360f188bc2bf5493c31`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `24f286618c99757ac607a1d040eb980daf0a1634`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-02.

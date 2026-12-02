@@ -13,7 +13,7 @@ Exact ID: `camera.em1-iii`. Codes: E139. [Human status view](../../../views/came
 
 ## Existing project homes
 
-- [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md): Mod builder for E-M1 III firmware 1.6; after a short pause the author reports the project continuing, with Fill and Manual flash in handheld High Res in 1.18.
+- [E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md): Mod builder for E-M1 III firmware 1.6; the latest is mod-builder-1.24, and from 2026-11-30 the author says they will work on it only sporadically.
 - [db firmware / om-c-firmware](../projects/db-firmware.md): Release-centred controls, localisation and other modifications.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 

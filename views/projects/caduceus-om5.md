@@ -74,6 +74,7 @@ This is the most experimental project here. v0.2.0-alpha1 runs on the owner's ca
 - A documented camera check of every feature on the OM-5 Mark II, including per-profile white balance, persistence and recovery.
 - Clarity next; colour grain needs image-pipeline work on an experiment branch, before Glow and Halation.
 - A second stage for the original OM-5, which has no working build yet.
+- Next, as the owner set on 2026-11-28: parity with Caduceus for OM-3's Picture Mode controls (Film Rolls out of scope), then one look format and the shared Control Panel. Phase 2 (wheel keys, an H/S/L bar, five tone values in one line, changed marks) is on a branch and emulator-only.
 
 ## Features
 
@@ -265,4 +266,4 @@ The owner reports overall success with v0.2.0-alpha1 on the Mark II running stoc
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 - [Color Profile grain note](../sources/om5.cp-grain.md)
 
-[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-02.

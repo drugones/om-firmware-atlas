@@ -27,7 +27,7 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 
 ### OM-D E-M10 Mark II { #for-em10-ii }
 
-**For this camera:** 8 features, including Card-loaded plugins, Settings tab L in the Custom menu and Pre-capture.
+**For this camera:** 9 features, including Card-loaded plugins, Settings tab L in the Custom menu and Pre-capture.
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -152,6 +152,18 @@ An opt-in plugin that opens the camera's access point for memory reads and write
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Pixel-art Picture Modes** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-pixel-art-picture-modes }
+
+Three extra entries in the stock Picture Mode list (Pixel Crisp, Arcade-32, Handheld-4) that pixelize the live view and stills with the camera's DSP. The SDK notes say the preview, stills and Rec View ran on the camera with all three looks.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Gallery
@@ -193,4 +205,4 @@ No release; the README calls it an early-stage experimental project, not ready f
 - [fenykl Button Function entries](../sources/fenykl.fnfunc.md)
 - [fenykl dev monitor](../sources/fenykl.devmon.md)
 
-[Canonical record](../../records/projects/fenykl.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/projects/fenykl.yaml) · Substantively reviewed: 2026-12-02.

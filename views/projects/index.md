@@ -20,15 +20,15 @@ Independent projects by members of the community, each with its own home, mainta
 
 [Caduceus for OM-3](caduceus-om3.md){ .card-title }
 
-Film looks, a full colour editor and film rolls, built into the OM SYSTEM OM-3.
+Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 
-Film Rolls · Your films in Picture Mode · 20 film simulations
+Centre lines in the grid list · Films that follow the card · Your films in Picture Mode
 { .card-features }
 
 For: OM-3
 { .card-cameras }
 
-Latest: v0.41-beta3 (pre-release), 26 Nov 2026
+Latest: v0.41-beta7 (pre-release), 1 Dec 2026
 { .card-meta }
 
 </div>
@@ -48,7 +48,7 @@ On-camera look editor (HSLFX) · 29 film simulations · Colour mix and base curv
 For: PEN E-P7
 { .card-cameras }
 
-Latest: v0.35, 23 Nov 2026
+Latest: v0.36.1, 29 Nov 2026
 { .card-meta }
 
 </div>
@@ -95,6 +95,57 @@ Mod
 
 <div class="project-card" markdown="1">
 
+[EPM2Mod](epm2mod.md){ .card-title }
+
+Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
+
+Film simulations · Interval shooting · Level gauge
+{ .card-features }
+
+For: PEN E-PM2
+{ .card-cameras }
+
+Latest: v2026.12.02-rc.1 (pre-release), 2 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+Panorama 65:24 · Focus stacking with any lens · Key Line II in black and white
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.24, 28 Nov 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[OMKit](omkit.md){ .card-title }
+
+A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
+
+Card-loaded core and modules · Creative profiles (CREATPRF) · Film look (FILMLOOK)
+{ .card-features }
+
+For: OM-5 Mark II
+{ .card-cameras }
+
+Latest: v0.2.0, 27 Nov 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [db firmware / om-c-firmware](db-firmware.md){ .card-title }
 
 Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
@@ -112,23 +163,6 @@ Latest: dbv0.4.6, 25 Nov 2026
 
 <div class="project-card" markdown="1">
 
-[EPM2Mod](epm2mod.md){ .card-title }
-
-Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
-
-Film simulations · Interval shooting · Level gauge
-{ .card-features }
-
-For: PEN E-PM2
-{ .card-cameras }
-
-Latest: v2026.11.25-rc.1 (pre-release), 25 Nov 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
 [om10mi-mods](om10mi-mods.md){ .card-title }
 
 Film looks, a colour wheel, colour editors and a longer video limit for the original OM-D E-M10.
@@ -140,40 +174,6 @@ For: OM-D E-M10 (Mark I)
 { .card-cameras }
 
 Latest: v94, 24 Nov 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
-
-Pick firmware mods for the E-M1 Mark III and build your own update file.
-
-Panorama 65:24 · Multiple Exposure with 3 and 4 frames · Focus stacking with any lens
-{ .card-features }
-
-For: OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: mod-builder-1.19, 22 Nov 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[OMKit](omkit.md){ .card-title }
-
-A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
-
-Card-loaded core and modules · Creative profiles (CREATPRF) · Film look (FILMLOOK)
-{ .card-features }
-
-For: OM-5 Mark II
-{ .card-cameras }
-
-Latest: v0.1.0, 20 Nov 2026
 { .card-meta }
 
 </div>

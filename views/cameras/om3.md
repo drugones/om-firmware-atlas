@@ -21,15 +21,15 @@ Model E147
 
 Your films in Picture Mode, 20 film simulations, Colour editor on the camera.
 
-**v0.41-beta3 (pre-release)** · Stock firmware 1.1
+**v0.41-beta7 (pre-release)** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release.
 
-Test release. Upstream keeps v0.40.3 as its current version; roll back by making v0.41-beta2 (with its FILMROLL.BIN) or v0.40.3.
+Test release; Film Rolls is not included. Known issues, EVF Style 1 is misaligned, and RAW Data Edit once lost a film's grain. Upstream keeps v0.40.3 as its current version; roll back by making v0.41-beta6 or v0.40.3.
 { .release-warning }
 
-[Install guide](https://github.com/androidfanman/caduceus-om3/blob/c038fa6491d13f21908d3f06fe097b35fac553dc/releases/v0.41-beta3/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta3)
+[Install guide](https://github.com/androidfanman/caduceus-om3/blob/aa3b17b44e07877ef5a191da9bb77b64a7df4347/releases/v0.41-beta7/NOTES.md){ .btn .btn-primary } · [Release notes & files](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta7)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

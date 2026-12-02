@@ -4,14 +4,14 @@
 
 Supported camera, the two bundled modules, install in short, the preset programs and licences.
 
-**[Open original source](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/README.md)**
+**[Open original source](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `a29db07f4cab2f9f9688462975ffa510b4d6fd97`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `cc55893a23cefe05b9b0203cc52c7625a0e51114`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/omkit.yaml) · Substantively reviewed: 2026-12-02.

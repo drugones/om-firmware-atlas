@@ -2,16 +2,16 @@
 
 # OM-3 LookLab
 
-OM-3-only editor, sharing schema and export targets.
+OM-3-only editor, sharing schema and export targets, including CURVES.BIN export.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/78a809e163d96f468d796c7f5b42a9846e43b19b/webapp/README.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/webapp/README.md)**
 
 **Kind:** github file. **Locator:** webapp/README.md.
 
-**Revision / release:** `78a809e163d96f468d796c7f5b42a9846e43b19b`. **Retrieved:** 2026-11-17. **Last source check:** 2026-11-17.
+**Revision / release:** `5f5d972cc326873ebee7c3011651140319a5e474`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.

@@ -13,7 +13,7 @@ records:
   - emulation
   - platform
   - tooling
-  last_reviewed: '2026-11-20'
+  last_reviewed: '2026-12-02'
   url: https://github.com/flatpanda/om-emu
   kind: emulator
   camera_ids: &id001
@@ -79,7 +79,8 @@ records:
     since: null
     source_ref: source.emu.readme-current
   - name: Scripted sessions and debug API
-    summary: Headless sessions, traces, breakpoints and calls into firmware functions for research.
+    summary: Headless sessions, traces, breakpoints and calls into firmware functions for research. Scripted menu
+      sessions run on all 18 ports since 2026-11-22.
     camera_ids: []
     status: released
     since: null

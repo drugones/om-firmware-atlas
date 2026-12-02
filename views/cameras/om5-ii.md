@@ -55,15 +55,15 @@ A look's name on the Picture Mode screen. *Caduceus for OM-5 website.*
 
 Card-loaded core and modules, Creative profiles (CREATPRF), Film look (FILMLOOK).
 
-**v0.1.0** · Stock firmware 1.1
+**v0.2.0** · Stock firmware 1.1
 { .release-scope }
 
 No camera test recorded for this release. See the camera report for [loader fw1100 (OMKit 0.1.0)](../evidence/om5-ii-omkit-loader.md).
 
-Unofficial; only for the OM-5 Mark II on firmware 1.1. Never interrupt the firmware update; a power loss while writing leaves no known recovery path.
+Unofficial; only for the OM-5 Mark II on firmware 1.1. Updating copies the release's OMKIT.INI over the card's, so save your own settings first. Going back to 0.1.0 drops FILMLOOK edits made since the update.
 { .release-warning }
 
-[Install guide](https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.1.0)
+[Install guide](https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md){ .btn .btn-primary } · [Release notes & files](https://github.com/necrostaz/omkit/releases/tag/v0.2.0)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

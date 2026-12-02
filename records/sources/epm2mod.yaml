@@ -3,49 +3,49 @@ records:
 - type: source
   id: source.epm2.readme
   title: 'EPM2Mod overview'
-  summary: 'Features, install routes, the landscape of other projects and the AI-assistance note.'
+  summary: 'Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS and experimental snap focus), install routes, the landscape of other projects and the AI-assistance note.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cfu288/EPM2Mod/blob/ccbad1a4637a3fa17d1fbedc2db3923513c0314d/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/README.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: ccbad1a4637a3fa17d1fbedc2db3923513c0314d
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
   locator: README.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.epm2.feasibility
   title: 'E-PM2 feasibility and real limits'
-  summary: 'Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown.'
+  summary: 'Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; adds Light Box, ART BKT in RAW Data Edit, film names from Custom1 and Custom2, and Preset MF.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cfu288/EPM2Mod/blob/ccbad1a4637a3fa17d1fbedc2db3923513c0314d/docs/dev/feasibility.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: ccbad1a4637a3fa17d1fbedc2db3923513c0314d
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
   locator: docs/dev/feasibility.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.epm2.install
   title: 'EPM2Mod pinned build'
-  summary: 'The pinned build film-tables-fix (cold-start-fix before 2026-11-25), its feature set, the camera-test date and the stock and as-tested build SHA-256s.'
+  summary: 'The pinned build snap-focus (light-box-dial at v2026.11.30, film-tables-fix on 2026-11-25), the camera-test date and the stock and as-tested build SHA-256s.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/cfu288/EPM2Mod/blob/e1ef5acc1962d89d2f0d3c4b622e5f675c76320f/docs/user/install.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/user/install.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: e1ef5acc1962d89d2f0d3c4b622e5f675c76320f
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
   locator: docs/user/install.md
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -86,14 +86,14 @@ records:
   summary: 'Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-20'
-  url: https://github.com/cfu288/EPM2Mod/blob/f8f173d8b53d4370f85505cdec7be2b52d1ec830/docs/reference/model-matrix.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/model-matrix.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: f8f173d8b53d4370f85505cdec7be2b52d1ec830
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
   locator: docs/reference/model-matrix.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -102,31 +102,32 @@ records:
   summary: 'Known projects by camera, and why EPM2Mod is not a fork of the newer-body mods.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/cfu288/EPM2Mod/blob/f8f173d8b53d4370f85505cdec7be2b52d1ec830/docs/reference/landscape.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/landscape.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: f8f173d8b53d4370f85505cdec7be2b52d1ec830
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
   locator: docs/reference/landscape.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
-  summary: Installer releases through the final v2026.11.20 and the pre-releases v2026.11.20-rc.6 and v2026.11.25-rc.1.
+  summary: Installer releases through the final v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
+  last_reviewed: '2026-12-02'
   url: https://github.com/cfu288/EPM2Mod/releases
   source_kind: github-release
   upstream_repo: cfu288/EPM2Mod
-  revision: v2026.11.25-rc.1
-  locator: Release listing through v2026.11.25-rc.1
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
-  published_on: '2026-11-25'
+  revision: v2026.11.30
+  locator: Release listing through v2026.11.30; the release pages could not be fetched on 2026-12-02, so v2026.11.30 was
+    reviewed from the repository at its tag (source.epm2.install-v20261130) and tags from git
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-30'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -271,7 +272,7 @@ records:
 - type: source
   id: source.epm2.v20261120
   title: EPM2Mod 2026.11.20
-  summary: Final release of the 2026.11.20 installer, with its firmware digest and the features of the films-twelve-off build.
+  summary: 'Final release of the 2026.11.20 installer, with its firmware digest and the features of the films-twelve-off build. Historical: the v2026.11.20 tag was no longer in the repository on 2026-12-02 and the release page returned 404 to the 2026-11-30 check.'
   source_refs: []
   topics: []
   last_reviewed: '2026-11-24'
@@ -373,13 +374,49 @@ records:
   summary: How the E-PM2 1.6 firmware is copied to RAM in segments, the rule for patch code that follows, free space per region and the transfers from early- to late-loaded code still accepted, as of film-tables-fix.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-26'
-  url: https://github.com/cfu288/EPM2Mod/blob/e1ef5acc1962d89d2f0d3c4b622e5f675c76320f/docs/dev/load-order.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/load-order.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: e1ef5acc1962d89d2f0d3c4b622e5f675c76320f
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
   locator: docs/dev/load-order.md
-  retrieved_on: '2026-11-26'
-  last_checked: '2026-11-26'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; labels V, I and U are the project's own.
+- type: source
+  id: source.epm2.install-v20261130
+  title: EPM2Mod pinned build at v2026.11.30
+  summary: The build light-box-dial that the installer wrote at the v2026.11.30 tag, its camera-test date (2026-11-28) and
+    the stock and as-tested SHA-256s, with the README feature list at the same commit.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/c08e82b6ba545e8e888bbed54927a00a0864f5ab/docs/user/install.md
+  source_kind: github-file
+  upstream_repo: cfu288/EPM2Mod
+  revision: c08e82b6ba545e8e888bbed54927a00a0864f5ab
+  locator: docs/user/install.md (pinned build) and README.md (Added Features) at tag v2026.11.30
+  tracked_ref: v2026.11.30
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-30'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.epm2.camera-log-snap-focus
+  title: E-PM2 snap-focus camera log
+  summary: Emulator checks and the owner's camera runs on 2026-12-02 of the snap-focus build (Preset MF) with the M.Zuiko
+    17mm F2.8 and 40-150, with the lens-reported distances.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/camera-log/2026-12-02-snap-focus.md
+  source_kind: github-file
+  upstream_repo: cfu288/EPM2Mod
+  revision: 1a491e2a341a667bee605d041252389e422f36c3
+  locator: docs/camera-log/2026-12-02-snap-focus.md
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

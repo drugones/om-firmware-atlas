@@ -364,6 +364,7 @@ class AtlasTests(unittest.TestCase):
         # Recreate the catalogue before the follow-up releases.
         failed_index = next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.3")
         project["releases"] = project["releases"][failed_index:]
+        failed_date = project["releases"][0]["date"]
         pages = render(self.catalogue)
         warning = "The project reports that this build does not work on this camera."
         for camera in ("om5", "om5-ii"):
@@ -376,6 +377,10 @@ class AtlasTests(unittest.TestCase):
             self.assertIn(warning, project)
             self.assertIn("Read release notes", project)
             self.assertNotIn("**Get it:**", project)
+        # The directory lists only the newest few releases; keep other projects' later releases out of that window.
+        for other in self.catalogue.of_type("project"):
+            if other["id"] != "project.db-firmware":
+                other["releases"] = [r for r in other.get("releases", []) if r["date"] <= failed_date]
         self.assertIn(warning, camera_updates(self.catalogue, "views/cameras/index.md"))
         latest_release(self.catalogue.records["project.db-firmware"])["camera_limits"]["camera.pen-f"] = "features-unspecified"
         self.assertTrue(any("limitation outside" in error for error in self.catalogue.validate()))

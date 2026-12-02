@@ -3,17 +3,17 @@ records:
 - type: source
   id: source.em1m3.readme
   title: E-M1 III repository status note
-  summary: 'The author states the project continues, now worked on locally, and that the newest version adds Fill Flash to handheld High Res. Replaces the 2026-11-20 inactive note.'
+  summary: 'From 2026-11-30 the README says the author would rather not continue, will work on it only sporadically, and calls the firmware fully functional without major bugs; it lists the latest release''s features and notes a Windows virus warning the author calls a false positive. Replaces the 2026-11-21 note that the project continues.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/README.md
   source_kind: github-file
   upstream_repo: dfeldt91-blip/E-M1-Miii
-  revision: ae16f3d2836e7273164c7cd3497237117c8b9ff9
+  revision: eea9212fc375276e0a1d57bb1694e8ccac9972e6
   locator: README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and summarised; upstream material retains its own terms.
 - type: source
@@ -22,63 +22,64 @@ records:
   summary: What the builder does, the mod list with the owner's camera status per mod, and install steps.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/builder/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/builder/README.md
   source_kind: github-file
   upstream_repo: dfeldt91-blip/E-M1-Miii
-  revision: 64ebb28d23e4d5aa11d3350774aa9c76a137fea0
+  revision: eea9212fc375276e0a1d57bb1694e8ccac9972e6
   locator: builder/README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.em1m3.mods
   title: E-M1 III mod pack
-  summary: The builder's 19 mods on the main branch on 2026-11-24, with plainer titles and descriptions and the SHA-256 it requires of stock 1.6. The per-mod camera notes are now empty; the builder README keeps the camera status table.
+  summary: The builder's 21 mods on the main branch on 2026-11-29, adding an untested Art Filter stage editor and a second long-press option after mod-builder-1.24, with the SHA-256 required of stock 1.6 and the owner's camera note per mod where given.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/builder/mods.json
+  last_reviewed: '2026-12-02'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/builder/mods.json
   source_kind: github-file
   upstream_repo: dfeldt91-blip/E-M1-Miii
-  revision: 64ebb28d23e4d5aa11d3350774aa9c76a137fea0
+  revision: eea9212fc375276e0a1d57bb1694e8ccac9972e6
   locator: 'builder/mods.json: firmware and each mod''s title, description and camera fields'
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Summarised metadata only; no edit lists, code or firmware imported.
 - type: source
   id: source.em1m3.findings
   title: E-M1 III firmware findings
-  summary: Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24.
+  summary: Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24; on 2026-11-29 the author added further research notes in docs/.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/64ebb28d23e4d5aa11d3350774aa9c76a137fea0/docs/FINDINGS.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/docs/FINDINGS.md
   source_kind: github-file
   upstream_repo: dfeldt91-blip/E-M1-Miii
-  revision: 64ebb28d23e4d5aa11d3350774aa9c76a137fea0
+  revision: eea9212fc375276e0a1d57bb1694e8ccac9972e6
   locator: 'docs/FINDINGS.md: Multiple Exposure frames'
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.em1m3.releases
   title: E-M1 III Mod Builder releases
-  summary: Mac and Windows builder releases through mod-builder-1.19.
+  summary: Mac and Windows builder releases through mod-builder-1.24.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-22'
+  last_reviewed: '2026-12-02'
   url: https://github.com/dfeldt91-blip/E-M1-Miii/releases
   source_kind: github-release
   upstream_repo: dfeldt91-blip/E-M1-Miii
-  revision: mod-builder-1.19
-  locator: Release listing through mod-builder-1.19
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
-  published_on: '2026-11-22'
+  revision: mod-builder-1.24
+  locator: Release listing through mod-builder-1.24; the 1.20 to 1.24 release pages could not be fetched on
+    2026-12-02, so their contents were reviewed from builder/mods.json at each tag (source.em1m3.mods124)
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-28'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
   content_sha256: 1ebb26ac7c28dd099f315fd60a0c01d248050a71192a68dd78cbec401d4f488f
@@ -150,3 +151,22 @@ records:
   last_checked: '2026-11-25'
   publication: public
   reuse_note: Docstring summarised; no patch code imported.
+- type: source
+  id: source.em1m3.mods124
+  title: E-M1 III mod pack at builder 1.24
+  summary: The 20 mods offered by mod-builder-1.24 (2026-11-28), with the owner's camera notes; compared with the
+    mod packs at tags 1.20 to 1.23.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-02'
+  url: https://github.com/dfeldt91-blip/E-M1-Miii/blob/06b16910117dde3831beead9f12deadd3d6a171a/builder/mods.json
+  source_kind: github-file
+  upstream_repo: dfeldt91-blip/E-M1-Miii
+  revision: 06b16910117dde3831beead9f12deadd3d6a171a
+  locator: builder/mods.json at mod-builder-1.24 (mod ids, titles, descriptions and camera notes)
+  tracked_ref: mod-builder-1.24
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-28'
+  publication: public
+  reuse_note: Summarised metadata only.

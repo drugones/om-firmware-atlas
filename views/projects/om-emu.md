@@ -196,7 +196,7 @@ Caduceus releases run in the lab against pinned observations before they go on a
 **Scripted sessions and debug API** <span class="pill pill-released">Available</span>
 { .feature-head #feature-scripted-sessions-and-debug-api }
 
-Headless sessions, traces, breakpoints and calls into firmware functions for research.
+Headless sessions, traces, breakpoints and calls into firmware functions for research. Scripted menu sessions run on all 18 ports since 2026-11-22.
 
 </div>
 
@@ -229,4 +229,4 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu overview (current)](../sources/emu.readme-current.md)
 - [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md)
 
-[Canonical record](../../records/projects/om-emu.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/projects/om-emu.yaml) · Substantively reviewed: 2026-12-02.

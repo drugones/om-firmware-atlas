@@ -6,14 +6,14 @@ records:
   summary: Model ports, patch overlays and named stand-ins.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/README.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: cafd92d94126006b3099e360f188bc2bf5493c31
+  revision: 24f286618c99757ac607a1d040eb980daf0a1634
   locator: README.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: Harness-driven startup, model translation and verification, including structured comparison results.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/flatpanda/om-emu/blob/ccfe2e0b39b90c0880f85f1ff2b3781663154dbb/emu/ARCHITECTURE.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/emu/ARCHITECTURE.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
+  revision: 24f286618c99757ac607a1d040eb980daf0a1634
   locator: emu/ARCHITECTURE.md
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -54,14 +54,14 @@ records:
   summary: Scoped static analysis of several cores and external processors.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/flatpanda/om-emu/blob/cafd92d94126006b3099e360f188bc2bf5493c31/docs/om1-cores-spec.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/docs/om1-cores-spec.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: cafd92d94126006b3099e360f188bc2bf5493c31
+  revision: 24f286618c99757ac607a1d040eb980daf0a1634
   locator: docs/om1-cores-spec.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -71,14 +71,14 @@ records:
     limits.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-22'
-  url: https://github.com/flatpanda/om-emu/blob/ccfe2e0b39b90c0880f85f1ff2b3781663154dbb/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/README.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: ccfe2e0b39b90c0880f85f1ff2b3781663154dbb
+  revision: 24f286618c99757ac607a1d040eb980daf0a1634
   locator: 'README.md: introduction, What works today, body table'
-  retrieved_on: '2026-11-22'
-  last_checked: '2026-11-22'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   published_on: null
   publication: public
   reuse_note: Attributed summary; no firmware or code imported.

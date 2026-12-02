@@ -4,14 +4,14 @@
 
 Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/f8f173d8b53d4370f85505cdec7be2b52d1ec830/docs/reference/model-matrix.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/model-matrix.md)**
 
 **Kind:** github file. **Locator:** docs/reference/model-matrix.md.
 
-**Revision / release:** `f8f173d8b53d4370f85505cdec7be2b52d1ec830`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `1a491e2a341a667bee605d041252389e422f36c3`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-20.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.

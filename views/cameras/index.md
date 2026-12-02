@@ -232,13 +232,61 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**PEN E-PM2**
+{ .release-model }
+
+[EPM2Mod](../projects/epm2mod.md) · [v2026.12.02-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1) · 2 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+{ .release-head }
+
+Carries the build snap-focus, with experimental Preset MF (snap focus) on an Fn button, and film names written by RAW Data Edit's Custom1 and Custom2.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-3**
 { .release-model }
 
-[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.41-beta3](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta3) · 26 Nov 2026 <span class="pill pill-alpha">Pre-release</span>
+[Caduceus for OM-3](../projects/caduceus-om3.md) · [v0.41-beta7](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta7) · 1 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
 { .release-head }
 
-Custom mode C5 brings back its own films at every dial turn, follows Save Settings Hold, and gets Color Mix and the RGB curves (#116,
+The camera takes a card's films whenever they differ from its own, so swapping cards swaps films. A LOOKS.BIN left on any card now replaces differing films; films that are the same keep your on-camera changes.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**PEN E-P7**
+{ .release-model }
+
+[Caduceus for E-P7](../projects/caduceus-ep7.md) · [v0.36.1](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1) · 29 Nov 2026
+{ .release-head }
+
+The Halo dial's yellow side now works on looks with a plain Glow- bloom; every other halo renders as in v0.36.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M1 Mark III**
+{ .release-model }
+
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24) · 28 Nov 2026
+{ .release-head }
+
+Adds a mechanical Single checkbox test mod (v2), which greyed Single out on the camera but still showed its row.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-5 Mark II**
+{ .release-model }
+
+[OMKit](../projects/omkit.md) · [v0.2.0](https://github.com/necrostaz/omkit/releases/tag/v0.2.0) · 27 Nov 2026
+{ .release-head }
+
+Bloom and Halation per film-look preset, on stills only; core 1.46, CREATPRF 1.6, FILMLOOK 1.13, which need this release's core.
 
 </div>
 
@@ -251,54 +299,6 @@ Custom mode C5 brings back its own films at every dial turn, follows Save Settin
 { .release-head }
 
 Lists Quasi-LUT for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-PM2**
-{ .release-model }
-
-[EPM2Mod](../projects/epm2mod.md) · [v2026.11.25-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.25-rc.1) · 25 Nov 2026 <span class="pill pill-alpha">Pre-release</span>
-{ .release-head }
-
-Fixes the slow cold start of rc.3 to v2026.11.20 (GitHub issue 6) by moving the peaking code that live view reaches at start-up into early-loaded space (build cold-start-fix).
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M10 (Mark I)**
-{ .release-model }
-
-[om10mi-mods](../projects/om10mi-mods.md) · [v94](https://github.com/Meghnus/om10mi-mods/releases/tag/v94) · 24 Nov 2026
-{ .release-head }
-
-The RAW Data Edit Custom1 and Custom2 Sector, Hue, Sat and Light rows now change the developed picture.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**PEN E-P7**
-{ .release-model }
-
-[Caduceus for E-P7](../projects/caduceus-ep7.md) · [v0.35](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35) · 23 Nov 2026
-{ .release-head }
-
-ISO or flash compensation on the front dial, and an ISO or exposure-compensation dial in M with a manual lens.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1 Mark III**
-{ .release-model }
-
-[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.19](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.19) · 22 Nov 2026
-{ .release-head }
-
-Packages the builder for Windows and macOS, including a universal Mac build.
 
 </div>
 

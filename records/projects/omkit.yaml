@@ -24,15 +24,17 @@ records:
   - colour
   - interfaces
   - tooling
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-02'
   url: https://github.com/necrostaz/omkit
   kind: mod
   camera_ids:
   - camera.om5-ii
   contribution_home: https://github.com/necrostaz/omkit/issues
-  status_summary: Release v0.1.0 (2026-11-20) for the OM-5 Mark II on firmware 1.1. The developers report the loader
-    patch running on their camera since 2026-10-30 and starting core on every full power-on. Wi-Fi and USB start paths
-    are not verified, and the project calls itself young software.
+  status_summary: Release v0.2.0 (2026-11-27) for the OM-5 Mark II on firmware 1.1 adds Bloom and Halation to the film
+    look's stills and makes releases slimmer release builds; v0.1.0 came out on 2026-11-20. The developers report the
+    loader patch running on their camera since 2026-10-30 and starting core on every full power-on, and say the
+    power-lever issue (#2) no longer happens on the camera with the 0.2.0 release build, though its mechanism is not
+    proven. Wi-Fi and USB start paths are not verified, and the project calls itself young software.
   related_projects:
   - project.caduceus-om5
   tagline: A loader flashed once, then core, modules and settings from the SD card. OM-5 Mark II.
@@ -45,9 +47,9 @@ records:
     That task waits for the firmware's sections, skips everything if OK is held, reads OMKIT\CORE.BIN, checks its
     header and checksum, and jumps into it. Core then checks the firmware's fingerprint and loads the modules listed
     in OMKIT.INI. With no card or no file, the camera runs as stock.
-  - The first release has two modules. CREATPRF shows the three Color and three Monochrome Profiles the firmware
+  - The releases have two modules. CREATPRF shows the three Color and three Monochrome Profiles the firmware
     hides and applies them from memory. FILMLOOK replaces one picture mode with a film look whose presets are .ISP
-    files on the card, with 32 bundled. A module SDK and three PC programs for making presets come with it. The
+    files on the card, with 32 bundled; from 0.2.0 each preset can add Bloom and Halation to its stills. A module SDK and three PC programs for making presets come with it. The
     documentation labels each finding as code, emulator, camera, inference or assumption.
   goals:
   - Support more cameras and firmware versions with a new driver and loader per build; core, the SDK and modules
@@ -58,7 +60,7 @@ records:
     url: https://github.com/necrostaz
   links:
   - label: Install guide
-    url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/install.md
+    url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md
   - label: The loader patch
     url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/patch.md
   - label: Architecture
@@ -92,6 +94,14 @@ records:
     since: v0.1.0
     source_ref: source.omkit.filmlook
     capability_id: capability.om5-ii-omkit-filmlook
+  - name: Bloom and Halation
+    summary: Two per-preset sliders (0 to 5) in the film look's column, a diffusion glow and a red-orange film halo
+      around lights, on the film look's stills only. Every preset starts at 0. Not in live view or the RAW, and a
+      still reaches the card later (about 2.3-2.9 s after release instead of 1.6-1.9 s).
+    camera_ids: *id001
+    status: released
+    since: v0.2.0
+    source_ref: source.omkit.changelog
   - name: Module SDK
     summary: A public API table, headers and an example module HELLO for writing modules that load from the card.
     camera_ids: *id001
@@ -106,16 +116,32 @@ records:
     since: v0.1.0
     source_ref: source.omkit.apps
   releases:
+  - tag: v0.2.0
+    title: OMKit 0.2.0
+    date: '2026-11-27'
+    url: https://github.com/necrostaz/omkit/releases/tag/v0.2.0
+    prerelease: false
+    camera_ids: *id001
+    installation:
+      camera.om5-ii:
+        firmware_id: firmware.om5-ii-1100
+        url: https://github.com/necrostaz/omkit/blob/cc55893a23cefe05b9b0203cc52c7625a0e51114/docs/platform/om5m2/fw1100/install.md
+    highlights:
+    - Bloom and Halation per film-look preset, on stills only; core 1.46, CREATPRF 1.6, FILMLOOK 1.13, which need this
+      release's core.
+    - Releases are release builds without development code; OMKit no longer writes to the card during a half-press,
+      and a reset during a card write no longer damages the card's volume.
+    - The power-lever issue (#2) no longer happens on the developers' camera with this release build; the exact
+      mechanism is not proven.
+    warning: Unofficial; only for the OM-5 Mark II on firmware 1.1. Updating copies the release's OMKIT.INI over the
+      card's, so save your own settings first. Going back to 0.1.0 drops FILMLOOK edits made since the update.
+    source_ref: source.omkit.changelog
   - tag: v0.1.0
     title: OMKit 0.1.0
     date: '2026-11-20'
     url: https://github.com/necrostaz/omkit/releases/tag/v0.1.0
     prerelease: false
     camera_ids: *id001
-    installation:
-      camera.om5-ii:
-        firmware_id: firmware.om5-ii-1100
-        url: https://github.com/necrostaz/omkit/blob/a29db07f4cab2f9f9688462975ffa510b4d6fd97/docs/platform/om5m2/fw1100/install.md
     highlights:
     - First public release, for the OM-5 Mark II on firmware 1.1; core 1.32, CREATPRF 1.5, FILMLOOK 1.12.
     - Firmware tool for Windows, macOS and Linux that makes the patched and original update files locally.

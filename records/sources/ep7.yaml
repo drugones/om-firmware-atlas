@@ -6,14 +6,14 @@ records:
   summary: Advertised modifications and feature-specific limitations.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/README.md
   source_kind: github-file
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  revision: 1bda928f9740299937e95f37d3d0cbe38220a360
   locator: README.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: Related projects and method-specific signature comparisons.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
-  url: https://github.com/cakelesscoder/caduceus-ep7/blob/6b421a4a06c47f635bf84d4940e2cdb660dabb06/docs/BODIES.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/docs/BODIES.md
   source_kind: github-file
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: 6b421a4a06c47f635bf84d4940e2cdb660dabb06
+  revision: 1bda928f9740299937e95f37d3d0cbe38220a360
   locator: docs/BODIES.md
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -115,18 +115,19 @@ records:
 - type: source
   id: source.ep7.releases
   title: Caduceus E-P7 releases
-  summary: Beta release notes from v0.31b to v0.35.
+  summary: Beta release notes from v0.31b to v0.36.1.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-24'
+  last_reviewed: '2026-12-02'
   url: https://github.com/cakelesscoder/caduceus-ep7/releases
   source_kind: github-release
   upstream_repo: cakelesscoder/caduceus-ep7
-  revision: v0.35
-  locator: Releases page, newest entries through v0.35
-  retrieved_on: '2026-11-24'
-  last_checked: '2026-11-24'
-  published_on: '2026-11-23'
+  revision: v0.36.1
+  locator: Releases page, newest entries through v0.36.1; v0.35.1 to v0.36.1 reviewed from the repository's CHANGELOG.md
+    (source.ep7.changelog) because the release pages could not be fetched on 2026-12-02
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  published_on: '2026-11-29'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
 - type: source
@@ -146,3 +147,19 @@ records:
   published_on: '2026-11-23'
   publication: public
   reuse_note: Attributed summary of the maintainer’s release notes.
+- type: source
+  id: source.ep7.changelog
+  title: Caduceus E-P7 changelog at v0.36.1
+  summary: In-repository release notes for the v0.35 installer fix (v0.35.1), v0.36 and v0.36.1, all dated 2026-11-29.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-02'
+  url: https://github.com/cakelesscoder/caduceus-ep7/blob/1bda928f9740299937e95f37d3d0cbe38220a360/CHANGELOG.md
+  source_kind: github-file
+  upstream_repo: cakelesscoder/caduceus-ep7
+  revision: 1bda928f9740299937e95f37d3d0cbe38220a360
+  locator: CHANGELOG.md, entries v0.36.1, v0.36 and "v0.35 installer fix"
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes.

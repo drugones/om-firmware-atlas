@@ -21,15 +21,15 @@ Model E142
 
 On-camera look editor (HSLFX), 29 film simulations, Colour mix and base curve.
 
-**v0.35** · Stock firmware 1.1
+**v0.36.1**
 { .release-scope }
 
 No camera test recorded for this release.
 
-Beta. Known issue, the full Colour Profile page does not show film names properly; pick films from the colour wheel in the Super Control Panel. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
+Beta. The maintainer's notes report emulator checks for this release, not a camera test. Known issue from v0.36, in XPan (65:24) moving the Profile lever from COLOR or MONO back to the centre can freeze the camera (battery pull needed); switch to 4:3 first. The author warns that flashing modified firmware can crash or brick the camera; never flash an E-P7 build on another body.
 { .release-warning }
 
-[Install guide](https://github.com/cakelesscoder/caduceus-ep7/blob/7ae6366e1c48a5557f586728c2148f71ee61016f/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.35)
+[Read release notes](https://github.com/cakelesscoder/caduceus-ep7/releases/tag/v0.36.1)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 

@@ -4,14 +4,14 @@
 
 Harness-driven startup, model translation and verification, including structured comparison results.
 
-**[Open original source](https://github.com/flatpanda/om-emu/blob/ccfe2e0b39b90c0880f85f1ff2b3781663154dbb/emu/ARCHITECTURE.md)**
+**[Open original source](https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/emu/ARCHITECTURE.md)**
 
 **Kind:** github file. **Locator:** emu/ARCHITECTURE.md.
 
-**Revision / release:** `ccfe2e0b39b90c0880f85f1ff2b3781663154dbb`. **Retrieved:** 2026-11-22. **Last source check:** 2026-11-22.
+**Revision / release:** `24f286618c99757ac607a1d040eb980daf0a1634`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-11-22.
+[Canonical record](../../records/sources/emu.yaml) · Substantively reviewed: 2026-12-02.

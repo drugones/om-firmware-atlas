@@ -6,14 +6,14 @@ records:
   summary: 'Features, supported body and firmware, flashing the loader from the card, the main plugin, the boots that run a payload, going back to stock.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/README.md
   source_kind: github-file
   upstream_repo: atx/fenykl
-  revision: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
   locator: README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -38,14 +38,14 @@ records:
   summary: 'Status table with camera dates, startup and USB boots, the card gate, ABI and payload rules, the FENYKL.BIN header and which boots load which file.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/README.md
   source_kind: github-file
   upstream_repo: atx/fenykl
-  revision: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
   locator: sdk/README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -54,14 +54,14 @@ records:
   summary: 'Payload load address and size, the dev monitor region, the stock file identity, the block load address and GUI asset locations for 1.4.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/target.toml
+  last_reviewed: '2026-12-02'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/arch/em10ii/target.toml
   source_kind: github-file
   upstream_repo: atx/fenykl
-  revision: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
   locator: sdk/arch/em10ii/target.toml
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -86,14 +86,14 @@ records:
   summary: 'Firmware functions and data a plugin may use, with call frames, sections, core scope and the evidence for each.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/firmware.toml
+  last_reviewed: '2026-12-02'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/arch/em10ii/firmware.toml
   source_kind: github-file
   upstream_repo: atx/fenykl
-  revision: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
   locator: sdk/arch/em10ii/firmware.toml
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -134,14 +134,14 @@ records:
   summary: 'A Wi-Fi access point and protocol for memory reads and writes, test programs, card files and screen capture on the running camera.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/docs/devmon.md
+  last_reviewed: '2026-12-02'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/docs/devmon.md
   source_kind: github-file
   upstream_repo: atx/fenykl
-  revision: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
   locator: sdk/docs/devmon.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -198,14 +198,14 @@ records:
   summary: 'Block header layout, type and model signatures, scrambling and the checksum rule of Olympus .BIN files.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/py/fenykl/firmware.py
+  last_reviewed: '2026-12-02'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/py/fenykl/firmware.py
   source_kind: github-file
   upstream_repo: atx/fenykl
-  revision: dd8dde0ead63bfc2a722f65a7b86e19577ad9778
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
   locator: py/fenykl/firmware.py
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-02'
+  last_checked: '2026-12-02'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source

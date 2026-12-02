@@ -2,16 +2,16 @@
 
 # E-PM2 feasibility and real limits
 
-Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown.
+Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; adds Light Box, ART BKT in RAW Data Edit, film names from Custom1 and Custom2, and Preset MF.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/ccbad1a4637a3fa17d1fbedc2db3923513c0314d/docs/dev/feasibility.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md)**
 
 **Kind:** github file. **Locator:** docs/dev/feasibility.md.
 
-**Revision / release:** `ccbad1a4637a3fa17d1fbedc2db3923513c0314d`. **Retrieved:** 2026-11-24. **Last source check:** 2026-11-24.
+**Revision / release:** `1a491e2a341a667bee605d041252389e422f36c3`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-11-24.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.

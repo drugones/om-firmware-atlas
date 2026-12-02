@@ -2,21 +2,23 @@ schema_version: 1
 records:
 - type: capability
   id: capability.om3-film-rolls
-  title: OM-3 Film Rolls from the card, v0.41-beta2 and beta3
+  title: OM-3 Film Rolls from the card, v0.41-beta2 to beta4
   summary: A roll of 24, 36 or 72 exposures fixes film and ISO, counts down, hides review until rewind and logs to the card; the maintainer reports camera tests.
   source_refs:
   - source.om3.v041-beta2
   - source.om3.v041-beta3
   - source.om3.film-rolls-using
   - source.om3.film-rolls-roadmap
+  - source.om3.v041-beta4
+  - source.om3.v041-beta5
   topics:
   - capture
   - patching
-  last_reviewed: '2026-11-26'
+  last_reviewed: '2026-12-02'
   camera_id: camera.om3
   firmware_id: firmware.om3-1100
   project_id: project.caduceus-om3
-  mod_build: v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1)
+  mod_build: v0.41-beta2 (fr9 with FILMROLL.BIN of test 39); v0.41-beta3 (fix116-1); v0.41-beta4 (framing-lines-3)
   feature_id: feature.capture.film-roll
   assertion: With the release's FILMROLL folder in OM3MOD, a roll picked on Picture Mode's film row keeps its film and
     ISO, counts the frames left, keeps Playback and Image Review off and stops bursts at the last frame, locks the
@@ -27,6 +29,7 @@ records:
   evidence_refs: []
   contradicting_refs: []
   limitations:
+  - Left out of v0.41-beta5 and later (from 2026-11-30) while the maintainer reworks it; those builds load no FILMROLL.BIN. The assertion covers beta2 to beta4 only.
   - Maintainer-reported camera tests on the owner's OM-3 (fr9, test 39, fix116-1); no independent report or package-level camera log has been imported.
   - FILMROLL.BIN is built for one firmware build; beta2's file is not loaded by beta3, so card and firmware must match.
   - A "not developed" screen in Playback froze the camera on leaving Playback and was dropped; Playback does nothing during a roll instead.

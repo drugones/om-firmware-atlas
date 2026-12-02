@@ -14,12 +14,12 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 [Ask or report issues](https://github.com/cfu288/EPM2Mod/issues){ .btn .btn-ghost }
 [Film simulation comparison](https://cfu288.github.io/EPM2Mod/films){ .btn .btn-ghost }
 [Panasonic aperture-ring debug build](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-pana-ring-probe.1){ .btn .btn-ghost }
-[Feasibility and limits](https://github.com/cfu288/EPM2Mod/blob/f8f173d8b53d4370f85505cdec7be2b52d1ec830/docs/dev/feasibility.md){ .btn .btn-ghost }
-[Landscape of Olympus mods](https://github.com/cfu288/EPM2Mod/blob/f8f173d8b53d4370f85505cdec7be2b52d1ec830/docs/reference/landscape.md){ .btn .btn-ghost }
+[Feasibility and limits](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md){ .btn .btn-ghost }
+[Landscape of Olympus mods](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/landscape.md){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Camera details:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.11.25-rc.1 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.25-rc.1), 25 Nov 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
+**Type:** mod · **Camera details:** [PEN E-PM2](#for-epm2) · **Latest release:** [v2026.12.02-rc.1 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1), 2 Dec 2026 · **Maintained by** [cfu288](https://github.com/cfu288)
 { .facts }
 
 ## Cameras
@@ -30,10 +30,10 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 7 features, including Film simulations, Interval shooting and Level gauge.
+**For this camera:** 11 features, including Film simulations, Interval shooting and Level gauge.
 { .card-for }
 
-**Get it:** [v2026.11.25-rc.1 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.25-rc.1), 25 Nov 2026. See the release notes for this model.
+**Get it:** [v2026.12.02-rc.1 (pre-release)](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1), 2 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/epm2.md) · [Test results](../research/epm2.md#evidence)
@@ -43,7 +43,7 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 
 ## About
 
-EPM2Mod is a firmware mod for the Olympus PEN E-PM2 (2012). It loads film simulations such as Portra, Ektachrome and Velvia into the art-filter entries, and adds interval shooting up to 240 frames, a level gauge, focus peaking and a lowest shutter speed for ISO Auto.
+EPM2Mod is a firmware mod for the Olympus PEN E-PM2 (2012). It loads film simulations such as Portra, Ektachrome and Velvia into the art-filter entries, and adds interval shooting up to 240 frames, a level gauge, focus peaking, a lowest shutter speed for ISO Auto and spot metering at the AF point. In playback, Light Box shows two photos side by side, and ART BKT in RAW Data Edit develops one RAW in several film simulations.
 
 The E-PM2 is two image-processor generations older than the bodies the Caduceus family patches and has no Color Profiles, so nothing carries over by address. The film simulations are fitted to the camera's own adjustable tone and six-axis colour stages from spektrafilm and Spectral Film LUT renders, and a film file on the card is loaded from a Custom Menu row. The camera keeps them, with their names, after power-off and without the card.
 
@@ -134,6 +134,54 @@ Custom Menu E › Spot Metering moves Spot, Spot Hilight and Spot Shadow meterin
 
 <div class="feature-card" markdown="1">
 
+**Light Box** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-light-box }
+
+Shows two photos side by side in playback, as one switch in the ▶ Info list as on the E-M10 and later bodies; the control dial zooms one step per click. The display code was already in the firmware.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**ART BKT in RAW Data Edit** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-art-bkt-in-raw-data-edit }
+
+A fifth RAW Data Edit row develops one RAW once per film simulation ticked in ART BKT, each JPEG with its film's name. Not camera-tested with keys or power-off during the run, or a full card.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Disable IBIS** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-disable-ibis }
+
+An installer option for bodies with a broken image stabilizer (the IS icon blinks), which turns the stabilizer off at start; the project's survey says it was camera-tested on a body with a broken stabilizer.
+
+[PEN E-PM2](../cameras/epm2.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Snap focus (Preset MF)** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-snap-focus-preset-mf }
+
+An Fn function that switches to MF and drives the lens to a distance set in Custom Menu A; press again for AF. The project calls it experimental; the owner reports it working with the M.Zuiko 17mm F2.8, 45mm F1.8 and 40-150, and other makers' lenses are unknown.
+
+[PEN E-PM2](../cameras/epm2.md) · since v2026.12.02-rc.1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **Debug Log** <span class="pill pill-beta">Beta</span>
 { .feature-head #feature-debug-log }
 
@@ -147,6 +195,36 @@ A Custom Menu J row, Off by default, that writes EPM2LOG.BIN to the card for dev
 </div>
 
 ## Releases
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.12.02-rc.1](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.12.02-rc.1)** <span class="pill pill-alpha">Pre-release</span> · 2 Dec 2026
+{ .release-head }
+
+- Carries the build snap-focus, with experimental Preset MF (snap focus) on an Fn button, and film names written by RAW Data Edit's Custom1 and Custom2.
+- The owner reports a camera test of snap-focus on 2 December with the M.Zuiko 17mm F2.8 and 40-150.
+
+PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.12.02-rc.1)
+
+Unofficial pre-release for the Olympus PEN E-PM2.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[EPM2Mod 2026.11.30](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.30)** · 30 Nov 2026
+{ .release-head }
+
+- The installer writes the build light-box-dial, which the owner reports camera-tested on 28 November.
+- Adds Light Box, ART BKT in RAW Data Edit and a Disable IBIS option to the films, interval shooting, level gauge, focus peaking, Lowest S/S and spot metering. Pre-releases 2026.11.28-rc.1 to 2026.11.30-rc.1 led up to it.
+
+PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.30)
+
+Unofficial firmware, only for the Olympus PEN E-PM2.
+{ .release-warning }
+
+</div>
 
 <div class="release-item" markdown="1">
 
@@ -189,7 +267,7 @@ Unofficial pre-release for the Olympus PEN E-PM2.
 
 PEN E-PM2 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PM2+%C2%B7+stock+firmware%3A+&package=EPM2Mod+%C2%B7+v2026.11.20)
 
-Unofficial firmware, only for the Olympus PEN E-PM2. On some bodies a cold start after about a minute off takes about 10 s (GitHub issue 6); the fix is in 2026.11.25-rc.1.
+Unofficial firmware, only for the Olympus PEN E-PM2. On some bodies a cold start after about a minute off takes about 10 s (GitHub issue 6); the fix is in 2026.11.25-rc.1. The tag and release were no longer published by 2026-12-02.
 { .release-warning }
 
 </div>
@@ -293,7 +371,7 @@ Unofficial and for the E-PM2 only; installing is at your own risk.
 
 ## Research notes
 
-The latest final release is v2026.11.20. On some bodies its cold start takes about 10 s (GitHub issue 6, since rc.3). Pre-release v2026.11.25-rc.1 carries the project's fix, cold-start-fix, and adds spot metering at the AF target. The owner's camera run of the fix passed, but the owner's bodies never showed the slow start; a contributor's own build of the same change started at once on an affected body. Since then the project has pinned film-tables-fix, which also moves five film simulations' tables out of late-loaded code; the owner reports it camera-tested on 25 November, and no release carries it yet. A separate Panasonic aperture-ring probe is a developer debug build. The project calls the firmware unofficial and at the user's own risk.
+The latest final release is v2026.11.30 (build light-box-dial, which the owner reports camera-tested on 28 November), adding Light Box, ART BKT in RAW Data Edit and an installer option to disable a broken stabilizer to the films, interval shooting, level gauge, focus peaking, Lowest S/S and spot metering. Pre-release v2026.12.02-rc.1 carries snap-focus, an experimental Preset MF the owner tested on 2 December with two M.Zuiko lenses. The v2026.11.20 release, whose cold start was slow on some bodies, is no longer published. The project calls the firmware unofficial and at the user's own risk.
 
 ## Sources and record
 
@@ -319,5 +397,7 @@ The latest final release is v2026.11.20. On some bodies its cold start takes abo
 - [EPM2Mod 2026.11.20-rc.3](../sources/epm2.rc3.md)
 - [EPM2Mod 2026.11.20-rc.2](../sources/epm2.rc2.md)
 - [EPM2Mod 2026.11.20-pana-ring-probe.1](../sources/epm2.pana-ring-probe.md)
+- [EPM2Mod pinned build at v2026.11.30](../sources/epm2.install-v20261130.md)
+- [E-PM2 snap-focus camera log](../sources/epm2.camera-log-snap-focus.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-11-26.
+[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-02.
