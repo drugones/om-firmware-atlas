@@ -7,6 +7,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | Entry | What you will find |
 |---|---|
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
+| [db firmware support server, v0.4.7 notes and feature catalogue](db.catalog047.md) | The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5 Mark II features on 2026-12-02. |
 | [db firmware README for v0.4.5](db.readme.md) | Feature list, supported bodies and base firmware, and the maintainer's statement of which bodies are tested on real hardware. |
 | [db firmware v0.4.1 release](db.release041.md) | Release-centred feature claims and named limitations, not an independent camera audit. |
 | [db firmware v0.4.2 beta](db.release042.md) | Hybrid Shutter and OM-5 port changes reported by the maintainer. |
@@ -16,7 +17,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [db firmware v0.4.4b beta](db.release044b.md) | The maintainer reports Hybrid Shutter startup, OM-5 port, Quasi-LUT and E-P7 1.1 fixes. |
 | [db firmware v0.4.5 beta](db.release045.md) | The maintainer reports a fix for OI Share connections on the Mark II-based OM-5 port. |
 | [db firmware v0.4.6 beta](db.release046.md) | Quasi-LUT on six more bodies, most of the new UI on the E-M1 Mark III, and focus stacking with any lens. |
-| [db firmware releases](db.releases.md) | Beta release notes through v0.4.6, in Korean and English. |
+| [db firmware releases](db.releases.md) | Beta release notes through v0.4.7, in Korean and English. |
 | [Author's note on project status](em1m3.author-note.md) | The author asked on 2026-11-20 that the Atlas record the project as inactive but open to continue, functional, with one known preview issue. Historical: the README of 2026-11-21 says the project continues. |
 | [E-M1 III mod builder guide](em1m3.builder.md) | What the builder does, the mod list with the owner's camera status per mod, and install steps. |
 | [E-M1 III firmware findings](em1m3.findings.md) | Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24; on 2026-11-29 the author added further research notes in docs/. |

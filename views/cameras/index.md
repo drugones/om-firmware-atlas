@@ -268,6 +268,18 @@ The Halo dial's yellow side now works on looks with a plain Glow- bloom; every o
 
 <div class="release-item" markdown="1">
 
+**OM-5, OM-5 Mark II, OM-3, OM-D E-M1 Mark III, PEN E-P7**
+{ .release-model }
+
+[db firmware / om-c-firmware](../projects/db-firmware.md) · [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7) · 28 Nov 2026
+{ .release-head }
+
+Quasi LUT gets the same controls on seven bodies, including the OM-5 Mark II: a Q1 to Q8 badge, a selection bar on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M1 Mark III**
 { .release-model }
 
@@ -287,18 +299,6 @@ Adds a mechanical Single checkbox test mod (v2), which greyed Single out on the 
 { .release-head }
 
 Bloom and Halation per film-look preset, on stills only; core 1.46, CREATPRF 1.6, FILMLOOK 1.13, which need this release's core.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-5, OM-5 Mark II, OM-D E-M1 Mark III, PEN E-P7**
-{ .release-model }
-
-[db firmware / om-c-firmware](../projects/db-firmware.md) · [dbv0.4.6](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.6) · 25 Nov 2026
-{ .release-head }
-
-Lists Quasi-LUT for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7.
 
 </div>
 

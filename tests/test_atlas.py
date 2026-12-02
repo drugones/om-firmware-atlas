@@ -280,7 +280,7 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("[Ghidra MN103", research)
         self.assertNotIn("[Ghidra MN103", showcase)
         self.assertNotIn("v0.2.0-alpha1", showcase)
-        self.assertIn("dbv0.4.6", showcase)
+        self.assertIn(latest_release(self.catalogue.records["project.db-firmware"], "camera.om5")["tag"], showcase)
         self.assertIn("No camera test recorded for this release.", showcase)
         self.assertIn("## In development", showcase)
         self.assertIn("Read release notes", showcase)
@@ -338,6 +338,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_latest_release_is_chronological_and_camera_specific(self):
         project = copy.deepcopy(self.catalogue.records["project.db-firmware"])
+        # Start from dbv0.4.6 so later releases do not change the scenario: OM-3 skips it for an older shared release.
+        project["releases"] = project["releases"][next(i for i, r in enumerate(project["releases"]) if r["tag"] == "dbv0.4.6"):]
         release = latest_release(project)
         historical = next(r for r in project["releases"] if r["tag"] == "dbv0.4.3")
         newest = next(r for r in project["releases"] if r["tag"] == "dbv0.4.6")

@@ -112,6 +112,23 @@ Latest: v2026.12.02-rc.1 (pre-release), 2 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[db firmware / om-c-firmware](db-firmware.md){ .card-title }
+
+Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
+
+Panasonic aperture rings · Korean menus · Quasi-LUT and DBLink
+{ .card-features }
+
+For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: dbv0.4.7, 28 Nov 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
 
 Pick firmware mods for the E-M1 Mark III and build your own update file.
@@ -140,23 +157,6 @@ For: OM-5 Mark II
 { .card-cameras }
 
 Latest: v0.2.0, 27 Nov 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[db firmware / om-c-firmware](db-firmware.md){ .card-title }
-
-Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to new burst rates.
-
-Panasonic aperture rings · Korean menus · Quasi-LUT and DBLink
-{ .card-features }
-
-For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: dbv0.4.6, 25 Nov 2026
 { .card-meta }
 
 </div>
