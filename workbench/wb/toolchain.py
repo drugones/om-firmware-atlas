@@ -31,7 +31,10 @@ def ghidra_home(ws):
 
 def java_home(ws):
     local = ws.runtime / PINS['jdk_dir']
-    return local if local.is_dir() or not os.environ.get('JAVA_HOME') else Path(os.environ['JAVA_HOME'])
+    if local.is_dir() or not os.environ.get('JAVA_HOME'):
+        bundle = local / 'Contents' / 'Home'  # macOS Temurin archives wrap the JDK home in a bundle
+        return bundle if (bundle / 'bin' / 'java').is_file() else local
+    return Path(os.environ['JAVA_HOME'])
 
 
 def headless(ws):
