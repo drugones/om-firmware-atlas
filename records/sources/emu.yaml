@@ -35,17 +35,19 @@ records:
 - type: source
   id: source.emu.architecture
   title: OM-Emu architecture
-  summary: Harness-driven startup, model translation and verification, including structured comparison results.
+  summary: Harness-driven startup, model translation and verification, including structured comparison results, and the
+    fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively
+    scheduled DISPLAY task are defaults, while native interrupt delivery remains open.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/flatpanda/om-emu/blob/24f286618c99757ac607a1d040eb980daf0a1634/emu/ARCHITECTURE.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/flatpanda/om-emu/blob/ffb0edce1ebdd7a13db32245d03edd6ead2459e9/emu/ARCHITECTURE.md
   source_kind: github-file
   upstream_repo: flatpanda/om-emu
-  revision: 24f286618c99757ac607a1d040eb980daf0a1634
+  revision: ffb0edce1ebdd7a13db32245d03edd6ead2459e9
   locator: emu/ARCHITECTURE.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source

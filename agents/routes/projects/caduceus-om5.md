@@ -4,12 +4,12 @@
 
 Separate original OM-5 and Mark II work, strict builders and failures.
 
-[Contribution home](https://github.com/xulfr/caduceus-om5/issues). The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1.
+[Contribution home](https://github.com/xulfr/caduceus-om5/issues). The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1. Of the later development packages, v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02), and dev12 to dev14 are not camera-tested. A card-only loader (v0.4.0-dev1) restarted, looped or froze on some starts on the camera; its fix, v0.4.0-dev3, is checked only in the emulator.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 8,146 | ~2,037 |
-| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 9,834 | ~2,459 |
+| [caduceus-om5.yaml](../../../records/projects/caduceus-om5.yaml) | Project scope, related work and contribution destination | 8,789 | ~2,198 |
+| [om5.yaml](../../../records/sources/om5.yaml) | Find the relevant source/observation ID; use bounded reads | 10,990 | ~2,748 |
 | [caduceus-om5.yaml](../../../records/evidence/caduceus-om5.yaml) | Find the relevant source/observation ID; use bounded reads | 7,339 | ~1,835 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

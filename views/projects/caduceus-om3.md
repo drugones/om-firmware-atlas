@@ -31,7 +31,7 @@ Film looks and a full colour editor, built into the OM SYSTEM OM-3.
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 20 features, including Centre lines in the grid list, Films that follow the card and Your films in Picture Mode.
+**For this camera:** 21 features, including Centre lines in the grid list, Films that follow the card and Your films in Picture Mode.
 { .card-for }
 
 **Get it:** [v0.41-beta7 (pre-release)](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.41-beta7), 1 Dec 2026 · [Install guide](https://github.com/androidfanman/caduceus-om3/blob/aa3b17b44e07877ef5a191da9bb77b64a7df4347/releases/v0.41-beta7/NOTES.md)
@@ -307,6 +307,18 @@ Choose which of 17 items appear on the rear screen in Information 1, 2 and 3.
 Tried in v0.41-beta2 to beta4 and left out from beta5 while it is reworked. Load a roll of 24, 36 or 72 exposures on Picture Mode's film row. The roll fixes the film and ISO (the film's box speed, at least 200), counts the frames left, keeps Playback and Image Review closed until you wind it back, locks the shutter at the end and logs every roll on the card.
 
 [OM-3](../cameras/om3.md) · since v0.41-beta2 · [Evidence](../capabilities/om3-film-rolls.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Film ISO** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-film-iso }
+
+A film sim can carry its own ISO (L80, L100 or 200 to 102400), chosen in LookLab and kept on the card; the camera holds it while that film is on in the photo modes and gives your own ISO back without it. On the test branch try/v0.41-beta7, not released. The owner reports it working on the camera on 2026-12-01 and 2026-12-04 in test builds; which shooting modes were tried is not stated.
+
+[OM-3](../cameras/om3.md)
 { .card-meta }
 
 </div>
@@ -836,5 +848,6 @@ The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-te
 - [Caduceus for OM-3 v0.41-beta5 (test version)](../sources/om3.v041-beta5.md)
 - [Caduceus for OM-3 v0.41-beta6 (test version)](../sources/om3.v041-beta6.md)
 - [Caduceus for OM-3 v0.41-beta7 (test version)](../sources/om3.v041-beta7.md)
+- [Caduceus OM-3 Film ISO notes](../sources/om3.film-iso.md)
 
-[Canonical record](../../records/projects/caduceus-om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/caduceus-om3.yaml) · Substantively reviewed: 2026-12-05.

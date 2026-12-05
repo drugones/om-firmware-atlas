@@ -4,11 +4,11 @@
 
 Release-centred controls, localisation and other modifications.
 
-[Contribution home](https://github.com/azqeurio/om-c-firmware/issues). The latest reviewed release is v0.4.7 beta (2026-11-28). It gives Quasi LUT one set of on-screen controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
+[Contribution home](https://github.com/azqeurio/om-c-firmware/issues). The project's support server lists db firmware 0.4.8 (2026-12-04), which adds film grain to Quasi LUT on six bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, a tap-to-toggle Quasi LUT button and fixes such as keeping the active Quasi LUT slot after a restart; on 2026-12-05 it was not yet on the GitHub releases. The notes call the new button mode and dial fix emulator-verified and unverified on a camera, and add a boot-loop warning for the E-PL6 build. The latest GitHub release, v0.4.7 beta (2026-11-28), gives Quasi LUT one set of on-screen controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 16,321 | ~4,081 |
-| [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 8,238 | ~2,060 |
+| [db-firmware.yaml](../../../records/projects/db-firmware.yaml) | Project scope, related work and contribution destination | 17,361 | ~4,341 |
+| [db.yaml](../../../records/sources/db.yaml) | Find the relevant source/observation ID; use bounded reads | 9,105 | ~2,277 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

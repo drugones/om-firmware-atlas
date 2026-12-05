@@ -14,8 +14,8 @@ Film simulations, interval shooting, focus peaking and a level gauge for the PEN
 [Ask or report issues](https://github.com/cfu288/EPM2Mod/issues){ .btn .btn-ghost }
 [Film simulation comparison](https://cfu288.github.io/EPM2Mod/films){ .btn .btn-ghost }
 [Panasonic aperture-ring debug build](https://github.com/cfu288/EPM2Mod/releases/tag/v2026.11.20-pana-ring-probe.1){ .btn .btn-ghost }
-[Feasibility and limits](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md){ .btn .btn-ghost }
-[Landscape of Olympus mods](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/landscape.md){ .btn .btn-ghost }
+[Feasibility and limits](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/dev/feasibility.md){ .btn .btn-ghost }
+[Landscape of Olympus mods](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/landscape.md){ .btn .btn-ghost }
 
 </div>
 
@@ -49,10 +49,12 @@ The E-PM2 is two image-processor generations older than the bodies the Caduceus 
 
 The research is unusually explicit about evidence. Every limit is labelled verified, inferred or unknown, each flash is logged before and after, and each build that moves a hook is run through an emulator boot test first. Five builds failed on the camera, and a normal card update recovered each; a recovery from a boot loop has not been recorded on this body. The project says it was made with heavy use of AI assistance.
 
+Not every limit can be lifted. A test build that raised the shutter limit to 1/8000 s was measured on two bodies on 2026-12-04; it gave about 1/13500 s and up to 1.4 stops less light at one edge of the frame than at the other, and the project records 1/8000 s as not usable on this shutter. The same runs found the stock 1/4000 s about a third of a stop short.
+
 ### What it's working towards
 
 - Add Effects on film simulations, and a higher movie bit rate without the 29-minute limit.
-- The other E-PL6 additions, such as a small AF target and ISO LOW, and a simple on-camera editor.
+- The other E-PL6 additions, such as a small AF target and ISO LOW (a candidate since 2026-12-04), and a simple on-camera editor.
 
 ## Features
 
@@ -173,7 +175,7 @@ An installer option for bodies with a broken image stabilizer (the IS icon blink
 **Snap focus (Preset MF)** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-snap-focus-preset-mf }
 
-An Fn function that switches to MF and drives the lens to a distance set in Custom Menu A; press again for AF. The project calls it experimental; the owner reports it working with the M.Zuiko 17mm F2.8, 45mm F1.8 and 40-150, and other makers' lenses are unknown.
+An Fn function that switches to MF and drives the lens to a distance set in Custom Menu A; press again for AF. The project calls it experimental; the owner reports it working with the M.Zuiko 17mm F2.8, 45mm F1.8 and 40-150, and other makers' lenses are unknown. From 2026-12-04 the README says it is only in the pre-release 2026.12.02-rc.1 and the command-line install, not in the latest release.
 
 [PEN E-PM2](../cameras/epm2.md) · since v2026.12.02-rc.1
 { .card-meta }
@@ -373,6 +375,8 @@ Unofficial and for the E-PM2 only; installing is at your own risk.
 
 The latest final release is v2026.11.30 (build light-box-dial, which the owner reports camera-tested on 28 November), adding Light Box, ART BKT in RAW Data Edit and an installer option to disable a broken stabilizer to the films, interval shooting, level gauge, focus peaking, Lowest S/S and spot metering. Pre-release v2026.12.02-rc.1 carries snap-focus, an experimental Preset MF the owner tested on 2 December with two M.Zuiko lenses. The v2026.11.20 release, whose cold start was slow on some bodies, is no longer published. The project calls the firmware unofficial and at the user's own risk.
 
+- [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested.](https://github.com/cfu288/EPM2Mod/pull/43) — open; owner: not assigned here.
+
 ## Sources and record
 
 - [EPM2Mod overview](../sources/epm2.readme.md)
@@ -399,5 +403,7 @@ The latest final release is v2026.11.30 (build light-box-dial, which the owner r
 - [EPM2Mod 2026.11.20-pana-ring-probe.1](../sources/epm2.pana-ring-probe.md)
 - [EPM2Mod pinned build at v2026.11.30](../sources/epm2.install-v20261130.md)
 - [E-PM2 snap-focus camera log](../sources/epm2.camera-log-snap-focus.md)
+- [E-PM2 1/8000 s shutter camera log](../sources/epm2.camera-log-ss8000.md)
+- [E-PM2 ISO LOW candidate camera log](../sources/epm2.camera-log-iso-low.md)
 
-[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/epm2mod.yaml) · Substantively reviewed: 2026-12-05.

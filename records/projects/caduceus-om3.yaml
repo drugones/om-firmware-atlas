@@ -34,12 +34,13 @@ records:
   - source.om3.v041-beta5
   - source.om3.v041-beta6
   - source.om3.v041-beta7
+  - source.om3.film-iso
   topics:
   - colour
   - interfaces
   - capture
   - emulation
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-05'
   url: https://github.com/androidfanman/caduceus-om3
   kind: mod
   camera_ids:
@@ -233,6 +234,15 @@ records:
     since: v0.41-beta2
     source_ref: source.om3.v041-beta5
     capability_id: capability.om3-film-rolls
+  - name: Film ISO
+    summary: A film sim can carry its own ISO (L80, L100 or 200 to 102400), chosen in LookLab and kept on the card; the
+      camera holds it while that film is on in the photo modes and gives your own ISO back without it. On the test
+      branch try/v0.41-beta7, not released. The owner reports it working on the camera on 2026-12-01 and 2026-12-04 in
+      test builds; which shooting modes were tried is not stated.
+    camera_ids: *id001
+    status: in-development
+    since: null
+    source_ref: source.om3.film-iso
   releases:
   - tag: v0.41-beta7
     title: Caduceus for OM-3 v0.41-beta7 (test version)

@@ -4,14 +4,14 @@
 
 OM-3-only editor, sharing schema and export targets, including CURVES.BIN export.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/webapp/README.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/webapp/README.md)**
 
 **Kind:** github file. **Locator:** webapp/README.md.
 
-**Revision / release:** `5f5d972cc326873ebee7c3011651140319a5e474`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `e08b9f6c4d7ddd8eab2d53c70287648dcd20db62`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-05.

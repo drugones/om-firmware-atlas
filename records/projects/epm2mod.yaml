@@ -29,13 +29,15 @@ records:
   - source.epm2.pana-ring-probe
   - source.epm2.install-v20261130
   - source.epm2.camera-log-snap-focus
+  - source.epm2.camera-log-ss8000
+  - source.epm2.camera-log-iso-low
   topics:
   - colour
   - capture
   - patching
   - emulation
   - tooling
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-05'
   url: https://github.com/cfu288/EPM2Mod
   kind: mod
   camera_ids:
@@ -50,6 +52,13 @@ records:
   related_projects:
   - project.om-emu
   - project.caduceus-ep7
+  work_items:
+  - summary: ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave
+      one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto,
+      playback information and movie are untested.
+    state: open
+    url: https://github.com/cfu288/EPM2Mod/pull/43
+    owner: null
   tagline: Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
   description:
   - EPM2Mod is a firmware mod for the Olympus PEN E-PM2 (2012). It loads film
@@ -66,9 +75,14 @@ records:
     flash is logged before and after, and each build that moves a hook is run through an emulator boot test first.
     Five builds failed on the camera, and a normal card update recovered each; a recovery from a boot loop has not
     been recorded on this body. The project says it was made with heavy use of AI assistance.
+  - Not every limit can be lifted. A test build that raised the shutter limit to 1/8000 s was measured on two bodies
+    on 2026-12-04; it gave about 1/13500 s and up to 1.4 stops less light at one edge of the frame than at the other,
+    and the project records 1/8000 s as not usable on this shutter. The same runs found the stock 1/4000 s about a
+    third of a stop short.
   goals:
   - Add Effects on film simulations, and a higher movie bit rate without the 29-minute limit.
-  - The other E-PL6 additions, such as a small AF target and ISO LOW, and a simple on-camera editor.
+  - The other E-PL6 additions, such as a small AF target and ISO LOW (a candidate since 2026-12-04), and a simple
+    on-camera editor.
   maintainers:
   - label: cfu288
     url: https://github.com/cfu288
@@ -80,9 +94,9 @@ records:
   - label: Install guide
     url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/user/install.md
   - label: Feasibility and limits
-    url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md
+    url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/dev/feasibility.md
   - label: Landscape of Olympus mods
-    url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/landscape.md
+    url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/landscape.md
   features:
   - name: Film simulations
     summary: Up to 12 of 32 film simulations in the ART entries, loaded from a card file with Load Looks; kept after
@@ -151,7 +165,8 @@ records:
   - name: Snap focus (Preset MF)
     summary: An Fn function that switches to MF and drives the lens to a distance set in Custom Menu A; press again for
       AF. The project calls it experimental; the owner reports it working with the M.Zuiko 17mm F2.8, 45mm F1.8 and
-      40-150, and other makers' lenses are unknown.
+      40-150, and other makers' lenses are unknown. From 2026-12-04 the README says it is only in the pre-release
+      2026.12.02-rc.1 and the command-line install, not in the latest release.
     camera_ids: *id001
     status: testing
     since: v2026.12.02-rc.1

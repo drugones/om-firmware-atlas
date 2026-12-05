@@ -59,7 +59,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** Listed for this camera: Korean menus (beta), Quasi-LUT and DBLink (beta), Hybrid Shutter (beta).
+**For this camera:** 4 features, including Korean menus, Quasi-LUT and DBLink and Film grain in Quasi LUT.
 { .card-for }
 
 **Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
@@ -75,7 +75,7 @@ Feature patches across many OM SYSTEM and Olympus bodies, from aperture rings to
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** Listed for this camera: Quasi-LUT and DBLink (beta), Hybrid Shutter (beta).
+**For this camera:** Listed for this camera: Quasi-LUT and DBLink (beta), Film grain in Quasi LUT (beta), Hybrid Shutter (beta).
 { .card-for }
 
 **Get it:** [dbv0.4.7](https://github.com/azqeurio/om-c-firmware/releases/tag/dbv0.4.7), 28 Nov 2026. See the release notes for this model.
@@ -170,6 +170,18 @@ Korean language support on several bodies.
 Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
 
 [OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [PEN E-P7](../cameras/ep7.md) · since dbv0.4.1
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Film grain in Quasi LUT** <span class="pill pill-beta">Beta</span>
+{ .feature-head #feature-film-grain-in-quasi-lut }
+
+Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
+
+[OM-3](../cameras/om3.md), [OM-5](../cameras/om5.md), [OM-5 Mark II](../cameras/om5-ii.md), [OM-D E-M1 Mark III](../cameras/em1-iii.md), [PEN E-P7](../cameras/ep7.md) · since 0.4.8
 { .card-meta }
 
 </div>
@@ -543,10 +555,11 @@ None catalogued. These links do not assign ownership or imply identical implemen
 
 ## Research notes
 
-The latest reviewed release is v0.4.7 beta (2026-11-28). It gives Quasi LUT one set of on-screen controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
+The project's support server lists db firmware 0.4.8 (2026-12-04), which adds film grain to Quasi LUT on six bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, a tap-to-toggle Quasi LUT button and fixes such as keeping the active Quasi LUT slot after a restart; on 2026-12-05 it was not yet on the GitHub releases. The notes call the new button mode and dial fix emulator-verified and unverified on a camera, and add a boot-loop warning for the E-PL6 build. The latest GitHub release, v0.4.7 beta (2026-11-28), gives Quasi LUT one set of on-screen controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only; other models are checked in offline simulation.
 
 ## Sources and record
 
+- [db firmware support server, 0.4.8 notes](../sources/db.catalog048.md)
 - [db firmware support server, v0.4.7 notes and feature catalogue](../sources/db.catalog047.md)
 - [db firmware v0.4.1 release](../sources/db.release041.md)
 - [db firmware releases](../sources/db.releases.md)
@@ -559,4 +572,4 @@ The latest reviewed release is v0.4.7 beta (2026-11-28). It gives Quasi LUT one 
 - [db firmware v0.4.6 beta](../sources/db.release046.md)
 - [db firmware README for v0.4.5](../sources/db.readme.md)
 
-[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/db-firmware.yaml) · Substantively reviewed: 2026-12-05.

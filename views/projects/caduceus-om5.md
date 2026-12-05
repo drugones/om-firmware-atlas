@@ -75,6 +75,7 @@ This is the most experimental project here. v0.2.0-alpha1 runs on the owner's ca
 - Clarity next; colour grain needs image-pipeline work on an experiment branch, before Glow and Halation.
 - A second stage for the original OM-5, which has no working build yet.
 - Next, as the owner set on 2026-11-28: parity with Caduceus for OM-3's Picture Mode controls (Film Rolls out of scope), then one look format and the shared Control Panel. Phase 2 (wheel keys, an H/S/L bar, five tone values in one line, changed marks) is on a branch and emulator-only.
+- From 2026-12-03, as the owner decided: a small flashed base (the loader, settings data and resources) with everything else loaded from the card, behaving exactly as v0.3.0-dev14 with the card. An alpha follows only once the full card behaves like dev14 on the camera, and with the owner's approval.
 
 ## Features
 
@@ -253,7 +254,7 @@ Experimental. The installer keeps its experimental-build acknowledgement; instal
 
 ## Research notes
 
-The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1.
+The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1. Of the later development packages, v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02), and dev12 to dev14 are not camera-tested. A card-only loader (v0.4.0-dev1) restarted, looped or froze on some starts on the camera; its fix, v0.4.0-dev3, is checked only in the emulator.
 
 ## Sources and record
 
@@ -262,8 +263,9 @@ The owner reports overall success with v0.2.0-alpha1 on the Mark II running stoc
 - [Caduceus OM-5 roadmap](../sources/om5.roadmap.md)
 - [Caduceus OM-5 releases](../sources/om5.releases.md)
 - [OM-5 Mark II v0.2.0 development handover](../sources/om5.v020-dev.md)
+- [OM-5 Mark II development handover from 2026-12-03](../sources/om5.v040-dev.md)
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 - [Color Profile grain note](../sources/om5.cp-grain.md)
 
-[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-05.

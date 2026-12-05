@@ -10,6 +10,7 @@ records:
   - source.om5.roadmap
   - source.om5.releases
   - source.om5.v020-dev
+  - source.om5.v040-dev
   - source.om5.v020-alpha1
   - source.om5.dev0565
   - source.om5.cp-grain
@@ -18,14 +19,17 @@ records:
   - patching
   - colour
   - interfaces
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-05'
   url: https://github.com/xulfr/caduceus-om5
   kind: mod
   camera_ids:
   - camera.om5
   - camera.om5-ii
   contribution_home: https://github.com/xulfr/caduceus-om5/issues
-  status_summary: The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1.
+  status_summary: The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1. Of the
+    later development packages, v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02), and dev12 to
+    dev14 are not camera-tested. A card-only loader (v0.4.0-dev1) restarted, looped or froze on some starts on the
+    camera; its fix, v0.4.0-dev3, is checked only in the emulator.
   related_projects:
   - project.caduceus-om3
   - project.caduceus-ep7
@@ -56,6 +60,9 @@ records:
   - 'Next, as the owner set on 2026-11-28: parity with Caduceus for OM-3''s Picture Mode controls (Film Rolls out of
     scope), then one look format and the shared Control Panel. Phase 2 (wheel keys, an H/S/L bar, five tone values in
     one line, changed marks) is on a branch and emulator-only.'
+  - 'From 2026-12-03, as the owner decided: a small flashed base (the loader, settings data and resources) with
+    everything else loaded from the card, behaving exactly as v0.3.0-dev14 with the card. An alpha follows only once
+    the full card behaves like dev14 on the camera, and with the owner''s approval.'
   maintainers:
   - label: xulfr
     url: https://github.com/xulfr

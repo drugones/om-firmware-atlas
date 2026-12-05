@@ -2,16 +2,16 @@
 
 # E-PM2 feasibility and real limits
 
-Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; adds Light Box, ART BKT in RAW Data Edit, film names from Custom1 and Custom2, and Preset MF.
+Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; from 2026-12-04 the 1/4000 s shutter limit is measured on two bodies.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/dev/feasibility.md)**
 
 **Kind:** github file. **Locator:** docs/dev/feasibility.md.
 
-**Revision / release:** `1a491e2a341a667bee605d041252389e422f36c3`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `6e5ade9e45dcccefc7f4c80b666a591192142b98`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.

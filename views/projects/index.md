@@ -7,6 +7,7 @@ Independent projects by members of the community, each with its own home, mainta
 ## Open research questions
 
 - [Caduceus for E-P7](caduceus-ep7.md) · [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
+- [EPM2Mod](epm2mod.md) · [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested](https://github.com/cfu288/EPM2Mod/pull/43)
 - [om10mi-mods](om10mi-mods.md) · [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
 
 ## Camera modifications
@@ -95,6 +96,23 @@ Mod
 
 <div class="project-card" markdown="1">
 
+[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
+
+Pick firmware mods for the E-M1 Mark III and build your own update file.
+
+Panorama 65:24 · Focus stacking with any lens · Key Line II in black and white
+{ .card-features }
+
+For: OM-D E-M1 Mark III
+{ .card-cameras }
+
+Latest: mod-builder-1.26, 4 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [EPM2Mod](epm2mod.md){ .card-title }
 
 Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
@@ -123,23 +141,6 @@ For: OM-5, OM-5 Mark II, OM-3, PEN E-P7, PEN-F, OM-D E-M1 Mark III
 { .card-cameras }
 
 Latest: dbv0.4.7, 28 Nov 2026
-{ .card-meta }
-
-</div>
-
-<div class="project-card" markdown="1">
-
-[E-M1 Mark III Mod Builder](em1-iii-mod-builder.md){ .card-title }
-
-Pick firmware mods for the E-M1 Mark III and build your own update file.
-
-Panorama 65:24 · Focus stacking with any lens · Key Line II in black and white
-{ .card-features }
-
-For: OM-D E-M1 Mark III
-{ .card-cameras }
-
-Latest: mod-builder-1.24, 28 Nov 2026
 { .card-meta }
 
 </div>
