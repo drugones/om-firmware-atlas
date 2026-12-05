@@ -13,7 +13,7 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'workbench'))
-from wb import cache, catalog, container, mcp, repos, store  # noqa: E402
+from wb import cache, catalog, container, mcp, repos, store, toolchain  # noqa: E402
 from wb.common import Workspace, WorkbenchError  # noqa: E402
 
 
@@ -208,6 +208,17 @@ class ResearchLinkTests(unittest.TestCase):
             added = commands._new_mentions(self.ws, entry, before)
         self.assertEqual(added['count'], 1)
         self.assertEqual(added['items'][0]['functions'], {'om3-1100': '0x60518573'})
+
+
+class ToolchainTests(unittest.TestCase):
+    def test_java_home_resolves_macos_bundle_layout(self):
+        with tempfile.TemporaryDirectory() as folder, mock.patch.dict(os.environ, {'JAVA_HOME': '/elsewhere'}):
+            ws = Workspace(folder)
+            local = ws.runtime / toolchain.PINS['jdk_dir']
+            local.mkdir(parents=True)
+            self.assertEqual(toolchain.java_home(ws), local)  # Linux layout: the directory is the home
+            (local / 'Contents' / 'Home').mkdir(parents=True)
+            self.assertEqual(toolchain.java_home(ws), local / 'Contents' / 'Home')
 
 
 class McpTests(unittest.TestCase):
