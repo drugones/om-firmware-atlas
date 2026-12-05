@@ -217,8 +217,11 @@ class ToolchainTests(unittest.TestCase):
             local = ws.runtime / toolchain.PINS['jdk_dir']
             local.mkdir(parents=True)
             self.assertEqual(toolchain.java_home(ws), local)  # Linux layout: the directory is the home
-            (local / 'Contents' / 'Home').mkdir(parents=True)
-            self.assertEqual(toolchain.java_home(ws), local / 'Contents' / 'Home')
+            bundle = local / 'Contents' / 'Home'
+            (bundle / 'bin').mkdir(parents=True)
+            self.assertEqual(toolchain.java_home(ws), local)  # incomplete bundle: no java binary yet
+            (bundle / 'bin' / 'java').touch()
+            self.assertEqual(toolchain.java_home(ws), bundle)
 
 
 class McpTests(unittest.TestCase):
