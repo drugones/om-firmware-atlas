@@ -2,16 +2,16 @@
 
 # E-M1 III mod builder guide
 
-What the builder does, the mod list with the owner's camera status per mod, and install steps.
+What the builder does, the mod list with the owner's camera status per mod, and install steps. On 2026-12-04 the Art Filter stage editor was taken out of it with the return to 1.24.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/builder/README.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/builder/README.md)**
 
 **Kind:** github file. **Locator:** builder/README.md.
 
-**Revision / release:** `eea9212fc375276e0a1d57bb1694e8ccac9972e6`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.

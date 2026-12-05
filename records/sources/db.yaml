@@ -178,6 +178,25 @@ records:
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
+  id: source.db.catalog048
+  title: db firmware support server, 0.4.8 notes
+  summary: The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest
+    release by the support server on 2026-12-05, when no GitHub tag or release for it existed.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://db-firmware-support.vercel.app/api/catalog
+  source_kind: web-page
+  upstream_repo: azqeurio/om-c-firmware
+  revision: null
+  locator: JSON fields latest, releases and notes (release db firmware 0.4.8); the report page at
+    https://db-firmware-support.vercel.app/en
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
+  published_on: '2026-12-04'
+  publication: public
+  reuse_note: Attributed summary of the maintainer's release notes; no code, firmware or executables imported.
+- type: source
   id: source.db.catalog047
   title: db firmware support server, v0.4.7 notes and feature catalogue
   summary: The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list

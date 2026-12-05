@@ -6,14 +6,14 @@ records:
   summary: Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-21'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/README.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/README.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
+  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
   locator: README.md
-  retrieved_on: '2026-11-21'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -70,14 +70,14 @@ records:
   summary: Declarative patch scope, bounds and recorded hashes.
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-17'
-  url: https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/tools/oly_patch.py
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/tools/oly_patch.py
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: 1357ef68b73df6c3636795f5a21d353fb8774110
+  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
   locator: tools/oly_patch.py
-  retrieved_on: '2026-11-20'
-  last_checked: '2026-11-21'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -165,17 +165,17 @@ records:
 - type: source
   id: source.om5.v020-dev
   title: OM-5 Mark II v0.2.0 development handover
-  summary: 'v0.2.0 development log: owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).'
+  summary: 'Archived development handover (alpha8 to v0.3.0-dev14): owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2).'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/xulfr/caduceus-om5/blob/a4a59df2f49527a26f7d901c80fede4b5e162fca/HANDOVER.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/docs/archive/HANDOVER-2026-12-03.md
   source_kind: github-file
   upstream_repo: xulfr/caduceus-om5
-  revision: a4a59df2f49527a26f7d901c80fede4b5e162fca
-  locator: HANDOVER.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  locator: docs/archive/HANDOVER-2026-12-03.md (HANDOVER.md until 2026-12-03)
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
@@ -228,6 +228,26 @@ records:
   locator: research/OM5II-CP-GRAIN-2026-11-18.md
   retrieved_on: '2026-11-20'
   last_checked: '2026-11-21'
+  published_on: null
+  publication: public
+  reuse_note: Attributed synthesis of upstream documentation.
+- type: source
+  id: source.om5.v040-dev
+  title: OM-5 Mark II development handover from 2026-12-03
+  summary: 'Camera baseline (v0.2.0-alpha1; v0.3.0-dev9 to dev11 boot and work on the owner''s camera on 2026-12-02;
+    dev12 to dev14 not camera-tested) and the card-only loader: the owner''s design decisions of 2026-12-03, the
+    v0.4.0-dev1 camera diagnosis (restarts, loops or freezes with a non-empty card table, traced to a 14 ms lock), and
+    the emulator-only v0.4.0-dev3 fix awaiting a camera test.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/HANDOVER.md
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  locator: 'HANDOVER.md: Camera baseline; Current work: the card-only loader''s lock fix'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.

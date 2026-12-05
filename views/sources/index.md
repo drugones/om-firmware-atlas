@@ -8,6 +8,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 |---|---|
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
 | [db firmware support server, v0.4.7 notes and feature catalogue](db.catalog047.md) | The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5 Mark II features on 2026-12-02. |
+| [db firmware support server, 0.4.8 notes](db.catalog048.md) | The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest release by the support server on 2026-12-05, when no GitHub tag or release for it existed. |
 | [db firmware README for v0.4.5](db.readme.md) | Feature list, supported bodies and base firmware, and the maintainer's statement of which bodies are tested on real hardware. |
 | [db firmware v0.4.1 release](db.release041.md) | Release-centred feature claims and named limitations, not an independent camera audit. |
 | [db firmware v0.4.2 beta](db.release042.md) | Hybrid Shutter and OM-5 port changes reported by the maintainer. |
@@ -19,14 +20,16 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [db firmware v0.4.6 beta](db.release046.md) | Quasi-LUT on six more bodies, most of the new UI on the E-M1 Mark III, and focus stacking with any lens. |
 | [db firmware releases](db.releases.md) | Beta release notes through v0.4.7, in Korean and English. |
 | [Author's note on project status](em1m3.author-note.md) | The author asked on 2026-11-20 that the Atlas record the project as inactive but open to continue, functional, with one known preview issue. Historical: the README of 2026-11-21 says the project continues. |
-| [E-M1 III mod builder guide](em1m3.builder.md) | What the builder does, the mod list with the owner's camera status per mod, and install steps. |
-| [E-M1 III firmware findings](em1m3.findings.md) | Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24; on 2026-11-29 the author added further research notes in docs/. |
-| [E-M1 III mod pack](em1m3.mods.md) | The builder's 21 mods on the main branch on 2026-11-29, adding an untested Art Filter stage editor and a second long-press option after mod-builder-1.24, with the SHA-256 required of stock 1.6 and the owner's camera note per mod where given. |
+| [E-M1 III mod builder guide](em1m3.builder.md) | What the builder does, the mod list with the owner's camera status per mod, and install steps. On 2026-12-04 the Art Filter stage editor was taken out of it with the return to 1.24. |
+| [E-M1 III firmware findings](em1m3.findings.md) | Research notes behind the mods. The Multiple Exposure section was removed with that mod on 2026-11-24. The research notes added in docs/ on 2026-11-29 left the main branch with the return to 1.24 on 2026-12-04 and remain on the branch backup-before-revert-1.24. |
+| [E-M1 III mod pack](em1m3.mods.md) | The builder's 20 mods on the main branch on 2026-12-04, the same as mod-builder-1.26, with the SHA-256 required of stock 1.6 and the owner's camera note per mod where given. The Art Filter stage editor and second long-press of 2026-11-29 left main when it was returned to 1.24. |
 | [E-M1 III mod pack at builder 1.19](em1m3.mods119.md) | Monochrome II, the author’s camera report for its profile and labels, and the Shade effect mitigation awaiting a camera retest. |
 | [E-M1 III mod pack at builder 1.24](em1m3.mods124.md) | The 20 mods offered by mod-builder-1.24 (2026-11-28), with the owner's camera notes; compared with the mod packs at tags 1.20 to 1.23. |
-| [E-M1 III repository status note](em1m3.readme.md) | From 2026-11-30 the README says the author would rather not continue, will work on it only sporadically, and calls the firmware fully functional without major bugs; it lists the latest release's features and notes a Windows virus warning the author calls a false positive. Replaces the 2026-11-21 note that the project continues. |
+| [E-M1 III mod pack at builder 1.25](em1m3.mods125.md) | The 21 mods at mod-builder-1.25 (2026-12-04), built from the work after 1.24, with the Custom Modes in video fix for C1–C3 and its commit message; the Art Filter stage editor and second long-press are marked not camera-tested. The tag is on the branch backup-before-revert-1.24, not on main. |
+| [E-M1 III mod pack at builder 1.26](em1m3.mods126.md) | The 20 mods at mod-builder-1.26 (2026-12-04), the 1.24 set plus sat_zero with the owner's camera note; cmode_video has the same edits as in 1.24. |
+| [E-M1 III repository status note](em1m3.readme.md) | The README of 2026-12-04 lists the latest release's features, including zero saturation at −2, and work in progress. It no longer has the notice of 2026-11-30 to 2026-12-01 that the author would rather not continue and would work on it only sporadically. |
 | [E-M1 III Mod Builder mod-builder-1.19](em1m3.release119.md) | Packaged builder for E-M1 Mark III firmware 1.6, with Windows and macOS assets. |
-| [E-M1 III Mod Builder releases](em1m3.releases.md) | Mac and Windows builder releases through mod-builder-1.24. |
+| [E-M1 III Mod Builder releases](em1m3.releases.md) | Mac and Windows builder releases through mod-builder-1.26. |
 | [E-M1 III linear Sharpness patch tool](em1m3.sharp-off.md) | The patch tool's notes on the linear Sharpness hook, including the HDR early-out path that made the first version restart the camera. |
 | [AF subject, face and eye detection](em5n.af-detect.md) | Subject detection across bodies and why it needs OM-1-class hardware. |
 | [ARM co-processor](em5n.arm-coprocessor.md) | The ARM core and its Linux image: how it is loaded, powered and talked to. |
@@ -112,7 +115,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [USB](em5n.usb.md) | The USB hardware and the devices the camera can appear as on a computer. |
 | [USB webcam](em5n.webcam.md) | UVC webcam port attempt, with what passed and what failed on the camera. |
 | [Stock Wi-Fi debug shell](em5n.wifi-shell.md) | Card file that starts the debug network and user shell; camera test and trace use. |
-| [OM-Emu architecture](emu.architecture.md) | Harness-driven startup, model translation and verification, including structured comparison results. |
+| [OM-Emu architecture](emu.architecture.md) | Harness-driven startup, model translation and verification, including structured comparison results, and the fidelity defect table; from 2026-12-02 and 2026-12-03 machine-owned time and, on E143, E146 and E147, a natively scheduled DISPLAY task are defaults, while native interrupt delivery remains open. |
 | [OM-Emu study of Caduceus OM-3](emu.caduceus-om3.md) | OM-Emu's checks of Caduceus OM-3's E147 claims against its own image and lab, and its run of releases v0.30.4-alpha to v0.40.2. |
 | [Acquisition and containers](emu.container.md) | Vendor API acquisition and address notation. |
 | [OM-1 processor roles](emu.cores.md) | Scoped static analysis of several cores and external processors. |
@@ -132,25 +135,27 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [films-look-exif camera log](epm2.camera-log.md) | Owner camera result for the pinned build on 2026-11-20, with the emulator checks run before the flash. |
 | [E-PM2 cold-start-fix camera log](epm2.camera-log-cold-start-fix.md) | Checks before the flash and the owner's camera result for the cold-start-fix build on 25 November. |
 | [E-PM2 film-tables-fix camera log](epm2.camera-log-film-tables-fix.md) | Checks before the flash, the function-harness result with segments 2 and 3 not copied, and the owner's camera result for the film-tables-fix build on 25 November. |
+| [E-PM2 ISO LOW candidate camera log](epm2.camera-log-iso-low.md) | Emulator checks of the candidate build iso-low on 2026-12-04 and the owner's first two camera frames on 2026-12-05, with what the two frames cannot separate and what is not yet tested. On the branch exp/iso-low (pull request 43), not on main. |
 | [E-PM2 peaking-mf camera log](epm2.camera-log-peaking-mf.md) | Owner test of the first peaking-mf candidate and the rebuilt, pinned firmware on 21 November. |
 | [E-PM2 snap-focus camera log](epm2.camera-log-snap-focus.md) | Emulator checks and the owner's camera runs on 2026-12-02 of the snap-focus build (Preset MF) with the M.Zuiko 17mm F2.8 and 40-150, with the lens-reported distances. |
+| [E-PM2 1/8000 s shutter camera log](epm2.camera-log-ss8000.md) | The owner's camera runs of 2026-12-04 of a test build with the shutter limit raised to 1/8000 s, on two bodies, with the measured effective times and the unevenness across the frame at 1/4000 s and 1/8000 s. |
 | [films-twelve-off camera log](epm2.camera-log-twelve-off.md) | Owner camera result for the films-twelve-off build on 2026-11-21, the checks not done and the emulator checks run before the flash. |
-| [E-PM2 feasibility and real limits](epm2.feasibility.md) | Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; adds Light Box, ART BKT in RAW Data Edit, film names from Custom1 and Custom2, and Preset MF. |
+| [E-PM2 feasibility and real limits](epm2.feasibility.md) | Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; from 2026-12-04 the 1/4000 s shutter limit is measured on two bodies. |
 | [E-PM2 firmware format](epm2.format.md) | OE container fields, scrambling, checksum and the v1.6 blocks with their runtime base. |
 | [EPM2Mod pinned build](epm2.install.md) | The pinned build snap-focus (light-box-dial at v2026.11.30, film-tables-fix on 2026-11-25), the camera-test date and the stock and as-tested build SHA-256s. |
 | [EPM2Mod install and restore for peaking-mf](epm2.install-peaking-mf.md) | Pinned peaking-mf firmware identity, startup look loading, focus peaking and the stock restore reset. |
 | [EPM2Mod pinned build at v2026.11.30](epm2.install-v20261130.md) | The build light-box-dial that the installer wrote at the v2026.11.30 tag, its camera-test date (2026-11-28) and the stock and as-tested SHA-256s, with the README feature list at the same commit. |
-| [Olympus custom firmware landscape](epm2.landscape.md) | Known projects by camera, and why EPM2Mod is not a fork of the newer-body mods. |
+| [Olympus custom firmware landscape](epm2.landscape.md) | Known projects by camera on 2026-12-04, including ports of EPM2Mod to the E-P1, E-P2 and E-P3, and why EPM2Mod is not a fork of the newer-body mods. |
 | [E-PM2 load order, space and open risks](epm2.load-order.md) | How the E-PM2 1.6 firmware is copied to RAM in segments, the rule for patch code that follows, free space per region and the transfers from early- to late-loaded code still accepted, as of film-tables-fix. |
-| [Olympus generations for modding](epm2.model-matrix.md) | Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty. |
+| [Olympus generations for modding](epm2.model-matrix.md) | Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty; from 2026-12-05 also feature rows read in the makers' manuals (interval shooting, level gauge, ART BKT in RAW Data Edit, ISO LOW, spot metering at the AF point, 1/8000 s, snap focus, Light Box). |
 | [EPM2Mod 2026.11.20-pana-ring-probe.1](epm2.pana-ring-probe.md) | Developer debug build for the Panasonic aperture-ring investigation. |
 | [EPM2Mod 2026.11.20-rc.2](epm2.rc2.md) | Ships films-twelve-off and adds a film-file-only choice to the installer. |
 | [EPM2Mod 2026.11.20-rc.3](epm2.rc3.md) | Ships continuous focus peaking in MF and applies stored looks before the first shot. |
 | [EPM2Mod 2026.11.20-rc.4](epm2.rc4.md) | Adds a signed and notarised macOS installer and resets settings on stock restore. |
 | [EPM2Mod 2026.11.20-rc.5](epm2.rc5.md) | Corrects the dark Tri-X look and expands the online film comparison. |
 | [EPM2Mod 2026.11.20-rc.6](epm2.rc6.md) | Pre-release with project-site changes and release tooling for named camera-tested builds; the firmware digest of v2026.11.20. |
-| [EPM2Mod overview](epm2.readme.md) | Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS and experimental snap focus), install routes, the landscape of other projects and the AI-assistance note. |
-| [EPM2Mod releases](epm2.releases.md) | Installer releases through the final v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02. |
+| [EPM2Mod overview](epm2.readme.md) | Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS for a broken stabilizer and experimental snap focus, which it says is only in the pre-release 2026.12.02-rc.1 and the command-line install), install routes, the landscape of other projects including the E-P port pen-ep-mods, and the AI-assistance note. |
+| [EPM2Mod releases](epm2.releases.md) | Installer releases through the pre-release v2026.12.02-rc.1, the newest tag on 2026-12-05; the newest final release is v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02. |
 | [EPM2Mod slow cold start investigation](epm2.slow-boot.md) | Issue |
 | [EPM2Mod 2026.11.20](epm2.v20261120.md) | Final release of the 2026.11.20 installer, with its firmware digest and the features of the films-twelve-off build. Historical: the v2026.11.20 tag was no longer in the repository on 2026-12-02 and the release page returned 404 to the 2026-11-30 check. |
 | [EPM2Mod 2026.11.25-rc.1](epm2.v20261125-rc1.md) | Pre-release with the cold-start fix (peaking-mf-2), spot metering at the AF target and a stricter hook check. |
@@ -202,13 +207,14 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [om10mi-mods releases](om10mi.releases.md) | Four releases: v94 (2026-11-24), v88 (2026-11-23, pre-release, superseded), v87 (2026-11-21) and v56 (2026-11-10); each has a Windows exe and a Python zip with SHA-256s, and the stock and result SHA-1s. |
 | [OM-3 v0.40 grain crash report](om3.atlas-grain-report.md) | A user reports a crash at shutter release with Film Grain enabled and loss of the last photo. |
 | [Caduceus OM-3 developer notes](om3.devnotes.md) | Addresses, hooks and test history for the OM-3 1.1 port, with camera-proven sites marked. |
+| [Caduceus OM-3 Film ISO notes](om3.film-iso.md) | Film ISO, merged on 2026-12-04 into the test branch try/v0.41-beta7 and not released: a film sim can carry its own ISO, which the camera holds while that film is on in the photo modes. The notebook records owner camera tests on 2026-12-01 and 2026-12-04 in test builds, 16 emulator tests, and the steps not yet tried. |
 | [Caduceus OM-3 Film Rolls on the SD card, roadmap and lab status](om3.film-rolls-roadmap.md) | The flash-once design (thin flashed sockets, code and hooks in a card file), the maintainer's camera-test log up to fr9 and test 39, open items and the space left in the flashed firmware. |
 | [Caduceus OM-3 user guide, Film Rolls](om3.film-rolls-using.md) | How Film Rolls is turned on, loaded, shot, ended and wound back, and what the roll log records, as of v0.41-beta3. |
 | [OM-3 card formats](om3.formats.md) | OM3P layout and release-specific semantics, including the v0.40 border and film grain fields and the CURVES.BIN v2 grain byte read from v0.41-beta6. |
 | [OM-3 LookLab](om3.looklab.md) | OM-3-only editor, sharing schema and export targets, including CURVES.BIN export. |
 | [LookLab import and preview updates](om3.looklab-current.md) | Upstream changelog for LookLab's multi-photo previews, card curves and recipe JSON, saved film sims, kept photos, photo code om3.2 and the Film Rolls export of 2026-11-26. |
 | [OM-3 research notebook](om3.notes.md) | Caduceus OM-3 lab notebook: camera, emulator and static findings per issue. |
-| [Caduceus OM-3 overview](om3.readme.md) | Current stable release, camera scope, features and owner installation guidance. |
+| [Caduceus OM-3 overview](om3.readme.md) | Current stable release, camera scope, features and owner installation guidance; from 2026-12-04 it warns that on a first install the 20 films are a separate download (LOOKS.BIN), without which Picture Mode has no films. |
 | [Caduceus OM-3 releases](om3.releases.md) | Release notes through test version v0.41-beta7. The project lists v0.40.3 as the current stable release. |
 | [OM-3 research index](om3.research.md) | Research entry points, release tests and the shooting-screen investigation. |
 | [Caduceus OM-3 roadmap](om3.roadmap.md) | Planned, done and not-planned work as the owner describes it, including the 2026-11-25 decision that the OM-3 port stays photo-only. |
@@ -246,7 +252,8 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [OM-5 Mark II stock section 7](om5.section7.md) | E148 1.1 compressed sections 6 and 7 and where the card updater lives. |
 | [OM-5 Mark II startup readiness correction](om5.startup-fix.md) | E148 section-ready words, the section 5 loaded extent and an overlay defect. |
 | [Mark II v0.2.0-alpha1 release notes](om5.v020-alpha1.md) | Owner's overall result, new tone and tint controls, and the expected on-card checksum. |
-| [OM-5 Mark II v0.2.0 development handover](om5.v020-dev.md) | v0.2.0 development log: owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2). |
+| [OM-5 Mark II v0.2.0 development handover](om5.v020-dev.md) | Archived development handover (alpha8 to v0.3.0-dev14): owner camera reports for the dev packages of 19 and 20 November (split tone, Black/White, an unchecked-copy boot loop, colour grain shelved), the v0.2.0-alpha1 result, and emulator-only branches of 27 to 29 November (background loading at start-up, a card block, OM-3 parity phase 2). |
+| [OM-5 Mark II development handover from 2026-12-03](om5.v040-dev.md) | Camera baseline (v0.2.0-alpha1; v0.3.0-dev9 to dev11 boot and work on the owner's camera on 2026-12-02; dev12 to dev14 not camera-tested) and the card-only loader: the owner's design decisions of 2026-12-03, the v0.4.0-dev1 camera diagnosis (restarts, loops or freezes with a non-empty card table, traced to a 14 ms lock), and the emulator-only v0.4.0-dev3 fix awaiting a camera test. |
 | [OMKit preset programs](omkit.apps.md) | ISP player, ISP fitter (.cube to preset) and ISP neurofit (RAW plus film scans, driven by an AI agent). |
 | [OMKit architecture](omkit.architecture.md) | How the loader, core, driver and modules fit together: card files, boot sequence, hooks, services and failure handling. |
 | [OMKit changelog](omkit.changelog.md) | Contents of releases 0.1.0 (2026-11-20), the first public release, and 0.2.0 (2026-11-27): Bloom and Halation, release builds, the update procedure and the power-lever fix. |

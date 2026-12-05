@@ -4,14 +4,14 @@
 
 Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing.
 
-**[Open original source](https://github.com/xulfr/caduceus-om5/blob/1357ef68b73df6c3636795f5a21d353fb8774110/README.md)**
+**[Open original source](https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `1357ef68b73df6c3636795f5a21d353fb8774110`. **Retrieved:** 2026-11-21. **Last source check:** 2026-11-21.
+**Revision / release:** `447ae5450dc15fa9311cee5a1742b8aae083290b`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/sources/om5.yaml) · Substantively reviewed: 2026-12-05.

@@ -53,7 +53,7 @@ FILM 1, Portra 400, on a sample photo from the project's tour. *Caduceus for OM-
 
 ## db firmware / om-c-firmware { #db-firmware }
 
-Korean menus, Quasi-LUT and DBLink, Hybrid Shutter.
+Korean menus, Quasi-LUT and DBLink, Film grain in Quasi LUT.
 
 **dbv0.4.7**
 { .release-scope }
@@ -69,7 +69,7 @@ Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface
 
 - **Korean menus.** Korean language support on several bodies.
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
-- **Hybrid Shutter.** Switches to the electronic shutter on overexposure in P or A mode and, since v0.4.3, below the slowest mechanical speed in S or M mode. In v0.4.3b the project adds retention of the selected mode across power cycles.
+- **Film grain in Quasi LUT.** Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
 
 </details>
 

@@ -5,6 +5,7 @@ records:
   title: db firmware / om-c-firmware
   summary: Release-centred controls, localisation and other modifications.
   source_refs:
+  - source.db.catalog048
   - source.db.catalog047
   - source.db.release041
   - source.db.releases
@@ -20,7 +21,7 @@ records:
   - capture
   - colour
   - patching
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-05'
   url: https://github.com/azqeurio/om-c-firmware
   kind: mod
   camera_ids:
@@ -31,9 +32,13 @@ records:
   - camera.pen-f
   - camera.em1-iii
   contribution_home: https://github.com/azqeurio/om-c-firmware/issues
-  status_summary: The latest reviewed release is v0.4.7 beta (2026-11-28). It gives Quasi LUT one set of on-screen
-    controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the newer user
-    interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the
+  status_summary: The project's support server lists db firmware 0.4.8 (2026-12-04), which adds film grain to Quasi
+    LUT on six bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, a tap-to-toggle Quasi LUT button and
+    fixes such as keeping the active Quasi LUT slot after a restart; on 2026-12-05 it was not yet on the GitHub
+    releases. The notes call the new button mode and dial fix emulator-verified and unverified on a camera, and add a
+    boot-loop warning for the E-PL6 build. The latest GitHub release, v0.4.7 beta (2026-11-28), gives Quasi LUT one
+    set of on-screen controls on seven bodies including the OM-5 Mark II, OM-3, E-M1 Mark III and E-P7, and ports the
+    newer user interface to eight bodies; the notes call both emulator-tested and unverified on hardware. Quasi LUT reached the
     OM-5 Mark II in v0.4.6. The README says the maintainer tests on real OM-1, OM-5 Mark II and E-M10 bodies only;
     other models are checked in offline simulation.
   related_projects: []
@@ -109,6 +114,19 @@ records:
     status: beta
     since: dbv0.4.1
     source_ref: source.db.catalog047
+  - name: Film grain in Quasi LUT
+    summary: Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to
+      the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support
+      server but not on the GitHub releases. The notes give no test result for it.
+    camera_ids:
+    - camera.om3
+    - camera.om5
+    - camera.om5-ii
+    - camera.em1-iii
+    - camera.ep7
+    status: beta
+    since: '0.4.8'
+    source_ref: source.db.catalog048
   - name: Flash/drive and AF/metering buttons on the dials
     summary: The OM-5 Mark II's Flash/drive and AF/Meter buttons appear in Button Function and set flash mode and
       drive, or metering and AF mode, with the dials; also on the Mark II-based OM-5.

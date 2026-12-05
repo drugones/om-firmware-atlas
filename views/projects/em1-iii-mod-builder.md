@@ -11,12 +11,12 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 <div class="cta-row" markdown="1">
 
 [Project home](https://github.com/dfeldt91-blip/E-M1-Miii){ .btn .btn-primary }
-[Builder guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/builder/README.md){ .btn .btn-ghost }
-[Latest release](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24){ .btn .btn-ghost }
+[Builder guide](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/builder/README.md){ .btn .btn-ghost }
+[Latest release](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26){ .btn .btn-ghost }
 
 </div>
 
-**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24), 28 Nov 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
+**Type:** mod · **Camera details:** [OM-D E-M1 Mark III](#for-em1-iii) · **Latest release:** [mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26), 4 Dec 2026 · **Maintained by** [dfeldt91-blip](https://github.com/dfeldt91-blip)
 { .facts }
 
 ## Cameras
@@ -27,10 +27,10 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 24 features, including Panorama 65:24, Focus stacking with any lens and Key Line II in black and white.
+**For this camera:** 25 features, including Panorama 65:24, Focus stacking with any lens and Key Line II in black and white.
 { .card-for }
 
-**Get it:** [mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24), 28 Nov 2026. See the release notes for this model.
+**Get it:** [mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26), 4 Dec 2026. See the release notes for this model.
 { .card-get }
 
 [Mods and installation](../cameras/em1-iii.md) · [Test results](../research/em1-iii.md#evidence)
@@ -40,15 +40,16 @@ Pick firmware mods for the E-M1 Mark III and build your own update file.
 
 ## About
 
-The author paused the project on 2026-11-20 and resumed it the next day. Since 2026-11-30 the README says they would rather not continue and will work on it sporadically, when inspired; they describe the firmware as fully functional, without glitches, reboots or freezes. It also says Microsoft flags the app as a virus, which the author calls a false positive.
+The author paused the project on 2026-11-20 and resumed it the next day. From 2026-11-30 the README said they would rather not continue and would work on it sporadically, when inspired, describing the firmware as fully functional, and that Microsoft flags the app as a virus, which the author called a false positive. That notice was gone from the README by 2026-12-04, which again lists what the author is working on.
 
 The E-M1 III Mod Builder is a small Mac and Windows app. It downloads the official E-M1 Mark III firmware 1.6 from OM Digital Solutions' update server, checks its SHA-256, lets you tick the mods you want and writes an E1399999.BIN for the camera's card updater. The mods are stored as edit lists, so no OM firmware is kept in the app.
 
-The mods in mod-builder-1.24 cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter, a linear Sharpness scale, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour recording limit, extra and custom Gradation curves, a plain white Frame effect and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
+The mods in mod-builder-1.26 cover a 65:24 XPAN aspect, focus stacking with any lens, High Res with flash, art filters and the Digital Teleconverter, a linear Sharpness scale, Saturation −2 as zero saturation, Custom Modes in video, ISO-Auto from 64 up to 25600, a 9-hour recording limit, extra and custom Gradation curves, a plain white Frame effect and an owner name in the menu. Each mod's camera status is the owner's own; most were tried on the owner's camera in numbered test builds.
 
 ### What it's working towards
 
 - The author's list of unfinished ideas (100 % JPEG quality, 240 fps slow motion, loading looks from the card) is in the repository.
+- The README of 2026-12-04 lists six Custom Picture Profiles replacing the stock ones, per-profile shadow, midtone and highlight settings, proper names and icons for the new tone curves, and full-sensor highlight and shadow metering as work in progress.
 
 ## Features
 
@@ -169,7 +170,7 @@ Sharpness −2 is off and +2 is the stock +2 strength, in even steps. Worked on 
 **Custom Modes in video** <span class="pill pill-released">Available</span>
 { .feature-head #feature-custom-modes-in-video }
 
-Assign to Custom Mode works with the dial on movie, and that C slot opens in video. Worked on the camera (test build 1.681).
+Assign to Custom Mode works with the dial on movie, and that C slot opens in video. Worked on the camera (test build 1.681). The mod-builder-1.25 commit says this version left C1–C3 greyed in movie mode, with only C4 usable, and 1.25 fixes it, with C1–C4 assign and recall verified on the camera. mod-builder-1.26 carries the earlier version, while its README lists C1–C4.
 
 [OM-D E-M1 Mark III](../cameras/em1-iii.md)
 { .card-meta }
@@ -274,6 +275,18 @@ The Shooting Menu 1 title shows your own text, up to 36 characters. Worked on th
 
 <div class="feature-card" markdown="1">
 
+**Saturation −2 as zero saturation** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-saturation-2-as-zero-saturation }
+
+Picture Mode Saturation −2 removes colour completely instead of the stock low value; −1 to +2 stay stock, and Flat and Log keep their stock handling. The owner reports it camera-tested.
+
+[OM-D E-M1 Mark III](../cameras/em1-iii.md) · since mod-builder-1.26
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
 **Digital Teleconverter in High Res** <span class="pill pill-released">Available</span>
 { .feature-head #feature-digital-teleconverter-in-high-res }
 
@@ -350,6 +363,36 @@ Replaces i-Finish with a separate monochrome profile. The author reports the pro
 
 <div class="release-item" markdown="1">
 
+**[E-M1 III Mod Builder mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)** · 4 Dec 2026
+{ .release-head }
+
+- The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owner reports camera-tested.
+- Built after the main branch was returned to 1.24, so it leaves out 1.25's Art Filter stage editor, second long-press and the Custom Modes in video fix for C1–C3.
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.26)
+
+Unofficial firmware builder; the apps are unsigned.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**[E-M1 III Mod Builder mod-builder-1.25](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.25)** · 4 Dec 2026
+{ .release-head }
+
+- Custom Modes in video works for C1, C2 and C3 as well as C4; the owner reports assign and recall verified on the camera.
+- Built from the work after 1.24, so it also offers an Art Filter stage editor and a second long-press function on 12 buttons, both marked not camera-tested. Its line was moved to a side branch the same day.
+
+OM-D E-M1 Mark III · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M1+Mark+III+%C2%B7+stock+firmware%3A+&package=E-M1+Mark+III+Mod+Builder+%C2%B7+mod-builder-1.25)
+
+Unofficial firmware builder; the apps are unsigned.
+{ .release-warning }
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **[E-M1 III Mod Builder mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)** · 28 Nov 2026
 { .release-head }
 
@@ -417,7 +460,7 @@ Unofficial; flashing modified firmware is at your own risk. The apps are unsigne
 
 ## Research notes
 
-The latest packaged builder is mod-builder-1.24 (2026-11-28) for stock firmware 1.6. Since 1.19 the builder has added Digital Teleconverter in High Res, ISO-Auto up to 25600 and a mechanical Single checkbox test, and dropped Multiple Exposure, Caduceus film looks and Monochrome II. From 2026-11-30 the README says the author would rather not continue and will work on it only sporadically, calling the firmware fully functional without major bugs. Historical, on 2026-11-20 the author asked for the project to be recorded as inactive and on 2026-11-21 said it continued. The main branch after 1.24 adds an Art Filter stage editor that is not camera-tested.
+The latest packaged builder is mod-builder-1.26 (2026-12-04) for stock firmware 1.6. It is the 1.24 mod set plus a Saturation −2 = zero mod the owner reports camera-tested. On 2026-12-04 the author also tagged mod-builder-1.25 from the work after 1.24 (an untested Art Filter stage editor and second long-press, and a Custom Modes in video fix for C1–C3), then returned the main branch to 1.24 and kept that work on a side branch; 1.26 does not carry the C1–C3 fix. The README of 2026-12-04 no longer has the 2026-11-30 notice that the author would work on it only sporadically, and again lists work in progress. Historical, on 2026-11-20 the author asked for the project to be recorded as inactive and on 2026-11-21 said it continued.
 
 - [Multiple Exposure showed no preview between frames 2–3 and 3–4, with a fix in test 1.746. The author removed the mod from the main branch on 2026-11-24 without recording a camera result for that test.](https://github.com/dfeldt91-blip/E-M1-Miii/blob/ae16f3d2836e7273164c7cd3497237117c8b9ff9/docs/FINDINGS.md) — paused; owner: not assigned here.
 
@@ -433,5 +476,7 @@ The latest packaged builder is mod-builder-1.24 (2026-11-28) for stock firmware 
 - [E-M1 III Mod Builder mod-builder-1.19](../sources/em1m3.release119.md)
 - [E-M1 III mod pack at builder 1.19](../sources/em1m3.mods119.md)
 - [E-M1 III mod pack at builder 1.24](../sources/em1m3.mods124.md)
+- [E-M1 III mod pack at builder 1.25](../sources/em1m3.mods125.md)
+- [E-M1 III mod pack at builder 1.26](../sources/em1m3.mods126.md)
 
-[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.

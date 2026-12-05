@@ -4,14 +4,14 @@
 
 Caduceus OM-3 lab notebook: camera, emulator and static findings per issue.
 
-**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/d14f4e3dcc77a22385b3c7d36d65189c000dd175/research/NOTES.md)**
+**[Open original source](https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md)**
 
 **Kind:** github file. **Locator:** research/NOTES.md.
 
-**Revision / release:** `d14f4e3dcc77a22385b3c7d36d65189c000dd175`. **Retrieved:** 2026-11-25. **Last source check:** 2026-11-25.
+**Revision / release:** `e08b9f6c4d7ddd8eab2d53c70287648dcd20db62`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/sources/om3.yaml) · Substantively reviewed: 2026-12-05.

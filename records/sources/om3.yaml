@@ -3,17 +3,17 @@ records:
 - type: source
   id: source.om3.readme
   title: Caduceus OM-3 overview
-  summary: Current stable release, camera scope, features and owner installation guidance.
+  summary: Current stable release, camera scope, features and owner installation guidance; from 2026-12-04 it warns that on a first install the 20 films are a separate download (LOOKS.BIN), without which Picture Mode has no films.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/README.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/README.md
   source_kind: github-file
   upstream_repo: androidfanman/caduceus-om3
-  revision: 5f5d972cc326873ebee7c3011651140319a5e474
+  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
   locator: README.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -23,14 +23,14 @@ records:
     CURVES.BIN v2 grain byte read from v0.41-beta6.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/docs/FORMATS.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/docs/FORMATS.md
   source_kind: github-file
   upstream_repo: androidfanman/caduceus-om3
-  revision: 5f5d972cc326873ebee7c3011651140319a5e474
+  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
   locator: docs/FORMATS.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -39,14 +39,14 @@ records:
   summary: OM-3-only editor, sharing schema and export targets, including CURVES.BIN export.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/androidfanman/caduceus-om3/blob/5f5d972cc326873ebee7c3011651140319a5e474/webapp/README.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/webapp/README.md
   source_kind: github-file
   upstream_repo: androidfanman/caduceus-om3
-  revision: 5f5d972cc326873ebee7c3011651140319a5e474
+  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
   locator: webapp/README.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -123,14 +123,14 @@ records:
   summary: 'Caduceus OM-3 lab notebook: camera, emulator and static findings per issue.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-11-25'
-  url: https://github.com/androidfanman/caduceus-om3/blob/d14f4e3dcc77a22385b3c7d36d65189c000dd175/research/NOTES.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/androidfanman/caduceus-om3/blob/e08b9f6c4d7ddd8eab2d53c70287648dcd20db62/research/NOTES.md
   source_kind: github-file
   upstream_repo: androidfanman/caduceus-om3
-  revision: d14f4e3dcc77a22385b3c7d36d65189c000dd175
+  revision: e08b9f6c4d7ddd8eab2d53c70287648dcd20db62
   locator: research/NOTES.md
-  retrieved_on: '2026-11-25'
-  last_checked: '2026-11-25'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -556,3 +556,22 @@ records:
   published_on: '2026-12-01'
   publication: public
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read in this review.
+- type: source
+  id: source.om3.film-iso
+  title: Caduceus OM-3 Film ISO notes
+  summary: 'Film ISO, merged on 2026-12-04 into the test branch try/v0.41-beta7 and not released: a film sim can carry its own
+    ISO, which the camera holds while that film is on in the photo modes. The notebook records owner camera tests on
+    2026-12-01 and 2026-12-04 in test builds, 16 emulator tests, and the steps not yet tried.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/androidfanman/caduceus-om3/blob/dec057f56f751aa69a2a6e752c4f5b3e4e97ed01/research/NOTES.md
+  source_kind: github-file
+  upstream_repo: androidfanman/caduceus-om3
+  revision: dec057f56f751aa69a2a6e752c4f5b3e4e97ed01
+  locator: 'research/NOTES.md: Film ISO: a film sim can carry its own ISO (2026-12-04); ROADMAP.md Film ISO row'
+  tracked_ref: try/v0.41-beta7
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

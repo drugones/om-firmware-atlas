@@ -2,16 +2,16 @@
 
 # Olympus custom firmware landscape
 
-Known projects by camera, and why EPM2Mod is not a fork of the newer-body mods.
+Known projects by camera on 2026-12-04, including ports of EPM2Mod to the E-P1, E-P2 and E-P3, and why EPM2Mod is not a fork of the newer-body mods.
 
-**[Open original source](https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/landscape.md)**
+**[Open original source](https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/landscape.md)**
 
 **Kind:** github file. **Locator:** docs/reference/landscape.md.
 
-**Revision / release:** `1a491e2a341a667bee605d041252389e422f36c3`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `6e5ade9e45dcccefc7f4c80b666a591192142b98`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and synthesised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/epm2mod.yaml) · Substantively reviewed: 2026-12-05.

@@ -2,16 +2,16 @@
 
 # E-M1 III repository status note
 
-From 2026-11-30 the README says the author would rather not continue, will work on it only sporadically, and calls the firmware fully functional without major bugs; it lists the latest release's features and notes a Windows virus warning the author calls a false positive. Replaces the 2026-11-21 note that the project continues.
+The README of 2026-12-04 lists the latest release's features, including zero saturation at −2, and work in progress. It no longer has the notice of 2026-11-30 to 2026-12-01 that the author would rather not continue and would work on it only sporadically.
 
-**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/eea9212fc375276e0a1d57bb1694e8ccac9972e6/README.md)**
+**[Open original source](https://github.com/dfeldt91-blip/E-M1-Miii/blob/cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f/README.md)**
 
 **Kind:** github file. **Locator:** README.md.
 
-**Revision / release:** `eea9212fc375276e0a1d57bb1694e8ccac9972e6`. **Retrieved:** 2026-12-02. **Last source check:** 2026-12-02.
+**Revision / release:** `cc06ab9876e4f0948bbf1f09b5ada0ec74d4c53f`. **Retrieved:** 2026-12-05. **Last source check:** 2026-12-05.
 
 **Publication:** public. Linked and summarised; upstream material retains its own terms.
 
 ## Sources and record
 
-[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/sources/em1-iii-mod-builder.yaml) · Substantively reviewed: 2026-12-05.

@@ -3,33 +3,33 @@ records:
 - type: source
   id: source.epm2.readme
   title: 'EPM2Mod overview'
-  summary: 'Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS and experimental snap focus), install routes, the landscape of other projects and the AI-assistance note.'
+  summary: 'Features (including Light Box, ART BKT in RAW Data Edit, Disable IBIS for a broken stabilizer and experimental snap focus, which it says is only in the pre-release 2026.12.02-rc.1 and the command-line install), install routes, the landscape of other projects including the E-P port pen-ep-mods, and the AI-assistance note.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/README.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/README.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: 1a491e2a341a667bee605d041252389e422f36c3
+  revision: 6e5ade9e45dcccefc7f4c80b666a591192142b98
   locator: README.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.epm2.feasibility
   title: 'E-PM2 feasibility and real limits'
-  summary: 'Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; adds Light Box, ART BKT in RAW Data Edit, film names from Custom1 and Custom2, and Preset MF.'
+  summary: 'Measured limits, resources, recovery record and what is feasible, each labelled verified, inferred or unknown; from 2026-12-04 the 1/4000 s shutter limit is measured on two bodies.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/dev/feasibility.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/dev/feasibility.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: 1a491e2a341a667bee605d041252389e422f36c3
+  revision: 6e5ade9e45dcccefc7f4c80b666a591192142b98
   locator: docs/dev/feasibility.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
@@ -83,50 +83,52 @@ records:
 - type: source
   id: source.epm2.model-matrix
   title: 'Olympus generations for modding'
-  summary: 'Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty.'
+  summary: 'Generations, firmware codes, layouts and processors across 32 surveyed update files, with labelled certainty; from 2026-12-05 also feature rows read in the makers'' manuals (interval shooting, level gauge, ART BKT in RAW Data Edit, ISO LOW, spot metering at the AF point, 1/8000 s, snap focus, Light Box).'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/model-matrix.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/model-matrix.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: 1a491e2a341a667bee605d041252389e422f36c3
+  revision: 6e5ade9e45dcccefc7f4c80b666a591192142b98
   locator: docs/reference/model-matrix.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.epm2.landscape
   title: 'Olympus custom firmware landscape'
-  summary: 'Known projects by camera, and why EPM2Mod is not a fork of the newer-body mods.'
+  summary: 'Known projects by camera on 2026-12-04, including ports of EPM2Mod to the E-P1, E-P2 and E-P3, and why EPM2Mod is not a fork of the newer-body mods.'
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
-  url: https://github.com/cfu288/EPM2Mod/blob/1a491e2a341a667bee605d041252389e422f36c3/docs/reference/landscape.md
+  last_reviewed: '2026-12-05'
+  url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/reference/landscape.md
   source_kind: github-file
   upstream_repo: cfu288/EPM2Mod
-  revision: 1a491e2a341a667bee605d041252389e422f36c3
+  revision: 6e5ade9e45dcccefc7f4c80b666a591192142b98
   locator: docs/reference/landscape.md
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
 - type: source
   id: source.epm2.releases
   title: EPM2Mod releases
-  summary: Installer releases through the final v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02.
+  summary: Installer releases through the pre-release v2026.12.02-rc.1, the newest tag on 2026-12-05; the newest final
+    release is v2026.11.30. The v2026.11.20 tag was no longer published by 2026-12-02.
   source_refs: []
   topics: []
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-05'
   url: https://github.com/cfu288/EPM2Mod/releases
   source_kind: github-release
   upstream_repo: cfu288/EPM2Mod
-  revision: v2026.11.30
-  locator: Release listing through v2026.11.30; the release pages could not be fetched on 2026-12-02, so v2026.11.30 was
-    reviewed from the repository at its tag (source.epm2.install-v20261130) and tags from git
-  retrieved_on: '2026-12-02'
-  last_checked: '2026-12-02'
+  revision: v2026.12.02-rc.1
+  locator: Release listing through v2026.12.02-rc.1; the release pages could not be fetched on 2026-12-02 or 2026-12-05,
+    so v2026.11.30 was reviewed from the repository at its tag (source.epm2.install-v20261130), v2026.12.02-rc.1 from
+    the install guide (source.epm2.install), and tags from git
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   published_on: '2026-11-30'
   publication: public
   reuse_note: Attributed summary of mutable release notes; no code, firmware or executables imported.
@@ -418,5 +420,41 @@ records:
   locator: docs/camera-log/2026-12-02-snap-focus.md
   retrieved_on: '2026-12-02'
   last_checked: '2026-12-02'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.epm2.camera-log-ss8000
+  title: E-PM2 1/8000 s shutter camera log
+  summary: The owner's camera runs of 2026-12-04 of a test build with the shutter limit raised to 1/8000 s, on two
+    bodies, with the measured effective times and the unevenness across the frame at 1/4000 s and 1/8000 s.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/cfu288/EPM2Mod/blob/6e5ade9e45dcccefc7f4c80b666a591192142b98/docs/camera-log/2026-12-04-ss-8000.md
+  source_kind: github-file
+  upstream_repo: cfu288/EPM2Mod
+  revision: 6e5ade9e45dcccefc7f4c80b666a591192142b98
+  locator: docs/camera-log/2026-12-04-ss-8000.md
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.epm2.camera-log-iso-low
+  title: E-PM2 ISO LOW candidate camera log
+  summary: Emulator checks of the candidate build iso-low on 2026-12-04 and the owner's first two camera frames on
+    2026-12-05, with what the two frames cannot separate and what is not yet tested. On the branch exp/iso-low (pull
+    request 43), not on main.
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/cfu288/EPM2Mod/blob/7d23afed0b6f9a70420ea572851bd6b4fbf17c84/docs/camera-log/2026-12-04-iso-low.md
+  source_kind: github-file
+  upstream_repo: cfu288/EPM2Mod
+  revision: 7d23afed0b6f9a70420ea572851bd6b4fbf17c84
+  locator: docs/camera-log/2026-12-04-iso-low.md
+  tracked_ref: exp/iso-low
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.

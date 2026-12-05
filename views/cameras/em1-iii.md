@@ -21,7 +21,7 @@ Model E139
 
 Panorama 65:24, Focus stacking with any lens, Key Line II in black and white.
 
-**mod-builder-1.24**
+**mod-builder-1.26**
 { .release-scope }
 
 No camera test recorded for this release.
@@ -29,7 +29,7 @@ No camera test recorded for this release.
 Unofficial firmware builder; the apps are unsigned.
 { .release-warning }
 
-[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24)
+[Read release notes](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26)
 
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
@@ -62,6 +62,7 @@ Upstream calls this a beta. The notes mark the new Quasi LUT controls, interface
 <details class="mod-details" markdown="1"><summary>Features and examples</summary>
 
 - **Quasi-LUT and DBLink.** Up to eight looks (Q1 to Q8) on the card, made in the desktop tool from .cube LUTs, .xmp or .lrtemplate presets and rebuilt from the camera's own colour controls (channel mix, toning, 12-colour HSL, tone curves), so it approximates a LUT rather than applying one. Edited over the air with DBLink. On OM-3, v0.4.3b adds power-cycle persistence; v0.4.6 lists it for the OM-5, OM-5 Mark II, the Mark II-based OM-5, E-M1X, E-M1 Mark III and E-P7; v0.4.7 gives all seven bodies the same badge, selection bar and overlay (emulator-tested).
+- **Film grain in Quasi LUT.** Quasi LUT gains film grain (G1 to G3) with a live-view indicator on the OM-3, OM-5 Mark II (and its port to the OM-5), OM-5, E-M1 Mark III, E-M1X and E-P7, in db firmware 0.4.8, which on 2026-12-05 was on the support server but not on the GitHub releases. The notes give no test result for it.
 - **New user interface on the E-M1 Mark III.** The Korean notes say most of a new user interface is ported to the E-M1 Mark III; the English notes call it a new UI port. No list of screens is given.
 
 </details>

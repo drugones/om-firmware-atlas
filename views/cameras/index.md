@@ -232,6 +232,18 @@ E-M10 IV target needs physical-camera evidence. [View the testing request](https
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M1 Mark III**
+{ .release-model }
+
+[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.26](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.26) · 4 Dec 2026
+{ .release-head }
+
+The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owner reports camera-tested.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **PEN E-PM2**
 { .release-model }
 
@@ -275,18 +287,6 @@ The Halo dial's yellow side now works on looks with a plain Glow- bloom; every o
 { .release-head }
 
 Quasi LUT gets the same controls on seven bodies, including the OM-5 Mark II: a Q1 to Q8 badge, a selection bar on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M1 Mark III**
-{ .release-model }
-
-[E-M1 Mark III Mod Builder](../projects/em1-iii-mod-builder.md) · [mod-builder-1.24](https://github.com/dfeldt91-blip/E-M1-Miii/releases/tag/mod-builder-1.24) · 28 Nov 2026
-{ .release-head }
-
-Adds a mechanical Single checkbox test mod (v2), which greyed Single out on the camera but still showed its row.
 
 </div>
 
