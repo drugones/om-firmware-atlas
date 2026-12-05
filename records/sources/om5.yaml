@@ -251,3 +251,58 @@ records:
   published_on: null
   publication: public
   reuse_note: Attributed synthesis of upstream documentation.
+- type: source
+  id: source.om5.omkit-spike
+  title: OM-5 Mark II spike, Caduceus on OMKit (2026-12-05)
+  summary: 'Comparison of the OMKit and Caduceus card loaders on E148 1.1, a feature migration matrix, shared hook
+    sites, and Picture Mode 30 s as an OMKit module; OM-Emu and host tests only, nothing camera-tested.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/5673a38dfb424664acacd0d3f7b2616ae57485c2/research/OM5II-OMKIT-SPIKE-2026-12-05.md
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: 5673a38dfb424664acacd0d3f7b2616ae57485c2
+  tracked_ref: ccr-d6bfafc5-ozb9od
+  locator: research/OM5II-OMKIT-SPIKE-2026-12-05.md
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
+  published_on: null
+  publication: public
+  reuse_note: Attributed synthesis of upstream documentation.
+- type: source
+  id: source.om5.pm-timeout
+  title: OM-5 Mark II Picture Mode timeout edit (pm_timeout.py)
+  summary: 'The Picture Mode screen''s inactivity timer on E148 1.1: the timer start, event 500 at 8000 ms, and the
+    nine places in the screen''s handlers that arm it, from static reading and OM-Emu traces.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/firmware/om5ii/pm_timeout.py
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  locator: firmware/om5ii/pm_timeout.py (module docstring)
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
+  published_on: null
+  publication: public
+  reuse_note: Attributed synthesis of upstream documentation.
+- type: source
+  id: source.om5.loader-lock
+  title: OM-5 Mark II card-only loader camera diagnosis (2026-12-03)
+  summary: 'Camera evidence that holding the firmware lock about 14 ms about 2 s after power-on restarts or freezes the
+    camera on some starts, with or without a store; f_lock levels read statically; the fix design.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-05'
+  url: https://github.com/xulfr/caduceus-om5/blob/447ae5450dc15fa9311cee5a1742b8aae083290b/research/OM5II-LOADER-LOCK-DIAGNOSIS-2026-12-03.md
+  source_kind: github-file
+  upstream_repo: xulfr/caduceus-om5
+  revision: 447ae5450dc15fa9311cee5a1742b8aae083290b
+  locator: research/OM5II-LOADER-LOCK-DIAGNOSIS-2026-12-03.md (Finding; Evidence; The fix)
+  retrieved_on: '2026-12-05'
+  last_checked: '2026-12-05'
+  published_on: null
+  publication: public
+  reuse_note: Attributed synthesis of upstream documentation.

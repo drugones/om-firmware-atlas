@@ -267,5 +267,8 @@ The owner reports overall success with v0.2.0-alpha1 on the Mark II running stoc
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 - [Color Profile grain note](../sources/om5.cp-grain.md)
+- [OM-5 Mark II spike, Caduceus on OMKit (2026-12-05)](../sources/om5.omkit-spike.md)
+- [OM-5 Mark II Picture Mode timeout edit (pm_timeout.py)](../sources/om5.pm-timeout.md)
+- [OM-5 Mark II card-only loader camera diagnosis (2026-12-03)](../sources/om5.loader-lock.md)
 
 [Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-05.
