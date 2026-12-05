@@ -1,7 +1,8 @@
 """Pinned public toolchain: Ghidra, Temurin JDK, the MN103 processor module and Gortex.
 
 Installed under <workspace>/runtime (public software only, nothing firmware-derived). Linux x86-64 is
-automatic; elsewhere point GHIDRA_HOME / JAVA_HOME / GORTEX at an equivalent installation."""
+automatic; elsewhere point GHIDRA_HOME / JAVA_HOME / GORTEX at an equivalent installation and the MN103
+module is added to it."""
 import json
 import os
 from pathlib import Path
@@ -67,34 +68,62 @@ def ensure_ghidra(ws):
     if legacy.is_file() and json.loads(legacy.read_text())['mn103_commit'] == PINS['mn103_commit']:
         _marker(ws).write_text(legacy.read_text(), encoding='utf-8')
         return info(ws)
-    if sys.platform != 'linux':
-        raise WorkbenchError('automatic install is Linux-only; install the pins in config/toolchain.json and set '
-                             'GHIDRA_HOME and JAVA_HOME (see workbench/README.md)')
     ws.runtime.mkdir(parents=True, exist_ok=True)
-    jdk = ws.runtime / PINS['jdk_url'].rsplit('/', 1)[1]
-    archive = ws.runtime / PINS['ghidra_url'].rsplit('/', 1)[1]
-    _download(PINS['jdk_url'], jdk, PINS['jdk_sha256'])
-    _download(PINS['ghidra_url'], archive, PINS['ghidra_sha256'])
-    if not (ws.runtime / PINS['jdk_dir']).is_dir():
-        run(['tar', '-xf', jdk, '-C', ws.runtime])
-    if not home.is_dir():
-        run(['unzip', '-q', archive, '-d', ws.runtime])  # unzip keeps the support scripts executable
+    if sys.platform == 'linux':
+        jdk = ws.runtime / PINS['jdk_url'].rsplit('/', 1)[1]
+        archive = ws.runtime / PINS['ghidra_url'].rsplit('/', 1)[1]
+        _download(PINS['jdk_url'], jdk, PINS['jdk_sha256'])
+        _download(PINS['ghidra_url'], archive, PINS['ghidra_sha256'])
+        if not (ws.runtime / PINS['jdk_dir']).is_dir():
+            run(['tar', '-xf', jdk, '-C', ws.runtime])
+        if not home.is_dir():
+            run(['unzip', '-q', archive, '-d', ws.runtime])  # unzip keeps the support scripts executable
+        marker = {'source': 'pinned', 'ghidra_sha256': PINS['ghidra_sha256'], 'jdk_sha256': PINS['jdk_sha256']}
+    else:
+        # Ghidra and the JDK are installed by hand here; the MN103 module is platform-independent.
+        java = java_home(ws) / 'bin' / ('java.exe' if sys.platform == 'win32' else 'java')
+        missing = [what for what, path in (('GHIDRA_HOME (support/analyzeHeadless)', headless(ws)),
+                                           ('JAVA_HOME (bin/java)', java)) if not path.is_file()]
+        if missing:
+            raise WorkbenchError('no automatic install on %s; install Ghidra %s and JDK 21, then set %s '
+                                 '(see workbench/README.md)' % (sys.platform, PINS['ghidra_version'],
+                                                                ' and '.join(missing)))
+        # info() reports the pinned version into exports and cache keys, so the install must match it
+        found = _ghidra_version(home)
+        if found != PINS['ghidra_version']:
+            raise WorkbenchError('GHIDRA_HOME is Ghidra %s; the workbench needs %s' % (found, PINS['ghidra_version']))
+        marker = {'source': 'manual'}  # the Ghidra and JDK archives were not verified by the workbench
+    _install_mn103(ws, home)
+    marker['mn103_commit'] = PINS['mn103_commit']
+    _marker(ws).write_text(json.dumps(marker, indent=2) + '\n', encoding='utf-8')
+    log('Ghidra toolchain ready in ' + str(home))
+    return info(ws)
+
+
+def _ghidra_version(home):
+    props = home / 'Ghidra' / 'application.properties'
+    lines = props.read_text(encoding='utf-8').splitlines() if props.is_file() else []
+    return next((line.split('=', 1)[1].strip() for line in lines if line.startswith('application.version=')),
+                'unknown')
+
+
+def _install_mn103(ws, home):
     module = ws.runtime / 'ghidra-mn103'
     if not (module / '.git').is_dir():
         run(['git', 'clone', '-q', PINS['mn103_url'], module])
     run(['git', '-C', module, 'fetch', '-q', 'origin', PINS['mn103_commit']], check=False)
     run(['git', '-C', module, 'checkout', '-q', '--detach', PINS['mn103_commit']])
+    # checkout keeps local edits, and the marker ensure_ghidra writes vouches for the pinned commit
+    if run(['git', '-C', module, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip():
+        raise WorkbenchError('%s has local changes; discard them or delete it, then rerun' % module)
     processor = home / 'Ghidra/Processors/MN103'
     if processor.exists():
         shutil.rmtree(processor)
     shutil.copytree(module / 'MN103', processor)
     with open(ws.runtime / 'sleigh.log', 'w', encoding='utf-8') as handle:
-        run([home / 'support/sleigh', processor / 'data/languages/mn103.slaspec'],
+        sleigh = home / 'support' / ('sleigh.bat' if sys.platform == 'win32' else 'sleigh')
+        run([sleigh, processor / 'data/languages/mn103.slaspec'],
             env=dict(os.environ, JAVA_HOME=str(java_home(ws))), stdout=handle, stderr=subprocess.STDOUT)
-    _marker(ws).write_text(json.dumps({'mn103_commit': PINS['mn103_commit'], 'ghidra_sha256': PINS['ghidra_sha256'],
-                                       'jdk_sha256': PINS['jdk_sha256']}, indent=2) + '\n', encoding='utf-8')
-    log('Ghidra toolchain installed in ' + str(ws.runtime))
-    return info(ws)
 
 
 def gortex(ws):

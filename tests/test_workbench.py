@@ -223,6 +223,47 @@ class ToolchainTests(unittest.TestCase):
             (bundle / 'bin' / 'java').touch()
             self.assertEqual(toolchain.java_home(ws), bundle)
 
+    def test_manual_install_adds_mn103_without_downloading(self):
+        with tempfile.TemporaryDirectory() as folder:
+            ghidra, jdk = Path(folder) / 'ghidra', Path(folder) / 'jdk'
+            env = {'GHIDRA_HOME': str(ghidra), 'JAVA_HOME': str(jdk)}
+            with mock.patch.dict(os.environ, env), mock.patch.object(toolchain.sys, 'platform', 'darwin'), \
+                    mock.patch.object(toolchain, '_download') as download, \
+                    mock.patch.object(toolchain, '_install_mn103') as install:
+                ws = Workspace(Path(folder) / 'ws')
+                with self.assertRaisesRegex(WorkbenchError, 'GHIDRA_HOME .* and JAVA_HOME'):
+                    toolchain.ensure_ghidra(ws)
+                for path in (ghidra / 'support' / 'analyzeHeadless', jdk / 'bin' / 'java'):
+                    path.parent.mkdir(parents=True)
+                    path.touch()
+                props = ghidra / 'Ghidra' / 'application.properties'
+                props.parent.mkdir()
+                props.write_text('application.version=11.2\n')
+                with self.assertRaisesRegex(WorkbenchError, 'Ghidra 11.2'):
+                    toolchain.ensure_ghidra(ws)
+                props.write_text('application.version=%s\n' % toolchain.PINS['ghidra_version'])
+                install.assert_not_called()
+
+                def fake_install(ws, home):
+                    languages = home / 'Ghidra/Processors/MN103/data/languages'
+                    languages.mkdir(parents=True)
+                    (languages / 'mn103.sla').touch()
+                install.side_effect = fake_install
+                self.assertEqual(toolchain.ensure_ghidra(ws)['mn103_commit'], toolchain.PINS['mn103_commit'])
+                download.assert_not_called()
+                install.assert_called_once_with(ws, ghidra)
+                self.assertEqual(json.loads((ghidra / 'om-workbench-toolchain.json').read_text())['source'], 'manual')
+
+    def test_mn103_install_refuses_locally_modified_module(self):
+        with tempfile.TemporaryDirectory() as folder:
+            ws, home = Workspace(Path(folder) / 'ws'), Path(folder) / 'ghidra'
+            (ws.runtime / 'ghidra-mn103' / '.git').mkdir(parents=True)
+            dirty = subprocess.CompletedProcess([], 0, stdout=' M MN103/data/languages/mn103.sinc\n')
+            with mock.patch.object(toolchain, 'run', return_value=dirty):
+                with self.assertRaisesRegex(WorkbenchError, 'local changes'):
+                    toolchain._install_mn103(ws, home)
+            self.assertFalse((home / 'Ghidra/Processors/MN103').exists())
+
 
 class McpTests(unittest.TestCase):
     def test_initialize_and_list_tools(self):
