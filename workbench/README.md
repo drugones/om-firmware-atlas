@@ -21,9 +21,11 @@ time.
 Needs Python 3.10+ with PyYAML (`pip install -r requirements.txt`), git, curl, tar, unzip, about 10 GB of
 disk per three firmware, and 4 GB of RAM per parallel analysis. On Linux x86-64 the toolchain installs
 itself (Ghidra 11.4.2, Temurin JDK 21, the MN103 module, Gortex, all pinned in
-[config/toolchain.json](config/toolchain.json)). Elsewhere install those versions and set `GHIDRA_HOME`,
-`JAVA_HOME` and `GORTEX`. `JAVA_HOME` must be the directory that holds `bin/java`; on macOS that is the
-bundle's `Contents/Home` (`/usr/libexec/java_home -v 21` prints it for an installed JDK). A JDK unpacked
+[config/toolchain.json](config/toolchain.json)). Elsewhere install Ghidra 11.4.2, a JDK 21 and Gortex
+yourself, set `GHIDRA_HOME`, `JAVA_HOME` and `GORTEX`, then run `python workbench/workbench.py toolchain`:
+it adds the pinned MN103 module to that Ghidra (git clone, copy into `Ghidra/Processors`, compile with
+`support/sleigh`) and records it. `JAVA_HOME` must be the directory that holds `bin/java`; on macOS that
+is the bundle's `Contents/Home` (`/usr/libexec/java_home -v 21` prints it for an installed JDK). A JDK unpacked
 at `<workspace>/runtime/jdk-21.0.9+10` takes precedence over `JAVA_HOME`, and its macOS `Contents/Home` is
 found automatically.
 
