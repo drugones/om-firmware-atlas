@@ -19,3 +19,9 @@ No community firmware release is catalogued for this camera.
 ### fenykl { #fenykl }
 
 [Full project details](../projects/fenykl.md#for-em10-ii)
+
+### fovea { #fovea }
+
+Partial and without an install guide. The main plugin builds for the E-M10 Mark II 1.4 with the settings page, battery percentage, focus meter and pre-capture; the film looks are E-PL3 only. For this body the upstream fenykl is the maintained project.
+
+[Full project details](../projects/fovea.md#for-em10-ii)

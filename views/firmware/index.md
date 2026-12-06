@@ -11,6 +11,7 @@ Stock firmware versions that catalogued work starts from. A version number alone
 | [E-M10 Mark II firmware 1.4, build 1400](em10-ii-1400.md) | Stock update file OLY_E_120_1400_0000_0000.BIN, 69,599,232 bytes; the only input fenykl's loader patch applies to. |
 | [E-M5 Mark III firmware 1.7, build 1700](em5-iii-1700.md) | Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to its MN103 main program. |
 | [ep7 firmware 1.1, build 1100](ep7-1100.md) | The guide separates container and runtime mappings; full digest is not imported. |
+| [E-PL3 firmware 1.6, build 1600](epl3-1600.md) | Stock update file OLY_E_086_1600_0000_0000.BIN, 46,596,160 bytes; the input the fovea loader patch applies to. |
 | [E-PM2 firmware 1.6, build 1600](epm2-1600.md) | Stock update file OLY_E_101_1600_0000_0000.BIN, 43,319,360 bytes; the input EPM2Mod patches. |
 | [om3 firmware 1.1, build 1100](om3-1100.md) | Several official filenames appear upstream; advertised version alone is not byte identity. |
 | [om5 firmware 1.2, build 1200](om5-1200.md) | Version/build scope only; exact stock-container digest is not imported. |

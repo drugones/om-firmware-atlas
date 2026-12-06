@@ -4,12 +4,12 @@
 
 In USB storage mode the PC's sector writes go through the camera's file task while its FAT stays mounted.
 
-**Category:** hazard · <span class="pill pill-planned">Single source</span>
+**Category:** hazard · <span class="pill pill-released">Camera-confirmed</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
+**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md), [E-PL3 firmware 1.6, build 1600](../firmware/epl3-1600.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus PEN E-PL3](../cameras/epl3.md)
 
-Plugging the cable into a running E-M10 Mark II switches it to USB in place, without a reboot, so a payload keeps running. Check for the cable before each write batch, keep no file open, and stay off the card until power-off even after the cable is pulled, because the camera keeps its FAT state from before the session.
+Plugging the cable into a running E-M10 Mark II or E-PL3 switches it to USB in place, without a reboot, so a payload keeps running. Check for the cable before each write batch, keep no file open, and stay off the card until power-off even after the cable is pulled, because the camera keeps its FAT state from before the session.
 
 > **What happens:** Two FAT writers on one card; fenykl reports a plugin that overwrote its own log this way.
 
@@ -18,11 +18,13 @@ Plugging the cable into a running E-M10 Mark II switches it to USB in place, wit
 ## Observations
 
 - **Static analysis** ([fenykl](../projects/fenykl.md)): The PC's requests share the file server task with plugin file calls and no camera-side unmount was found; the gate itself has not yet run on the camera. Source: [fenykl plugin SDK](../sources/fenykl.sdk.md).
+- **Physical camera** ([fovea](../projects/fovea.md)): On an E-PL3 (2026-10-19) the gate closed for a USB session, reopened after the cable was pulled and the camera wrote back its old FAT state, leaving a file entry on a free cluster. Source: [fovea plugin SDK](../sources/fovea.sdk.md).
 
 **[Full detail upstream](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#cable-at-run-time-the-card-gate)**
 
 ## Sources and record
 
 - [fenykl plugin SDK](../sources/fenykl.sdk.md)
+- [fovea plugin SDK](../sources/fovea.sdk.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-12-06.

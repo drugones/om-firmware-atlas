@@ -46,8 +46,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em10-ii.yaml": {
-      "approx_tokens": 135,
-      "bytes": 537,
+      "approx_tokens": 148,
+      "bytes": 592,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em10-iv.yaml": {
@@ -68,6 +68,11 @@
     "records/cameras/ep7.yaml": {
       "approx_tokens": 121,
       "bytes": 482,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/cameras/epl3.yaml": {
+      "approx_tokens": 125,
+      "bytes": 498,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/epm2.yaml": {
@@ -128,6 +133,11 @@
     "records/capabilities/ep7/ep7-hsl.yaml": {
       "approx_tokens": 169,
       "bytes": 673,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/capabilities/epl3/epl3-fovea-loader.yaml": {
+      "approx_tokens": 424,
+      "bytes": 1696,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/capabilities/epm2/epm2-films-look-exif.yaml": {
@@ -255,6 +265,11 @@
       "bytes": 3299,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/evidence/fovea.yaml": {
+      "approx_tokens": 432,
+      "bytes": 1727,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/evidence/om10mi-mods.yaml": {
       "approx_tokens": 1902,
       "bytes": 7605,
@@ -293,6 +308,11 @@
     "records/firmware/ep7/ep7-1100.yaml": {
       "approx_tokens": 119,
       "bytes": 476,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/firmware/epl3/epl3-1600.yaml": {
+      "approx_tokens": 179,
+      "bytes": 714,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/epm2/epm2-1600.yaml": {
@@ -366,8 +386,13 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/fenykl.yaml": {
-      "approx_tokens": 1369,
-      "bytes": 5475,
+      "approx_tokens": 1414,
+      "bytes": 5656,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/projects/fovea.yaml": {
+      "approx_tokens": 1655,
+      "bytes": 6619,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/ghidra-mn103.yaml": {
@@ -473,6 +498,11 @@
     "records/sources/fork.yaml": {
       "approx_tokens": 159,
       "bytes": 636,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/fovea.yaml": {
+      "approx_tokens": 1925,
+      "bytes": 7698,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/jp-english.yaml": {

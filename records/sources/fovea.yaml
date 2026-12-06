@@ -1,0 +1,178 @@
+schema_version: 1
+records:
+- type: source
+  id: source.fovea.readme
+  title: 'fovea overview and install'
+  summary: 'Features, supported cameras, stock file check, flashing the loader from the card on the E-PL3, installing the main plugin, moving from fenykl and going back to stock.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/README.md
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: README.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.firmware
+  title: 'fovea stock firmware identity'
+  summary: 'File names, sizes and SHA-256 of the stock E-PL3 1.6 and E-M10 Mark II 1.4 update files the loader patches apply to.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/firmware/README.md
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: firmware/README.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.sdk
+  title: 'fovea plugin SDK'
+  summary: 'Status table with camera results, USB boots and the card gate, payload rules, the FOVEA.BIN header and per-camera scope.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/README.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.target
+  title: 'fovea E-PL3 target description'
+  summary: 'Payload load address and size, the stock file identity, the main-code-01 run address and GUI asset locations for 1.6.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/target.toml
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/arch/epl3/target.toml
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.loader-patch
+  title: 'fovea loader patch for E-PL3 1.6'
+  summary: 'The two edits of the loader patch, the end of the usr1 task and a stub over an unused test routine, with digests of the stock bytes.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/loader/patch.toml
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/arch/epl3/loader/patch.toml
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.fwapi
+  title: 'fovea firmware symbol table for E-PL3 1.6'
+  summary: 'Firmware functions and data a plugin may use, with call frames, core scope and the evidence for each.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/firmware.toml
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/arch/epl3/firmware.toml
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.container-tests
+  title: 'fovea stock-image unpack tests'
+  summary: 'Pins the unpacked blocks of the stock E-PL3 1.6 file: names, sizes and digests.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/tests/test_firmware.py
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: tests/test_firmware.py
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.projects
+  title: 'fovea plugin list'
+  summary: 'What the main plugin does on each camera, with its settings rows.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/projects/README.md
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/projects/README.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.film-looks
+  title: 'fovea film look table'
+  summary: 'The film looks of the main plugin, with their menu names.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/projects/main/main_film_looks.h
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/projects/main/main_film_looks.h
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.imgparam
+  title: 'fovea image pipeline notes, E-PL3'
+  summary: 'The image parameters, tone and RGB curves and fitted looks, marking what was measured on the camera and what was built but not yet run there.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/imgparam.md
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/docs/imgparam.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fovea.exif
+  title: 'fovea EXIF notes, E-PL3'
+  summary: 'What a lens without contacts leaves in EXIF and the plugin''s manual lens and film look tags; the plugin is marked not yet run on the camera.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/exif.md
+  source_kind: github-file
+  upstream_repo: leanderkuehnel0/fovea
+  revision: 8f11813a61e679b49e33e7a2e58d5a7d983d0d7d
+  locator: sdk/docs/exif.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

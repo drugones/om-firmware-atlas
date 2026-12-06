@@ -1,0 +1,139 @@
+schema_version: 1
+records:
+- type: project
+  id: project.fovea
+  title: fovea
+  summary: A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build.
+  source_refs:
+  - source.fovea.readme
+  - source.fovea.firmware
+  - source.fovea.sdk
+  - source.fovea.target
+  - source.fovea.loader-patch
+  - source.fovea.fwapi
+  - source.fovea.projects
+  - source.fovea.film-looks
+  - source.fovea.imgparam
+  - source.fovea.exif
+  topics:
+  - patching
+  - colour
+  - capture
+  - display
+  last_reviewed: '2026-12-06'
+  url: https://github.com/leanderkuehnel0/fovea
+  kind: mod
+  camera_ids:
+  - camera.epl3
+  - camera.em10-ii
+  contribution_home: https://github.com/leanderkuehnel0/fovea
+  related_projects:
+  - project.fenykl
+  status_summary: No release or tag; users build the patched update file and the plugin from the repository and a
+    stock file they supply. The README calls it experimental software that can brick the camera. The SDK reports the
+    loader and the main plugin working on an E-PL3 on 1.6; several image-pipeline features, including the looks
+    fitted to Lightroom presets, are marked built but not yet run on the camera.
+  tagline: Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
+  camera_notes:
+  - camera_id: camera.em10-ii
+    note: Partial and without an install guide. The main plugin builds for the E-M10 Mark II 1.4 with the settings
+      page, battery percentage, focus meter and pre-capture; the film looks are E-PL3 only. For this body the
+      upstream fenykl is the maintained project.
+  description:
+  - fovea started as a fork of fenykl by Josef Gajdusek (atx), taken on 2026-10-28 while fenykl still supported the
+    E-PL3. fenykl dropped the E-PL3 on 2026-11-18 and kept the E-M10 Mark II; fovea made the E-PL3 on body
+    firmware 1.6 its main target, added film simulation and renamed the project on 2026-11-26.
+  - The camera is flashed once with a small loader patch; at every normal boot the loader reads FOVEA.BIN from the
+    card root, checks its header, checksum and model and runs it next to the stock firmware. Removing the file
+    gives the stock camera back. A cable-started boot skips the plugin.
+  - The main plugin adds film looks through the camera's own colour matrix and white-balance gains, so live view
+    shows the look, with tone curves, grain and halation on stills, the look's name in EXIF and a quick panel on
+    Fn. It also shows focus distance, depth of field, a focus meter, focus peaking and a battery percentage, and
+    writes manual lens data to EXIF. Settings live on a page in the camera's own Custom menu.
+  - The README states that most of the code and the reverse engineering were written with frontier LLMs.
+  maintainers:
+  - label: leanderkuehnel0
+    url: https://github.com/leanderkuehnel0
+  links:
+  - label: Install and features
+    url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/README.md
+  - label: Plugin SDK and camera status
+    url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md
+  - label: Image pipeline notes (E-PL3)
+    url: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/docs/imgparam.md
+  features:
+  - name: Card-loaded plugins
+    summary: A one-time loader patch runs FOVEA.BIN from the card root at every normal boot; without the file the
+      camera runs as stock. Cameras flashed with the fenykl loader need the fovea loader once.
+    camera_ids:
+    - camera.epl3
+    status: testing
+    source_ref: source.fovea.sdk
+    capability_id: capability.epl3-fovea-loader
+  - name: Film looks
+    summary: Looks modelled on film stocks such as Portra 400, Gold 200, Ektar 100, Kodachrome, Velvia, CineStill,
+      Tri-X, HP5 and Acros, with strength and warmth, applied through the camera's colour matrix and white-balance
+      gains. The README counts 21; the look table at the pinned commit lists 24.
+    camera_ids:
+    - camera.epl3
+    status: testing
+    source_ref: source.fovea.film-looks
+  - name: Looks fitted to Lightroom presets
+    summary: Rose Matte, Coral Haze and Nineties, fitted from before-and-after photo pairs, add per-channel and
+      brightness maps on stills. Built on 2026-12-05 and 2026-12-06; the notes say not yet run on the camera.
+    camera_ids:
+    - camera.epl3
+    status: in-development
+    source_ref: source.fovea.imgparam
+  - name: Tone curves, grain and halation
+    summary: Replacement tone and RGB curves and a Color Chrome style effect on stills, with grain and halation
+      added to the raw image before the camera develops it. The curve hooks were measured on the camera; the Color
+      Chrome effect and toning are marked not yet run there.
+    camera_ids:
+    - camera.epl3
+    status: testing
+    source_ref: source.fovea.imgparam
+  - name: Look name and manual lens data in EXIF
+    summary: The look's name in the image description, and focal length, aperture and lens model for lenses without
+      contacts. The EXIF notes mark the plugin code as not yet run on the camera.
+    camera_ids:
+    - camera.epl3
+    status: in-development
+    source_ref: source.fovea.exif
+  - name: Focus distance, depth of field and focus meter
+    summary: On-screen focus distance and depth of field, and a contrast meter.
+    camera_ids:
+    - camera.epl3
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fovea.readme
+  - name: Focus peaking
+    summary: Red edges over the still live view on the rear screen, Off, Low, Medium or High. Tried by hand on the
+      camera; the overlay can stop updating after MF assist is left with a half press, and there is none in the
+      magnified view.
+    camera_ids:
+    - camera.epl3
+    status: testing
+    source_ref: source.fovea.sdk
+  - name: Battery percentage
+    summary: An estimated percentage on the info screen.
+    camera_ids:
+    - camera.epl3
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fovea.readme
+  - name: Pre-capture
+    summary: While the shutter is half pressed a silent burst keeps the last 6 frames; the full press saves them
+      with the shot.
+    camera_ids:
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fovea.readme
+  - name: Settings page in the camera menu
+    summary: A Fovea row on Custom menu tab J, in place of the Eye-Fi row, opens the settings; values are saved to
+      the card two seconds after a change.
+    camera_ids:
+    - camera.epl3
+    - camera.em10-ii
+    status: testing
+    source_ref: source.fovea.readme

@@ -8,10 +8,11 @@ Open only the matching route.
 |---|---|
 | [Olympus OM-D E-M1 Mark III](em1-iii.md) | E139: one mod builder for firmware 1.6; owner camera reports per mod, no Atlas evidence imported. |
 | [Olympus OM-D E-M10 (Mark I)](em10.md) | E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; distinct from the E-M10 Mark II and Mark IV. |
-| [Olympus OM-D E-M10 Mark II](em10-ii.md) | E120: one card-loaded plugin project for firmware 1.4, tested by its maintainer on one body; distinct from the E-M10 Mark I and Mark IV. |
+| [Olympus OM-D E-M10 Mark II](em10-ii.md) | E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV. |
 | [Olympus OM-D E-M10 Mark IV](em10-iv.md) | E140: port/signature research and emulator coverage; no physical feature report imported. |
 | [Olympus OM-D E-M5 Mark III](em5-iii.md) | E137: firmware 1.7 studied in depth; focus stacking with any lens, a Live ND port and the card-file debug shell tested on one camera. |
 | [Olympus PEN E-P7](ep7.md) | E142: original Caduceus project and a documented Ghidra/REA setup. |
+| [Olympus PEN E-PL3](epl3.md) | E086: one card-loaded plugin project for firmware 1.6, with camera results reported by its developers; addresses do not carry over to other bodies. |
 | [Olympus PEN E-PM2](epm2.md) | E101, TruePic VI (2012): one camera-tested mod; its addresses and edits do not carry over to newer bodies. |
 | [OM SYSTEM OM-3](om3.md) | E147: advanced Caduceus work, other modifications and an established research notebook. |
 | [OM SYSTEM OM-5](om5.md) | Original E144: several projects have distinct experiments. Mark II results do not apply. |

@@ -1,0 +1,35 @@
+schema_version: 1
+records:
+- type: capability
+  id: capability.epl3-fovea-loader
+  title: E-PL3 code loaded from the card, fovea loader
+  summary: After one flash, the loader runs FOVEA.BIN from the card root at every normal boot; a cable-started boot skips the plugin.
+  source_refs:
+  - source.fovea.readme
+  - source.fovea.sdk
+  - source.fovea.loader-patch
+  topics:
+  - patching
+  last_reviewed: '2026-12-06'
+  camera_id: camera.epl3
+  firmware_id: firmware.epl3-1600
+  project_id: project.fovea
+  mod_build: fovea-loader (epl3/fovea-loader v3, FNL2 header)
+  feature_id: feature.loader.card
+  assertion: With the fovea loader on firmware 1.6, a normal boot reads C:\FOVEA.BIN, checks its FNL2 header,
+    checksum and model and runs it in its own task; without the file the camera behaves as stock.
+  availability: experimental-branch
+  implementation: reported
+  evidence_refs:
+  - evidence.epl3-fovea-loader
+  contradicting_refs: []
+  limitations:
+  - No release; users build the patched update file from the repository and a stock file they supply.
+  - Reported in the SDK status table; the hash of the flashed loader and the steps are not published, and refused
+    broken images are simulator-tested only.
+  - The status table's loader hash is the renamed loader of 2026-11-26, whose code bytes are unchanged; it does not say
+    whether the camera runs predate the rename.
+  - A payload runs with full firmware rights and is not isolated; removing the card undoes nothing a payload saved to
+    flash, EEPROM or settings.
+  - The OK-held card update runs before the loader, so reflashing stock from the card stays available; a PC update
+    with FOVEA.BIN on the card must be avoided.

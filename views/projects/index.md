@@ -181,6 +181,23 @@ Latest: v94, 24 Nov 2026
 
 <div class="project-card" markdown="1">
 
+[fovea](fovea.md){ .card-title }
+
+Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
+
+Card-loaded plugins · Film looks · Looks fitted to Lightroom presets
+{ .card-features }
+
+For: PEN E-PL3, OM-D E-M10 Mark II
+{ .card-cameras }
+
+Mod
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [OM-3 downstream experiments](camera-stuff.md){ .card-title }
 
 A downstream OM-3 fork for trying fixes before sending them upstream.
