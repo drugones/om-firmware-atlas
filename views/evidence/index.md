@@ -16,6 +16,13 @@ Individual observations from physical cameras, emulators and code inspection, wi
 - [E-M10 Mark II fenykl settings tab: maintainer's camera](em10-ii-fenykl-settings-tab.md) · Camera test · reported working · 20 Nov 2026
 - [E-M10 Mark II fenykl loader: maintainer's camera](em10-ii-fenykl-loader-current.md) · Camera test · reported working · 20 Nov 2026
 
+## OM-D E-M10 Mark IV
+
+- [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](em10-iv-caduceus-ladder.md) · Camera test · reported working · 5 Dec 2026
+- [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](em10-iv-caduceus-both-base-curve.md) · Camera test · reported working · 5 Dec 2026
+- [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](em10-iv-caduceus-v010-art.md) · Camera test · reported working · 4 Dec 2026
+- [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](em10-iv-caduceus-color-creator-gates.md) · Camera test · reported working · 4 Dec 2026
+
 ## OM-D E-M5 Mark III
 
 - [E-M5 III 1.7: Color / Monochrome Profile editor on the camera](em5-iii-profile-editor-camera.md) · Camera test · reported working · 21 Nov 2026

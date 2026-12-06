@@ -9,6 +9,7 @@ Stock firmware versions that catalogued work starts from. A version number alone
 | [E-M1 Mark III firmware 1.6, build 1600](em1-iii-1600.md) | Stock update file OLY_E_139_1600_0000_0000.BIN, the input the E-M1 III mod builder downloads and checks. |
 | [E-M10 firmware 1.4, build 1400](em10-1400.md) | Stock update file OLY_E_113_1400_0000_0000.BIN, 70,254,592 bytes; the only input om10mi-mods patches. |
 | [E-M10 Mark II firmware 1.4, build 1400](em10-ii-1400.md) | Stock update file OLY_E_120_1400_0000_0000.BIN, 69,599,232 bytes; the only input fenykl's loader patch applies to. |
+| [E-M10 Mark IV firmware 1.1, build 1100](em10-iv-1100.md) | Stock update file OLY_E_140_1100_0000_0000.BIN, 111,017,984 bytes; the only input Caduceus for E-M10 Mark IV builds from. |
 | [E-M5 Mark III firmware 1.7, build 1700](em5-iii-1700.md) | Stock update file OLY_E_137_1700_0000_0000.BIN; the notes' addresses refer to its MN103 main program. |
 | [ep7 firmware 1.1, build 1100](ep7-1100.md) | The guide separates container and runtime mappings; full digest is not imported. |
 | [E-PL3 firmware 1.6, build 1600](epl3-1600.md) | Stock update file OLY_E_086_1600_0000_0000.BIN, 46,596,160 bytes; the input the fovea loader patch applies to. |

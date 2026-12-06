@@ -51,8 +51,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em10-iv.yaml": {
-      "approx_tokens": 119,
-      "bytes": 476,
+      "approx_tokens": 138,
+      "bytes": 552,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em10.yaml": {
@@ -103,6 +103,11 @@
     "records/capabilities/em10-ii/em10-ii-fenykl.yaml": {
       "approx_tokens": 768,
       "bytes": 3072,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/capabilities/em10-iv/em10-iv-caduceus.yaml": {
+      "approx_tokens": 614,
+      "bytes": 2455,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/capabilities/em10/em10-v56-hsl.yaml": {
@@ -220,6 +225,11 @@
       "bytes": 1320,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/evidence/caduceus-em10-iv.yaml": {
+      "approx_tokens": 1483,
+      "bytes": 5929,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/evidence/caduceus-om3-emu.yaml": {
       "approx_tokens": 546,
       "bytes": 2183,
@@ -295,6 +305,11 @@
       "bytes": 716,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/firmware/em10-iv/em10-iv-1100.yaml": {
+      "approx_tokens": 183,
+      "bytes": 732,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/firmware/em10/em10-1400.yaml": {
       "approx_tokens": 158,
       "bytes": 631,
@@ -340,9 +355,14 @@
       "bytes": 531,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/projects/caduceus-em10-iv.yaml": {
+      "approx_tokens": 1553,
+      "bytes": 6210,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/projects/caduceus-ep7.yaml": {
-      "approx_tokens": 4117,
-      "bytes": 16466,
+      "approx_tokens": 4144,
+      "bytes": 16574,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om3.yaml": {
@@ -433,6 +453,11 @@
     "records/projects/omkit.yaml": {
       "approx_tokens": 1921,
       "bytes": 7684,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/caduceus-em10-iv.yaml": {
+      "approx_tokens": 927,
+      "bytes": 3707,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/db.yaml": {

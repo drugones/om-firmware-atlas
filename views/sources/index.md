@@ -6,6 +6,11 @@ Every source the Atlas cites, with its revision and when it was last checked.
 
 | Entry | What you will find |
 |---|---|
+| [Caduceus for E-M10 Mark IV address map, E140 1.1](cem10iv.address-map.md) | Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis. |
+| [Caduceus for E-M10 Mark IV hardware test log](cem10iv.hardware.md) | Phase 4 camera steps 1 to 6 with package hashes, the v0.1.0 release gates, and the 31-look, combined-build and base-curve follow-ups. |
+| [Caduceus for E-M10 Mark IV install guide](cem10iv.install.md) | Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features of current builds. |
+| [Caduceus for E-M10 Mark IV overview](cem10iv.readme.md) | Release status, what the port does, supported body and firmware, build, flash and restore steps, the verification table and the roadmap. |
+| [Caduceus for E-M10 Mark IV v0.1.0 release notes](cem10iv.v010.md) | Highlights, build command, release-candidate hashes, verification status and known issues of v0.1.0, read at its tag. |
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
 | [db firmware support server, v0.4.7 notes and feature catalogue](db.catalog047.md) | The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5 Mark II features on 2026-12-02. |
 | [db firmware support server, 0.4.8 notes](db.catalog048.md) | The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest release by the support server on 2026-12-05, when no GitHub tag or release for it existed. |

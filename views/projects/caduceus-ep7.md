@@ -44,7 +44,7 @@ The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.
 
 ### OM-D E-M10 Mark IV { #for-em10-iv }
 
-**For this camera:** No build for this camera. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports; nothing has been ported.
+**For this camera:** No build for this camera in this repository. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports. hessius's separate port, Caduceus for E-M10 Mark IV, has a release for firmware 1.1.
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -528,7 +528,7 @@ Beta. The author warns that flashing modified firmware can crash or brick the ca
 
 ## Related work
 
-[Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
+[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md), [Caduceus for OM-3](caduceus-om3.md), [Olympus firmware research](oly-fw-analysis.md). These links do not assign ownership or imply identical implementations.
 
 ## Research notes
 

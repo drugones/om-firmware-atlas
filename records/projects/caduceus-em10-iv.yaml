@@ -1,0 +1,123 @@
+schema_version: 1
+records:
+- type: project
+  id: project.caduceus-em10-iv
+  title: Caduceus for E-M10 Mark IV
+  summary: A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested.
+  source_refs:
+  - source.cem10iv.readme
+  - source.cem10iv.install
+  - source.cem10iv.v010
+  - source.cem10iv.hardware
+  - source.cem10iv.address-map
+  topics:
+  - colour
+  - interfaces
+  - patching
+  last_reviewed: '2026-12-06'
+  url: https://github.com/hessius/Caduceus-EM10IV
+  kind: mod
+  camera_ids:
+  - camera.em10-iv
+  contribution_home: https://github.com/hessius/Caduceus-EM10IV/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.om-emu
+  - project.caduceus-om3
+  - project.caduceus-om5-tadejs
+  status_summary: v0.1.0 (2026-12-04) is the current release, built locally from the official 1.1 file. Its log
+    reports the ART build (Gate A) and a Color Creator build (Gates B and C) passing on one E-M10 Mark IV on
+    2026-12-04. The combined entry point and the base curve and LCD tint are in later development builds, with
+    user-reported functional passes on 2026-12-05 but no full gate. IR swap is emulator-only.
+  tagline: Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
+  description:
+  - hessius's port brings Caduceus for the PEN E-P7 by cakelesscoder to the OM-D E-M10 Mark IV (E140) on firmware
+    1.1, with research and tooling credited to om-emu, Caduceus for E-M1 II, Caduceus for OM-3 and tadejs's OM-5
+    port. Every E140 address was located again for this body; none were copied from the E-P7.
+  - Film looks come from the shared Caduceus LOOKS.BIN file in EM10MOD on the card, loaded at boot; a missing or
+    corrupt file falls back to stock. Each look applies 12-sector HSL, a v4 colour matrix and a Blacks/Whites tone
+    curve to the JPEG; the ORF raw is left untouched. Looks appear in the 31 ART Filter slots with their names, or on
+    the Color Creator hue wheel.
+  - The release changes only the main 0x100 component and ships a stock restore file for it. The camera was taken
+    through a six-step ladder, from a stock update and restore to harmless text, data and hook steps, before the
+    film looks were flashed.
+  goals:
+  - One build with a selectable film-look entry point (ART Filter, Color Creator or both).
+  - Extended look effects such as split toning, grain, bloom, clarity and halation.
+  - Features inherited from other Caduceus ports, video unlocks such as Clean HDMI, and a public-beta installer.
+  maintainers:
+  - label: hessius
+    url: https://github.com/hessius
+  links:
+  - label: Install guide
+    url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/docs/INSTALL.md
+  - label: Hardware test log
+    url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/test_logs/phase4_hardware.md
+  - label: Roadmap tracker
+    url: https://github.com/hessius/Caduceus-EM10IV/issues/35
+  features:
+  - name: Film looks in the ART Filter menu
+    summary: Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's
+      name; unassigned slots keep the stock effect.
+    camera_ids: &cem10iv
+    - camera.em10-iv
+    status: released
+    since: v0.1.0
+    source_ref: source.cem10iv.v010
+    capability_id: capability.em10-iv-caduceus-art-v010
+  - name: Film looks on the Color Creator wheel
+    summary: The hue wheel picks a look by index; hues past the last look keep stock Color Creator. A separate
+      source build in v0.1.0, with a white-balance tint fix for active looks.
+    camera_ids: *cem10iv
+    status: testing
+    source_ref: source.cem10iv.v010
+    capability_id: capability.em10-iv-caduceus-color-creator
+  - name: Shared LOOKS.BIN, loaded at boot
+    summary: The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is
+      once copied to EM10MOD. An E140 export target is offered upstream.
+    camera_ids: *cem10iv
+    status: released
+    since: v0.1.0
+    source_ref: source.cem10iv.readme
+  - name: ART Filter and Color Creator together
+    summary: Development builds can put the looks in both places; a user-reported functional pass, without a full
+      edge and stress gate.
+    camera_ids: *cem10iv
+    status: testing
+    source_ref: source.cem10iv.hardware
+  - name: Per-look base curve and LCD tint trim
+    summary: Applies each look's base curve and trims the LCD's green or magenta cast. In default development builds
+      after v0.1.0; a user-reported visual check passed.
+    camera_ids: *cem10iv
+    status: testing
+    source_ref: source.cem10iv.hardware
+  - name: Infrared R/B swap
+    summary: An opt-in swap of red and blue for infrared-converted bodies. Emulator-only; not for a normal camera.
+    camera_ids: *cem10iv
+    status: in-development
+    source_ref: source.cem10iv.install
+  - name: Diagnostic log
+    summary: With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is written.
+    camera_ids: *cem10iv
+    status: released
+    since: v0.1.0
+    source_ref: source.cem10iv.v010
+  releases:
+  - tag: v0.1.0
+    title: Caduceus for OM-D E-M10 Mark IV v0.1.0
+    date: '2026-12-04'
+    url: https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0
+    prerelease: false
+    camera_ids: *cem10iv
+    installation:
+      camera.em10-iv:
+        firmware_id: firmware.em10-iv-1100
+        url: https://github.com/hessius/Caduceus-EM10IV/blob/0c205a57ab4f5c5076072f9cd986fdc6dc1e1432/docs/INSTALL.md
+    highlights:
+    - Film looks from LOOKS.BIN in the 31 ART Filter slots with their names, loaded at boot with silent stock fallback.
+    - Color Creator looks as a separate source build; a stock restore file for the one modified component.
+    - The release log reports Gates A, B and C passing on one camera on 2026-12-04.
+    warning: Build it yourself from the official 1.1 file; never flash it on another body. Monochrome looks and
+      grain, halation and other overlays are not applied, and the release's diagnostic sample LOOKS.BIN is not a
+      film pack.
+    source_ref: source.cem10iv.v010

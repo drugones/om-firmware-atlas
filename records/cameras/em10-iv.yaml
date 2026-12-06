@@ -3,12 +3,13 @@ records:
 - type: camera
   id: camera.em10-iv
   title: Olympus OM-D E-M10 Mark IV
-  summary: 'E140: port/signature research and emulator coverage; no physical feature report imported.'
+  summary: 'E140: a Caduceus port with a camera-tested release for firmware 1.1, plus emulator coverage and port research.'
   source_refs:
   - source.ep7.bodies
   - source.emu.readme
+  - source.cem10iv.readme
   topics: []
-  last_reviewed: '2026-11-17'
+  last_reviewed: '2026-12-06'
   aliases:
   - E-M10 IV
   - E-M10 Mark IV
@@ -18,5 +19,6 @@ records:
   - E140
   project_ids:
   - project.caduceus-ep7
+  - project.caduceus-em10-iv
   - project.om-emu
-  coverage: discovery-only
+  coverage: initial-review

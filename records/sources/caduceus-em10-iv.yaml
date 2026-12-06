@@ -1,0 +1,83 @@
+schema_version: 1
+records:
+- type: source
+  id: source.cem10iv.readme
+  title: 'Caduceus for E-M10 Mark IV overview'
+  summary: 'Release status, what the port does, supported body and firmware, build, flash and restore steps, the verification table and the roadmap.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/README.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  locator: README.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.install
+  title: 'Caduceus for E-M10 Mark IV install guide'
+  summary: 'Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features of current builds.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/docs/INSTALL.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  locator: docs/INSTALL.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.v010
+  title: 'Caduceus for E-M10 Mark IV v0.1.0 release notes'
+  summary: 'Highlights, build command, release-candidate hashes, verification status and known issues of v0.1.0, read at its tag.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/0c205a57ab4f5c5076072f9cd986fdc6dc1e1432/docs/RELEASE_NOTES.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 0c205a57ab4f5c5076072f9cd986fdc6dc1e1432
+  locator: docs/RELEASE_NOTES.md (tag v0.1.0)
+  tracked_ref: v0.1.0
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.hardware
+  title: 'Caduceus for E-M10 Mark IV hardware test log'
+  summary: 'Phase 4 camera steps 1 to 6 with package hashes, the v0.1.0 release gates, and the 31-look, combined-build and base-curve follow-ups.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/test_logs/phase4_hardware.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  locator: port/docs/test_logs/phase4_hardware.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.cem10iv.address-map
+  title: 'Caduceus for E-M10 Mark IV address map, E140 1.1'
+  summary: 'Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis.'
+  source_refs: []
+  topics: []
+  last_reviewed: '2026-12-06'
+  url: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/address_map.md
+  source_kind: github-file
+  upstream_repo: hessius/Caduceus-EM10IV
+  revision: 1c93da53ba44b391168d9a6b3f6b0b29ea76ba96
+  locator: port/docs/address_map.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

@@ -6,6 +6,7 @@ Open only the matching route.
 
 | Route | Scope |
 |---|---|
+| [Caduceus for E-M10 Mark IV](caduceus-em10-iv.md) | A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested. |
 | [Caduceus for E-P7](caduceus-ep7.md) | E-P7 modifications and shared-panel/port research. |
 | [Caduceus for OM-3](caduceus-om3.md) | OM-3 looks, colour editing, persistence and research. |
 | [Caduceus for OM-5](caduceus-om5.md) | Separate original OM-5 and Mark II work, strict builders and failures. |

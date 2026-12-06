@@ -1,0 +1,135 @@
+schema_version: 1
+records:
+- type: evidence
+  id: evidence.em10-iv-caduceus-ladder
+  title: 'E-M10 Mark IV Caduceus safety ladder, steps 1 to 6'
+  summary: The log reports the stock update and 0x100 restore, text, data and hook steps and the first film-look build passing on the camera.
+  source_refs:
+  - source.cem10iv.hardware
+  topics:
+  - patching
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  firmware_id: firmware.em10-iv-1100
+  project_id: project.caduceus-em10-iv
+  mod_build: mvp_film_sims (Phase 4 step 6)
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: reported-hash
+  package_sha256: 19e53e8d93c2180ec1a604bd546d2105c739f6ce8823de343d68dc194e532aa1
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-05'
+  tested_on: null
+  procedure: Flashed in order through OK + Power - the official 1.1 file over 1.0, a single-component 0x100 stock
+    restore, a firmware-screen text change, a data change, a no-op half-press hook, then the film-look build - with
+    the restore between steps.
+  coverage:
+  - The full stock file updated body 1.0 to 1.1 and the single-component 0x100 restore booted cleanly.
+  - Code and strings placed in section tails ran; the data step gave a 2-hour movie limit.
+  - The film-look build fell back to stock without EM10MOD, loaded a v4 LOOKS.BIN and changed JPEGs while the ORF
+    stayed untouched; JPEGs showed a rosy tint on yellow wood, attributed to Color Creator's own matrix.
+  limitations:
+  - The steps span 2026-12-01 to 2026-12-05 without a date per step.
+  - Each step has its own package hash in the log; the one recorded here is step 6.
+  - One camera; not reproduced by the Atlas.
+  assumptions:
+  - reported_on is the last date of the log's range.
+- type: evidence
+  id: evidence.em10-iv-caduceus-v010-art
+  title: 'E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A'
+  summary: The tester reports Gate A passing on the v0.1.0 ART build with no crash, freeze or corruption.
+  source_refs:
+  - source.cem10iv.hardware
+  - source.cem10iv.v010
+  topics:
+  - colour
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  firmware_id: firmware.em10-iv-1100
+  project_id: project.caduceus-em10-iv
+  mod_build: v0.1.0
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: reported-hash
+  package_sha256: 4342ea577cc57bfba641d390b65f2760f0a93c6a8e0179e122906aa10a75a90a
+  expected_package_sha256: 4342ea577cc57bfba641d390b65f2760f0a93c6a8e0179e122906aa10a75a90a
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-04'
+  tested_on: '2026-12-04'
+  procedure: null
+  coverage:
+  - Gate A of the hardware release checklist passed on the ART build.
+  - An earlier ART build (34ea206e…) is reported with all 31 slots, names and initials and stock fallback.
+  limitations:
+  - The log records the outcome only; the gate's steps are in the project's checklist, not in the report.
+  - Gate C ran on the Color Creator build, not on this build.
+  - One tester and one camera; not reproduced by the Atlas.
+  assumptions: []
+- type: evidence
+  id: evidence.em10-iv-caduceus-color-creator-gates
+  title: 'E-M10 Mark IV Caduceus Color Creator build: release Gates B and C'
+  summary: The tester reports a Color Creator build with a 12-look pack passing Gate B and the edge and stress Gate C.
+  source_refs:
+  - source.cem10iv.hardware
+  topics:
+  - colour
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  firmware_id: firmware.em10-iv-1100
+  project_id: project.caduceus-em10-iv
+  mod_build: v0.1.0 Color Creator (--ux color_creator)
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: reported-hash
+  package_sha256: 9929af2bc79786ec55ab44f293fa6a376f400778d47f75be2eb5b106056335f2
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-04'
+  tested_on: '2026-12-04'
+  procedure: null
+  coverage:
+  - Gate B (more than four looks, a 12-look pack) and Gate C (edge and stress) passed with no crash, freeze or
+    corruption.
+  - A 31-look pack is reported applied on the latest Color Creator build the same day, without a captured hash.
+  limitations:
+  - The 32-look pack is emulator-only.
+  - One tester and one camera; not reproduced by the Atlas.
+  assumptions: []
+- type: evidence
+  id: evidence.em10-iv-caduceus-both-base-curve
+  title: 'E-M10 Mark IV Caduceus combined build with base curve and LCD tint'
+  summary: The tester reports looks in both ART and Color Creator, each look's base curve and the LCD tint trim working on a development build.
+  source_refs:
+  - source.cem10iv.hardware
+  topics:
+  - colour
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  firmware_id: firmware.em10-iv-1100
+  project_id: project.caduceus-em10-iv
+  mod_build: caduceus_both + feature_base_curve + feature_lcd_tint
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: reported-hash
+  package_sha256: 02ac3a2178a86f78dbda83d64bdfc3b3b427a1f44675f5f3863d076d49096f86
+  expected_package_sha256: null
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-05'
+  tested_on: '2026-12-05'
+  procedure: A seven-look pack differing only in base curve, checked in Color Creator C1 to C7 and ART slots 0 to 3,
+    with Monitor Adjust.
+  coverage:
+  - Boot, ART and Color Creator looks, the base curves in both and Monitor Adjust passed.
+  - A combined build without these features (workspace hash 3e5f1a2a…, flashed hash not captured) is reported
+    working in both entry points on the same day.
+  limitations:
+  - A functional visual check, not a full Gate A, B or C pass; no LCD measurements or long-run stress.
+  - The current default builds add a quick-menu label fix, so their hash differs from the tested package.
+  - IR swap was not in the tested build.
+  - One tester and one camera; not reproduced by the Atlas.
+  assumptions: []
