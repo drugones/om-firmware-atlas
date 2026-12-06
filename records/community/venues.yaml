@@ -42,3 +42,42 @@ records:
   - project.caduceus-om5
   link_state: linked-not-joined
   checked_on: '2026-11-17'
+- type: community
+  id: community.firmware-hero
+  title: Firmware Hero (Caduceus OM-3 tracker)
+  summary: Independent community project tracker covering Caduceus for OM-3 updates.
+  source_refs:
+  - source.community.firmware-hero
+  - source.caduceus-discord.general
+  topics:
+  - community
+  last_reviewed: '2026-12-06'
+  url: https://firmwarehero.com/projects/caduceus-om3
+  platform: other
+  scope: Third-party release and project tracker; check the upstream GitHub repository for authoritative release files and hashes.
+  listing_basis: community-reported
+  access: public-content
+  project_ids:
+  - project.caduceus-om3
+  link_state: reachable
+  checked_on: '2026-12-06'
+- type: community
+  id: community.om-recipes
+  title: OM Recipes
+  summary: Community directory for sharing OM System and Caduceus OM-3 film looks (note on Discord reports COLOR 1–4 looks currently parse as native profiles pending a firmware fix).
+  source_refs:
+  - source.community.om-recipes
+  - source.caduceus-discord.general
+  topics:
+  - community
+  - interfaces
+  last_reviewed: '2026-12-06'
+  url: https://om-recipes.com
+  platform: other
+  scope: Public recipe and look-sharing site; check LookLab and release notes for current card-format compatibility.
+  listing_basis: community-reported
+  access: public-content
+  project_ids:
+  - project.caduceus-om3
+  link_state: reachable
+  checked_on: '2026-12-06'
