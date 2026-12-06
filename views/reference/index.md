@@ -6,6 +6,10 @@ Compact, sourced facts that projects and agents reuse: named addresses for one e
 
 [Firmware builds](../firmware/index.md) · [Known hazards](#trouble-spots) · [Diagnose by symptom](#diagnose-by-symptom) · [Stock features](#built-in-features-by-build) · [Platform comparison](#platform-by-build)
 
+<div class="draft-filter" data-draft-filter hidden>
+  <label><input type="checkbox" data-draft-toggle checked> Show unverified Discord drafts</label>
+</div>
+
 ## Trouble spots
 
 | Rule | Cameras | Status |

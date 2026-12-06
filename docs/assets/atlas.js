@@ -200,4 +200,26 @@
     }, { rootMargin: '-72px 0px -60% 0px' });
     headings.forEach(function (h) { observer.observe(h); });
   }
+
+  /* Filter unverified Discord drafts in reference indexes. */
+  var draftFilter = document.querySelector('[data-draft-filter]');
+  var draftToggle = document.querySelector('[data-draft-toggle]');
+  var draftMarks = Array.prototype.slice.call(document.querySelectorAll('[data-review-status="draft"]'));
+  if (draftFilter && draftToggle && draftMarks.length) {
+    draftFilter.hidden = false;
+    draftToggle.addEventListener('change', function () {
+      var show = draftToggle.checked;
+      draftMarks.forEach(function (mark) {
+        var cell = mark.closest('td');
+        var row = mark.closest('tr');
+        if (mark.classList.contains('draft-mark') && cell) {
+          Array.prototype.slice.call(cell.childNodes).forEach(function (node) {
+            if (node.nodeType === 1) node.classList.toggle('is-draft-hidden', !show);
+          });
+        } else if (row) {
+          row.classList.toggle('is-draft-hidden', !show);
+        }
+      });
+    });
+  }
 })();

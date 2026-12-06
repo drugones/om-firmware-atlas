@@ -520,7 +520,14 @@ kbd {
 .pill-released { color: #5fd39a; border-color: rgba(95, 211, 154, .35); background: rgba(95, 211, 154, .1); }
 .pill-beta, .pill-testing { color: var(--cool); border-color: color-mix(in srgb, var(--cool) 35%, transparent); background: color-mix(in srgb, var(--cool) 10%, transparent); }
 .pill-alpha, .pill-in-development { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); }
+.pill-draft { color: #e5a93b; border-style: dashed; border-color: rgba(229, 169, 59, .55); background: rgba(229, 169, 59, .1); }
+.draft-mark { font: 500 11px/1.2 var(--mono); color: #e5a93b; white-space: nowrap; }
+.draft-filter { margin: .6rem 0 1.2rem; font-size: .9rem; color: var(--muted); }
+.draft-filter label { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; }
+.is-draft-hidden { display: none !important; }
 :root[data-theme="light"] .pill-released { color: #1f7a4d; border-color: rgba(31, 122, 77, .3); background: rgba(31, 122, 77, .08); }
+:root[data-theme="light"] .pill-draft, :root[data-theme="light"] .draft-mark { color: #8c5a00; border-color: rgba(140, 90, 0, .4); }
+:root[data-theme="light"] .pill-draft { background: rgba(140, 90, 0, .08); }
 
 .feature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin: 1.2rem 0 2rem; }
 .feature-card { display: flex; flex-direction: column; padding: 16px 18px 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--panel); }

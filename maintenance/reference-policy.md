@@ -48,6 +48,7 @@ Agents and people working from different projects should add to the same entry, 
   - **Single source:** everything else.
 - **Disagreement is recorded, not overwritten.** If your result differs, add it to `conflicts` with its source. Compare build, method and date before deciding it is a real conflict.
 - **Promotion needs evidence.** A new emulator run does not make an entry camera-confirmed; only a physical-camera observation from a pinned source does.
+- **Discord leads stay `draft`.** A reference entry whose observations come only from `discord` sources must set `review_status: draft` (and may set `upstream_detail: null`). Draft entries render with a "Draft, unverified (Discord)" badge and never derive `camera-confirmed` or `corroborated` status (`disputed` still applies if `conflicts` is present). To verify a draft, cite a pinned upstream source or physical-camera test, add `upstream_detail`, and flip `review_status` to `verified` (or remove it).
 
 ## Size limits
 
