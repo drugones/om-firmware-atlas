@@ -7,6 +7,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | Entry | What you will find |
 |---|---|
 | [Caduceus Discord server](caduceus-discord.md) | Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels. |
+| [Caduceus Discord —](caduceus-discord.central-repo.md) | Public |
 | [Caduceus Discord —](caduceus-discord.dev-general.md) | Public |
 | [Caduceus Discord —](caduceus-discord.general.md) | Public |
 | [Caduceus Discord —](caduceus-discord.other-firmware.md) | Public |

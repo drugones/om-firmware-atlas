@@ -7,9 +7,9 @@ The firmware has no cross-core way to publish code changes; other cores can keep
 **Category:** hazard · <span class="pill pill-planned">Single source</span>
 { .facts }
 
-**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md)
+**Build:** [E-M10 Mark II firmware 1.4, build 1400](../firmware/em10-ii-1400.md), [E-M5 Mark III firmware 1.7, build 1700](../firmware/em5-iii-1700.md) · **Cameras:** [Olympus OM-D E-M10 Mark II](../cameras/em10-ii.md), [Olympus OM-D E-M5 Mark III](../cameras/em5-iii.md)
 
-After a write through the uncached alias, write the D-cache back and invalidate the I-cache of the core that patched. For an entry another core may run, keep the patched bytes in one aligned 8-byte line, patch while no other core can be inside it, and pass that core's calls through.
+After a write through the uncached alias, write the D-cache back and invalidate the I-cache of the core that patched. For an entry another core may run, keep the patched bytes in one aligned 8-byte line, patch while no other core can be inside it, and pass that core's calls through; a base-image stub could also flush other cores.
 
 > **What happens:** A core with a stale line runs old code, or a half-written jump if the patched bytes span two lines.
 
@@ -18,6 +18,7 @@ After a write through the uncached alias, write the D-cache back and invalidate 
 ## Observations
 
 - **Static analysis** ([fenykl](../projects/fenykl.md)): No cross-core publication protocol found in the E-M10 Mark II 1.4 firmware; the hook rules follow from it. Source: [fenykl plugin SDK](../sources/fenykl.sdk.md).
+- **Static analysis**: [inference] Code on other MN103 cores may not see runtime patches applied by CPU0 unless a base-image stub flushes their caches. Source: [Caduceus Discord —](../sources/caduceus-discord.dev-general.md) (nsud, 2026-11-22).
 
 **[Full detail upstream](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#hooks)**
 
@@ -25,5 +26,6 @@ After a write through the uncached alias, write the D-cache back and invalidate 
 
 - [fenykl plugin SDK](../sources/fenykl.sdk.md)
 - [fenykl firmware symbol table for E-M10 Mark II 1.4](../sources/fenykl.fwapi.md)
+- [Caduceus Discord —](../sources/caduceus-discord.dev-general.md)
 
-[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-11-21.
+[Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-12-06.

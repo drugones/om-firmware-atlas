@@ -70,6 +70,8 @@ Results belong to the named project and package. Emulator output does not establ
 - [Uncached DRAM alias rule](../reference/em10-ii-1400.uncached-alias.md)
 - [End of startup stage Usr3](../reference/em10-ii-1400.usr3-end.md)
 - [Stop card writes once a USB cable has been seen](../reference/hazard.card-writes-under-usb-storage.md)
+- [Reuse a dormant menu slot rather than growing fixed-length menu arrays](../reference/hazard.menu-array-length-loops.md)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](../reference/hazard.runtime-loader-after-boot-layout.md)
 - [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md)
 - [Block, never spin, at or above the watchdog task's priority](../reference/hazard.spin-starves-watchdog.md)
 - [A code patch refreshes only the patching core's I-cache](../reference/hazard.stale-icache-other-cores.md)

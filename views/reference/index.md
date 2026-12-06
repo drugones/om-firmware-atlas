@@ -19,21 +19,27 @@ Compact, sourced facts that projects and agents reuse: named addresses for one e
 | [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md) | OM-D E-M10 Mark II | Single source |
 | [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md) | PEN E-PM2 | Single source |
 | [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md) | OM-3, OM-5 Mark II, PEN-F | Camera-confirmed |
 | [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md) | OM-D E-M1 Mark III | Camera-confirmed |
+| [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md) | PEN-F | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md) | PEN E-PM2 | Camera-confirmed |
 | [Never write to the logical flash range](hazard.logical-flash-writes.md) | PEN E-P7, OM-D E-M5 Mark III | Corroborated |
+| [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md) | OM-D E-M10 Mark II | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md) | OM-3 | Camera-confirmed |
+| [Do not remap the power lever without handling the hardware power-on state](hazard.power-lever-remap.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Never CPU-read an image buffer through its raw descriptor address](hazard.raw-image-buffer-read.md) | PEN E-P7 | Camera-confirmed |
 | [Gate on section initialisation, not on the load request](hazard.ready-not-requested.md) | OM-5 Mark II, OM-3 | Disputed |
+| [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md) | OM-D E-M5 Mark III, OM-D E-M10 Mark II | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Only call code in a section that has already loaded](hazard.section-load-order.md) | PEN E-P7, OM-3, OM-D E-M5 Mark III, OM-D E-M10 Mark II, PEN E-PM2 | Camera-confirmed |
 | [Keep work done with interrupts masked short](hazard.short-masked-windows.md) | OM-3 | Corroborated |
 | [Block, never spin, at or above the watchdog task's priority](hazard.spin-starves-watchdog.md) | OM-D E-M10 Mark II | Single source |
-| [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md) | OM-D E-M10 Mark II | Single source |
+| [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md) | OM-D E-M10 Mark II, OM-D E-M5 Mark III | Single source |
 | [Keep patch state out of the loaded firmware image](hazard.state-in-loaded-image.md) | PEN E-P7, OM-5 Mark II | Camera-confirmed |
 | [A hung task does not trigger the watchdog](hazard.task-hang-no-reset.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Give added shooting states a handler for every event they can receive](hazard.unhandled-state-event.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Never write into the unprotected bootloader region](hazard.unprotected-bootloader.md) | OM-5 Mark II | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Leave the compressed section holding the card updater stock](hazard.updater-section-stock.md) | OM-5 Mark II | Single source |
 | [Remove a card-loaded payload before a PC firmware update](hazard.usb-update-with-card-payload.md) | OM-D E-M10 Mark II | Single source |
 | [Align structures with 32-bit fields to four bytes](hazard.word-alignment.md) | PEN-F | Camera-confirmed |
@@ -47,8 +53,10 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md): PEN E-PM2 (single source)
 - [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md): OM-3, OM-5 Mark II, PEN-F (camera-confirmed)
+- [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md): PEN-F (draft, unverified (discord))
 - [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md): PEN E-PM2 (camera-confirmed)
 - [Gate on section initialisation, not on the load request](hazard.ready-not-requested.md): OM-5 Mark II, OM-3 (disputed)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md): OM-D E-M5 Mark III, OM-D E-M10 Mark II (draft, unverified (discord))
 - [Only call code in a section that has already loaded](hazard.section-load-order.md): PEN E-P7, OM-3, OM-D E-M5 Mark III, OM-D E-M10 Mark II, PEN E-PM2 (camera-confirmed)
 - [Block, never spin, at or above the watchdog task's priority](hazard.spin-starves-watchdog.md): OM-D E-M10 Mark II (single source)
 - [Keep patch state out of the loaded firmware image](hazard.state-in-loaded-image.md): PEN E-P7, OM-5 Mark II (camera-confirmed)
@@ -65,16 +73,19 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md): OM-D E-M5 Mark III (camera-confirmed)
+- [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
 - [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md): OM-D E-M1 Mark III (camera-confirmed)
+- [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Never CPU-read an image buffer through its raw descriptor address](hazard.raw-image-buffer-read.md): PEN E-P7 (camera-confirmed)
 - [Block, never spin, at or above the watchdog task's priority](hazard.spin-starves-watchdog.md): OM-D E-M10 Mark II (single source)
-- [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md): OM-D E-M10 Mark II (single source)
+- [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md): OM-D E-M10 Mark II, OM-D E-M5 Mark III (single source)
 - [Keep patch state out of the loaded firmware image](hazard.state-in-loaded-image.md): PEN E-P7, OM-5 Mark II (camera-confirmed)
 - [Align structures with 32-bit fields to four bytes](hazard.word-alignment.md): PEN-F (camera-confirmed)
 
 <a id="freeze"></a>
 **Freezes until the battery is pulled**
 
+- [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
 - [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Keep work done with interrupts masked short](hazard.short-masked-windows.md): OM-3 (corroborated)
 - [A hung task does not trigger the watchdog](hazard.task-hang-no-reset.md): OM-D E-M5 Mark III (camera-confirmed)
@@ -84,15 +95,24 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md): OM-D E-M10 Mark II (single source)
+- [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md): OM-3 (camera-confirmed)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md): OM-D E-M5 Mark III, OM-D E-M10 Mark II (draft, unverified (discord))
 - [Give added shooting states a handler for every event they can receive](hazard.unhandled-state-event.md): OM-D E-M5 Mark III (camera-confirmed)
 
 <a id="recovery-at-risk"></a>
 **Firmware update or recovery at risk**
 
+- [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md): PEN-F (draft, unverified (discord))
 - [Never write to the logical flash range](hazard.logical-flash-writes.md): PEN E-P7, OM-D E-M5 Mark III (corroborated)
+- [Never write into the unprotected bootloader region](hazard.unprotected-bootloader.md): OM-5 Mark II (draft, unverified (discord))
 - [Leave the compressed section holding the card updater stock](hazard.updater-section-stock.md): OM-5 Mark II (single source)
 - [Remove a card-loaded payload before a PC firmware update](hazard.usb-update-with-card-payload.md): OM-D E-M10 Mark II (single source)
+
+<a id="power-control"></a>
+**Cannot switch off cleanly or ignores power switch**
+
+- [Do not remap the power lever without handling the hardware power-on state](hazard.power-lever-remap.md): OM-3 (draft, unverified (discord))
 
 ## Built-in features by build
 
