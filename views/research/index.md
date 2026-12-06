@@ -24,6 +24,8 @@
 
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
+[PEN E-PL3 · E086](epl3.md){ data-names="Olympus PEN E-PL3|E-PL3|PEN Lite E-PL3|EPL3|E086|E086" }
+
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
 
 [OM-3 · E147](om3.md){ data-names="OM SYSTEM OM-3|OM-3|OM3|E147|E147" }
@@ -56,5 +58,6 @@
 ## Olympus PEN
 
 - [PEN E-P7](ep7.md) · E142
+- [PEN E-PL3](epl3.md) · E086
 - [PEN E-PM2](epm2.md) · E101
 - [PEN-F](pen-f.md) · E122

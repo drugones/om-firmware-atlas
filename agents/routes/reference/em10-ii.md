@@ -8,7 +8,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Rule | Status | Detail |
 |---|---|---|
-| Stop card writes once a USB cable has been seen | single-source | [d1] |
+| Stop card writes once a USB cable has been seen | camera-confirmed | [d1] |
 | Only call code in a section that has already loaded | camera-confirmed | [d2] |
 | Block, never spin, at or above the watchdog task's priority | single-source | [d3] |
 | A code patch refreshes only the patching core's I-cache | single-source | [d4] |

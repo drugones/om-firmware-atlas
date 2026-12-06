@@ -1,0 +1,114 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em10-iv-1100.image-processor
+  title: Image processor generation, E-M10 Mark IV 1.1
+  summary: 'Image processor generation for E-M10 Mark IV 1.1: TruePic VIII.'
+  source_refs:
+  - source.cem10iv.address-map
+  - source.cem10iv.hardware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: platform
+  camera_ids:
+  - camera.em10-iv
+  firmware_ids:
+  - firmware.em10-iv-1100
+  trait: trait.image-processor
+  value: TruePic VIII
+  note: Stated by the port's address map and hardware log, which use it to rule out phase-detect AF and Handheld
+    High Res Shot on this body.
+  observations:
+  - method: static-analysis
+    source_ref: source.cem10iv.address-map
+    project_id: project.caduceus-em10-iv
+    summary: The address map names the target body as TruePic VIII with an MN10300 AM33-2 main CPU.
+  conflicts: []
+  upstream_detail: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/address_map.md
+- type: reference
+  id: reference.em10-iv-1100.main-cpu
+  title: Main CPU, E-M10 Mark IV 1.1
+  summary: 'Main CPU for E-M10 Mark IV 1.1: MN103/AM33-2.'
+  source_refs:
+  - source.cem10iv.address-map
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: platform
+  camera_ids:
+  - camera.em10-iv
+  firmware_ids:
+  - firmware.em10-iv-1100
+  trait: trait.main-cpu
+  value: MN103/AM33-2
+  note: The port disassembles the main code as AM33-2. The number of cores is not stated.
+  observations:
+  - method: static-analysis
+    source_ref: source.cem10iv.address-map
+    project_id: project.caduceus-em10-iv
+    summary: Addresses verified with mn10300-elf-objdump in AM33-2 mode.
+  conflicts: []
+  upstream_detail: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/address_map.md
+- type: reference
+  id: reference.em10-iv-1100.main-code-base
+  title: Main code component 0x100 base, E-M10 Mark IV 1.1
+  summary: The main code component 0x100 runs from 0x60020020; the release patches only this component.
+  source_refs:
+  - source.cem10iv.address-map
+  - source.cem10iv.hardware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: layout
+  camera_ids:
+  - camera.em10-iv
+  firmware_ids:
+  - firmware.em10-iv-1100
+  address:
+    space: runtime-cached
+    value: '0x60020020'
+  note: The component is 26,214,336 bytes. Its nine sections are copied into RAM by the firmware's section loader;
+    a debug line from the camera showed all nine copied.
+  observations:
+  - method: static-analysis
+    source_ref: source.cem10iv.address-map
+    project_id: project.caduceus-em10-iv
+    summary: Base and size of the 0x100 component, with the section loader's descriptor table.
+  - method: physical-camera
+    source_ref: source.cem10iv.hardware
+    project_id: project.caduceus-em10-iv
+    summary: Code placed in section 3 and 6 tails ran on the camera, and the log line reported all nine sections copied.
+  conflicts: []
+  upstream_detail: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/address_map.md
+- type: reference
+  id: reference.em10-iv-1100.appevent-s1-hook
+  title: Half-press event hook site, E-M10 Mark IV 1.1
+  summary: A call inside the app event loop's 0x100/0x101 gate; Caduceus hooks it for its half-press trampoline.
+  source_refs:
+  - source.cem10iv.address-map
+  - source.cem10iv.hardware
+  topics:
+  - patching
+  last_reviewed: '2026-12-06'
+  category: hook-site
+  camera_ids:
+  - camera.em10-iv
+  firmware_ids:
+  - firmware.em10-iv-1100
+  address:
+    space: runtime-cached
+    value: '0x602d70a1'
+  note: The original call goes to the release-notice check at 0x602d71ce, and the event loop resumes at 0x602d70a6.
+    The E-P7 counterpart is at a different address.
+  observations:
+  - method: static-analysis
+    source_ref: source.cem10iv.address-map
+    project_id: project.caduceus-em10-iv
+    summary: Located by cross-matching with the E-P7 and disassembly.
+  - method: physical-camera
+    source_ref: source.cem10iv.hardware
+    project_id: project.caduceus-em10-iv
+    summary: The no-op hook step ran across repeated half presses, shooting modes, burst, video, playback and sleep.
+  conflicts: []
+  upstream_detail: https://github.com/hessius/Caduceus-EM10IV/blob/1c93da53ba44b391168d9a6b3f6b0b29ea76ba96/port/docs/address_map.md

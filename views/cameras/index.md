@@ -28,6 +28,8 @@ Choose your exact model to see its firmware projects and release status.
 
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
+[PEN E-PL3 · E086](epl3.md){ data-names="Olympus PEN E-PL3|E-PL3|PEN Lite E-PL3|EPL3|E086|E086" }
+
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
 
 [OM-3 · E147](om3.md){ data-names="OM SYSTEM OM-3|OM-3|OM3|E147|E147" }
@@ -129,9 +131,9 @@ E113 (2014): one mod built for firmware 1.4 and field-tested on one owner body; 
 E120
 { .model-code }
 
-E120: one card-loaded plugin project for firmware 1.4, tested by its maintainer on one body; distinct from the E-M10 Mark I and Mark IV.
+E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
-1 mod or port, none released yet
+2 mods or ports, none released yet
 { .card-meta }
 
 </div>
@@ -143,9 +145,9 @@ E120: one card-loaded plugin project for firmware 1.4, tested by its maintainer 
 E140
 { .model-code }
 
-E140: port/signature research and emulator coverage; no physical feature report imported.
+E140: a Caduceus port with a camera-tested release for firmware 1.1, plus emulator coverage and port research.
 
-1 mod or port, none released yet · discovery only
+2 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -180,6 +182,20 @@ E142
 E142: original Caduceus project and a documented Ghidra/REA setup.
 
 2 mods or ports, 2 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[PEN E-PL3](epl3.md){ .card-title }
+
+E086
+{ .model-code }
+
+E086: one card-loaded plugin project for firmware 1.6, with camera results reported by its developers; addresses do not carry over to other bodies.
+
+1 mod or port, none released yet
 { .card-meta }
 
 </div>
@@ -244,6 +260,18 @@ The mod-builder-1.24 set plus Saturation −2 as zero saturation, which the owne
 
 <div class="release-item" markdown="1">
 
+**OM-D E-M10 Mark IV**
+{ .release-model }
+
+[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.1.0](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0) · 4 Dec 2026
+{ .release-head }
+
+Film looks from LOOKS.BIN in the 31 ART Filter slots with their names, loaded at boot with silent stock fallback.
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **PEN E-PM2**
 { .release-model }
 
@@ -287,18 +315,6 @@ The Halo dial's yellow side now works on looks with a plain Glow- bloom; every o
 { .release-head }
 
 Quasi LUT gets the same controls on seven bodies, including the OM-5 Mark II: a Q1 to Q8 badge, a selection bar on hold Q plus dial, and a short-press overlay for LUT, base, grain and sharpness.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-5 Mark II**
-{ .release-model }
-
-[OMKit](../projects/omkit.md) · [v0.2.0](https://github.com/necrostaz/omkit/releases/tag/v0.2.0) · 27 Nov 2026
-{ .release-head }
-
-Bloom and Halation per film-look preset, on stills only; core 1.46, CREATPRF 1.6, FILMLOOK 1.13, which need this release's core.
 
 </div>
 

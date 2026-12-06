@@ -12,7 +12,7 @@ Compact, sourced facts that projects and agents reuse: named addresses for one e
 |---|---|---|
 | [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md) | OM-D E-M5 Mark III | Camera-confirmed |
-| [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md) | OM-D E-M10 Mark II | Single source |
+| [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md) | OM-D E-M10 Mark II, PEN E-PL3 | Camera-confirmed |
 | [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md) | PEN E-PM2 | Single source |
 | [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
@@ -79,7 +79,7 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 **Wrong picture, screen or card file**
 
 - [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md): OM-D E-M5 Mark III (camera-confirmed)
-- [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md): OM-D E-M10 Mark II (single source)
+- [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md): OM-D E-M10 Mark II, PEN E-PL3 (camera-confirmed)
 - [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md): OM-3 (camera-confirmed)
 - [Give added shooting states a handler for every event they can receive](hazard.unhandled-state-event.md): OM-D E-M5 Mark III (camera-confirmed)
 
@@ -107,16 +107,16 @@ What each stock firmware contains, before any project changes it. Absent means c
 
 Hardware and layout facts per stock firmware build.
 
-| | OM-D E-M10 Mark II 1.4 | OM-D E-M5 Mark III 1.7 | PEN E-P7 1.1 | PEN E-PM2 1.6 | OM-5 1.2 | OM-5 Mark II 1.1 | PEN-F 3.1 |
-|---|---|---|---|---|---|---|---|
-| Image processor generation |  | [TruePic VIII](em5-iii-1700.image-processor.md) |  | [TruePic VI](epm2-1600.image-processor.md) | [TruePic IX](om5-1200.image-processor.md) | [TruePic IX](om5-ii-1100.image-processor.md) |  |
-| Main CPU | [MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2](em10-ii-1400.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](em5-iii-1700.main-cpu.md) | [MN103/AM33-2, several cores](ep7-1100.main-cpu.md) | [MN103, two cores, uITRON](epm2-1600.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-1200.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-ii-1100.main-cpu.md) | [MN103, cores CPU0 to CPU2](pen-f-3101.main-cpu.md) |
-| ARM co-processor |  | [Cortex-A9, Linux 4.4](em5-iii-1700.arm-coprocessor.md) |  | [None](epm2-1600.arm-coprocessor.md) | [Cortex-A9, Linux 4.4](om5-1200.arm-coprocessor.md) | [Cortex-A9, Linux 5.10](om5-ii-1100.arm-coprocessor.md) |  |
-| Image memory class |  | [1 GB (image buffer map 924 MB)](em5-iii-1700.memory-class.md) |  |  | [1 GB (same buffer map span as the E-M5 III)](om5-1200.memory-class.md) | [1 GB (same layout as the OM-5)](om5-ii-1100.memory-class.md) |  |
-| Update file magic | [OE 12 00](em10-ii-1400.container-magic.md) | [OE 13 70](em5-iii-1700.container-magic.md) | [OE 14 20](ep7-1100.container-magic.md) | [OE 10 10](epm2-1600.container-magic.md) | [OE 14 40](om5-1200.container-magic.md) | [OE 14 80](om5-ii-1100.container-magic.md) |  |
-| Firmware blocks | [3](em10-ii-1400.firmware-blocks.md) | [5](em5-iii-1700.firmware-blocks.md) | [5](ep7-1100.firmware-blocks.md) | [4, plus an image-stabiliser tail](epm2-1600.firmware-blocks.md) | [5](om5-1200.firmware-blocks.md) | [5](om5-ii-1100.firmware-blocks.md) | [4](pen-f-3101.firmware-blocks.md) |
-| Main program compression |  | [None](em5-iii-1700.main-compression.md) |  | [None](epm2-1600.main-compression.md) | [Two LZ4 sections](om5-1200.main-compression.md) | [Two LZ4 sections](om5-ii-1100.main-compression.md) |  |
-| Wi-Fi chip |  | [CYW43455](em5-iii-1700.wifi-chip.md) |  |  | [CYW43455](om5-1200.wifi-chip.md) | [CYW43439](om5-ii-1100.wifi-chip.md) |  |
+| | OM-D E-M10 Mark II 1.4 | OM-D E-M10 Mark IV 1.1 | OM-D E-M5 Mark III 1.7 | PEN E-P7 1.1 | PEN E-PL3 1.6 | PEN E-PM2 1.6 | OM-5 1.2 | OM-5 Mark II 1.1 | PEN-F 3.1 |
+|---|---|---|---|---|---|---|---|---|---|
+| Image processor generation |  | [TruePic VIII](em10-iv-1100.image-processor.md) | [TruePic VIII](em5-iii-1700.image-processor.md) |  |  | [TruePic VI](epm2-1600.image-processor.md) | [TruePic IX](om5-1200.image-processor.md) | [TruePic IX](om5-ii-1100.image-processor.md) |  |
+| Main CPU | [MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2](em10-ii-1400.main-cpu.md) | [MN103/AM33-2](em10-iv-1100.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](em5-iii-1700.main-cpu.md) | [MN103/AM33-2, several cores](ep7-1100.main-cpu.md) | [MN10300 base ISA (no AM33), cores CPU0 and CPU1](epl3-1600.main-cpu.md) | [MN103, two cores, uITRON](epm2-1600.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-1200.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-ii-1100.main-cpu.md) | [MN103, cores CPU0 to CPU2](pen-f-3101.main-cpu.md) |
+| ARM co-processor |  |  | [Cortex-A9, Linux 4.4](em5-iii-1700.arm-coprocessor.md) |  |  | [None](epm2-1600.arm-coprocessor.md) | [Cortex-A9, Linux 4.4](om5-1200.arm-coprocessor.md) | [Cortex-A9, Linux 5.10](om5-ii-1100.arm-coprocessor.md) |  |
+| Image memory class |  |  | [1 GB (image buffer map 924 MB)](em5-iii-1700.memory-class.md) |  |  |  | [1 GB (same buffer map span as the E-M5 III)](om5-1200.memory-class.md) | [1 GB (same layout as the OM-5)](om5-ii-1100.memory-class.md) |  |
+| Update file magic | [OE 12 00](em10-ii-1400.container-magic.md) |  | [OE 13 70](em5-iii-1700.container-magic.md) | [OE 14 20](ep7-1100.container-magic.md) |  | [OE 10 10](epm2-1600.container-magic.md) | [OE 14 40](om5-1200.container-magic.md) | [OE 14 80](om5-ii-1100.container-magic.md) |  |
+| Firmware blocks | [3](em10-ii-1400.firmware-blocks.md) |  | [5](em5-iii-1700.firmware-blocks.md) | [5](ep7-1100.firmware-blocks.md) | [5](epl3-1600.firmware-blocks.md) | [4, plus an image-stabiliser tail](epm2-1600.firmware-blocks.md) | [5](om5-1200.firmware-blocks.md) | [5](om5-ii-1100.firmware-blocks.md) | [4](pen-f-3101.firmware-blocks.md) |
+| Main program compression |  |  | [None](em5-iii-1700.main-compression.md) |  |  | [None](epm2-1600.main-compression.md) | [Two LZ4 sections](om5-1200.main-compression.md) | [Two LZ4 sections](om5-ii-1100.main-compression.md) |  |
+| Wi-Fi chip |  |  | [CYW43455](em5-iii-1700.wifi-chip.md) |  |  |  | [CYW43455](om5-1200.wifi-chip.md) | [CYW43439](om5-ii-1100.wifi-chip.md) |  |
 
 ## Olympus OM-D E-M10 Mark II, E-M10 Mark II firmware 1.4, build 1400
 
@@ -130,6 +130,13 @@ Hardware and layout facts per stock firmware build.
 | [Usr3 card-mount flag](em10-ii-1400.mount-gate.md) | `0x61843f64` | data | Single source |
 | [Uncached DRAM alias rule](em10-ii-1400.uncached-alias.md) | `0xa0000000` | layout | Single source |
 | [Power-on factor word](em10-ii-1400.power-on-factor.md) | `0xa1c17c14` | data | Camera-confirmed |
+
+## Olympus OM-D E-M10 Mark IV, E-M10 Mark IV firmware 1.1, build 1100
+
+| Name | Address | Category | Status |
+|---|---|---|---|
+| [Main code component 0x100 base, E-M10 Mark IV 1.1](em10-iv-1100.main-code-base.md) | `0x60020020` | layout | Camera-confirmed |
+| [Half-press event hook site, E-M10 Mark IV 1.1](em10-iv-1100.appevent-s1-hook.md) | `0x602d70a1` | hook site | Camera-confirmed |
 
 ## Olympus OM-D E-M5 Mark III, E-M5 Mark III firmware 1.7, build 1700
 
@@ -286,6 +293,14 @@ Hardware and layout facts per stock firmware build.
 | [Card updater task](ep7-1100.firmup-cli.md) | `0x60c95bab` | function | Camera-confirmed |
 | [Update file validator](ep7-1100.update-validator.md) | `0x60c964c1` | function | Single source |
 | [Section loaded mask](ep7-1100.loaded-mask.md) | `0xa272e420` | data | Single source |
+
+## Olympus PEN E-PL3, E-PL3 firmware 1.6, build 1600
+
+| Name | Address | Category | Status |
+|---|---|---|---|
+| [Power-on factor word, E-PL3 1.6](epl3-1600.power-on-factor.md) | `0x60551630` | data | Camera-confirmed |
+| [main-code-01 run address, E-PL3 1.6](epl3-1600.main-code-base.md) | `0x6e601420` | layout | Camera-confirmed |
+| [RAM the fovea loader reads FOVEA.BIN into, E-PL3 1.6](epl3-1600.payload-region.md) | `0x6ea70000` | free space | Camera-confirmed |
 
 ## Olympus PEN E-PM2, E-PM2 firmware 1.6, build 1600
 

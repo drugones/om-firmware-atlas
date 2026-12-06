@@ -3,7 +3,7 @@ records:
 - type: camera
   id: camera.em10-ii
   title: Olympus OM-D E-M10 Mark II
-  summary: 'E120: one card-loaded plugin project for firmware 1.4, tested by its maintainer on one body; distinct from the E-M10 Mark I and Mark IV.'
+  summary: 'E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.'
   source_refs:
   - source.fenykl.readme
   - source.fenykl.firmware
@@ -19,5 +19,6 @@ records:
   - E120
   project_ids:
   - project.fenykl
+  - project.fovea
   - project.om-emu
   coverage: initial-review

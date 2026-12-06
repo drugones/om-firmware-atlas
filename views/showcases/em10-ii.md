@@ -5,3 +5,5 @@
 [Mods and installation](../cameras/em10-ii.md)
 
 - [fenykl](../cameras/em10-ii.md#fenykl){ #fenykl }
+
+- [fovea](../cameras/em10-ii.md#fovea){ #fovea }

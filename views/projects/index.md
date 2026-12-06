@@ -113,6 +113,23 @@ Latest: mod-builder-1.26, 4 Dec 2026
 
 <div class="project-card" markdown="1">
 
+[Caduceus for E-M10 Mark IV](caduceus-em10-iv.md){ .card-title }
+
+Caduceus film looks for the OM-D E-M10 Mark IV, in the ART Filter menu or Color Creator.
+
+Film looks in the ART Filter menu · Film looks on the Color Creator wheel · Shared LOOKS.BIN, loaded at boot
+{ .card-features }
+
+For: OM-D E-M10 Mark IV
+{ .card-cameras }
+
+Latest: v0.1.0, 4 Dec 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
 [EPM2Mod](epm2mod.md){ .card-title }
 
 Film simulations, interval shooting, focus peaking and a level gauge for the PEN E-PM2.
@@ -175,6 +192,23 @@ For: OM-D E-M10 (Mark I)
 { .card-cameras }
 
 Latest: v94, 24 Nov 2026
+{ .card-meta }
+
+</div>
+
+<div class="project-card" markdown="1">
+
+[fovea](fovea.md){ .card-title }
+
+Film looks, grain and shooting aids from the SD card, for the PEN E-PL3.
+
+Card-loaded plugins · Film looks · Looks fitted to Lightroom presets
+{ .card-features }
+
+For: PEN E-PL3, OM-D E-M10 Mark II
+{ .card-cameras }
+
+Mod
 { .card-meta }
 
 </div>
