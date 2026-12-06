@@ -1,8 +1,8 @@
 {
   "files": {
     "knowledge/comparisons/models.md": {
-      "approx_tokens": 620,
-      "bytes": 2478,
+      "approx_tokens": 1081,
+      "bytes": 4323,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/emulation/coverage.md": {
@@ -60,6 +60,11 @@
       "bytes": 502,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/cameras/em1x.yaml": {
+      "approx_tokens": 122,
+      "bytes": 486,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/cameras/em5-iii.yaml": {
       "approx_tokens": 151,
       "bytes": 602,
@@ -73,6 +78,11 @@
     "records/cameras/epm2.yaml": {
       "approx_tokens": 116,
       "bytes": 461,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/cameras/om1-ii.yaml": {
+      "approx_tokens": 136,
+      "bytes": 542,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/om3.yaml": {
@@ -285,6 +295,11 @@
       "bytes": 631,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/firmware/em1x/em1x-2400.yaml": {
+      "approx_tokens": 154,
+      "bytes": 616,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/firmware/em5-iii/em5-iii-1700.yaml": {
       "approx_tokens": 171,
       "bytes": 682,
@@ -298,6 +313,11 @@
     "records/firmware/epm2/epm2-1600.yaml": {
       "approx_tokens": 161,
       "bytes": 641,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/firmware/om1-ii/om1-ii-1300.yaml": {
+      "approx_tokens": 153,
+      "bytes": 611,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/om3/om3-1100.yaml": {
@@ -411,8 +431,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/caduceus-discord.yaml": {
-      "approx_tokens": 360,
-      "bytes": 1437,
+      "approx_tokens": 697,
+      "bytes": 2787,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/db.yaml": {
@@ -496,8 +516,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om10mi-mods.yaml": {
-      "approx_tokens": 2566,
-      "bytes": 10262,
+      "approx_tokens": 2767,
+      "bytes": 11067,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om3.yaml": {

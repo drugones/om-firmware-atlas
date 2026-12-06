@@ -56,6 +56,15 @@ traits:
   trait.firmware-blocks: {title: Firmware blocks, topic: platform}
   trait.main-compression: {title: Main program compression, topic: platform}
   trait.wifi-chip: {title: Wi-Fi chip, topic: platform}
+  trait.soc-id: {title: SoC identifier, topic: platform}
+  trait.subject-accelerator: {title: Subject-detection / AI block, topic: platform}
+  trait.gpu: {title: Graphics / display GPU, topic: platform}
+  trait.image-dsp: {title: Image DSP architecture, topic: platform}
+  trait.video-encoders: {title: Video encoder blocks, topic: platform}
+  trait.ibis-mcu: {title: IBIS controller MCU, topic: platform}
+  trait.wifi-mcu: {title: Wi-Fi controller MCU, topic: platform}
+  trait.face-detect-block: {title: Face-detection hardware block, topic: platform}
+  trait.watchdog: {title: Hardware watchdog, topic: platform}
 # What a hazard looks like on the camera, so a reader can go from a symptom to the known causes on any body.
 symptoms:
   symptom.start-failure: {title: 'Fails to start, restarts or loops at power-on'}

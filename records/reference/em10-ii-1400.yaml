@@ -7,9 +7,10 @@ records:
   source_refs:
   - source.fenykl.target
   - source.fenykl.fwapi
+  - source.caduceus-discord.other-firmware
   topics:
   - platform
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-06'
   category: platform
   camera_ids:
   - camera.em10-ii
@@ -18,7 +19,7 @@ records:
   trait: trait.main-cpu
   value: MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2
   note: Unlike the AM33-2 bodies in the Atlas, the main code uses no AM33 instructions; fenykl rejects them in plugin
-    code. The core id register reads 0, 1 or 2.
+    code. The core id register reads 0, 1 or 2; Discord notes report CPU1 (Wi-Fi) and CPU2 (video) are mostly idle in stills.
   observations:
   - method: static-analysis
     source_ref: source.fenykl.target
@@ -29,6 +30,11 @@ records:
     source_ref: source.fenykl.fwapi
     project_id: project.fenykl
     summary: The symbol table states three cores (core id 0, 1, 2) and classifies functions by the cores that call them.
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-17'
+    summary: '[observed / inference] Two extra MN103 cores are mostly unused during normal stills (one handles Wi-Fi, one is video-related).'
   conflicts: []
   upstream_detail: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/target.toml
 - type: reference

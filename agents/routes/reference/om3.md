@@ -2,7 +2,7 @@
 
 # Technical reference: OM SYSTEM OM-3
 
-Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Follow Detail for the explanation.
+Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Draft entries are unverified Discord leads, not confirmed facts. Follow Detail for the explanation.
 
 ## Trouble spots
 
@@ -13,6 +13,16 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Gate on section initialisation, not on the load request | disputed | [d3] |
 | Only call code in a section that has already loaded | camera-confirmed | [d4] |
 | Keep work done with interrupts masked short | corroborated | [d5] |
+
+## firmware.om3-1100: platform and built-in features
+
+| Fact | Value | Status | Detail |
+|---|---|---|---|
+| Main CPU | MN103/AM33-2, 4 cores (CPU0 to CPU3) | draft | — |
+| ARM co-processor | 2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM) | draft | — |
+| SoC identifier | ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic) | draft | — |
+| Subject-detection / AI block | CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets) | draft | — |
+| Graphics / display GPU | Present (used for slideshows and thumbnails) | draft | — |
 
 ## firmware.om3-1100
 
@@ -52,4 +62,4 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d10]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
 [d11]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
 
-Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).
+Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).

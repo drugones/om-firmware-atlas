@@ -7,6 +7,8 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | Entry | What you will find |
 |---|---|
 | [Caduceus Discord server](caduceus-discord.md) | Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels. |
+| [Caduceus Discord —](caduceus-discord.dev-general.md) | Public |
+| [Caduceus Discord —](caduceus-discord.general.md) | Public |
 | [Caduceus Discord —](caduceus-discord.other-firmware.md) | Public |
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
 | [db firmware support server, v0.4.7 notes and feature catalogue](db.catalog047.md) | The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5 Mark II features on 2026-12-02. |
@@ -193,6 +195,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [OM-3 downstream experiment](fork.readme.md) | Experimental changes intended to contribute upstream. |
 | [Ghidra MN103 pointer-register compiler spec](gmn103.ptrregs.md) | Optional ptrregs spec, expanded validation and supported Ghidra versions. |
 | [Ghidra MN103 module README](gmn103.readme.md) | Installation, import for several bodies, scripts (sections, register names), decompiler checks and calling-convention validation. |
+| [oly-truepic-harness camera compatibility survey](harness.compatibility.md) | Model codes (including E134 E-M1X and E146 OM-1 Mark II), TruePic generations and MN10300/AM33 ISA survey across Olympus and OM System bodies. |
 | [oly-truepic-harness overview](harness.readme.md) | MN10300/AM33 emulation harness, parallel test lane, negative-control mutation checks and per-body profile layout, published from om10mi-mods with zero firmware included. |
 | [Atlas source issue 45, E148 1.1 English in the Japanese slot](jpen.atlas-issue.md) | The researcher's submission to the Atlas, publication context and the scope of the camera result. |
 | [OM-5 Mark II JP English r01 design](jpen.design.md) | Component 0101's resource records on E148 1.1, the English-based table and the eight-byte descriptor change that points the Japanese slot at it. |

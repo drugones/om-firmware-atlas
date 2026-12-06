@@ -1,0 +1,55 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em1x-2400.main-cpu
+  title: Main CPU, E-M1X 2.4
+  summary: 'E-M1X 2.4 pairs a main TruePic VIII SoC with a second TruePic VIII adding 3 more MN103 cores.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em1x
+  firmware_ids:
+  - firmware.em1x-2400
+  trait: trait.main-cpu
+  value: Dual TruePic VIII SoCs (second chip adds 3 MN103 cores)
+  note: '[observed] Core 2 on the main chip sends live-view images to the second TruePic VIII, which runs its own MN103 firmware.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: nsud
+    message_date: '2026-11-24'
+    summary: '[observed] Second TruePic VIII chip provides three additional MN103 cores fed by CPU2 of the first chip.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.em1x-2400.subject-accelerator
+  title: Subject-detection / AI block, E-M1X 2.4
+  summary: 'E-M1X 2.4 runs subject detection as a DSP job on its second TruePic VIII and returns bounding boxes over serial.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - capture
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em1x
+  firmware_ids:
+  - firmware.em1x-2400
+  trait: trait.subject-accelerator
+  value: Second TruePic VIII DSP detection job (results over serial)
+  note: '[observed] Main CPU2 sends frames to the second TruePic VIII, which executes a DSP detection job and returns bounding boxes over serial; CPU2 sender code remains in later bodies.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: nsud
+    message_date: '2026-11-24'
+    summary: '[observed] Second TruePic VIII runs a DSP detection job and returns bounding boxes over serial.'
+  conflicts: []
+  upstream_detail: null
