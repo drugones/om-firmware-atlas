@@ -9,6 +9,6 @@ Eleven patches for the om-emu emulator that add screen layers and pre-flash cras
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [om-emu-additions.yaml](../../../records/projects/om-emu-additions.yaml) | Project scope, related work and contribution destination | 2,959 | ~740 |
-| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 7,375 | ~1,844 |
+| [em5-iii-notes-platform.yaml](../../../records/sources/em5-iii-notes-platform.yaml) | Find the relevant source/observation ID; use bounded reads | 8,167 | ~2,042 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

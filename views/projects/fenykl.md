@@ -15,6 +15,8 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 [Install and features](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/README.md){ .btn .btn-ghost }
 [Plugin SDK and camera status](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md){ .btn .btn-ghost }
 [Firmware symbol table, 1.4](https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/firmware.toml){ .btn .btn-ghost }
+[Own DSP programs](https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/docs/dsp.md){ .btn .btn-ghost }
+[E-M10 II DSP core explainer](https://m.atx.name/dsp.html){ .btn .btn-ghost }
 
 </div>
 
@@ -27,7 +29,7 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 
 ### OM-D E-M10 Mark II { #for-em10-ii }
 
-**For this camera:** 9 features, including Card-loaded plugins, Settings tab L in the Custom menu and Pre-capture.
+**For this camera:** 11 features, including Card-loaded plugins, Settings tab L in the Custom menu and Pre-capture.
 { .card-for }
 
 **Get it:** No release for this camera yet.
@@ -147,7 +149,31 @@ A Button Function entry for Fn1, Fn2, Fn3, REC or L-Fn that saves the live view 
 **Wi-Fi dev monitor** <span class="pill pill-testing">Testing</span>
 { .feature-head #feature-wi-fi-dev-monitor }
 
-An opt-in plugin that opens the camera's access point for memory reads and writes, small test programs, card files and screen capture from a PC.
+An opt-in CPU1 TCP monitor over the camera's own access point while buttons and shooting remain live. Headless AP, PING, READ, LOG and clean power-off ran on the camera; WRITE, test programs, FENYKL.* file transfer and photo/screenshot fetch ran in the simulator.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Own DSP programs and VLIW simulator** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-own-dsp-programs-and-vliw-simulator }
+
+Python assembler/simulator and C wrapper for the TruePic VII 320-bit horizontal-microcode VLIW DSP (32x16-bit SIMD lanes at ~190M words/s). Live-view cmd 0xE jobs ran on the camera; general cmd 0xF wrapper jobs ran in the simulator.
+
+[OM-D E-M10 Mark II](../cameras/em10-ii.md)
+{ .card-meta }
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Unattended relay test rig** <span class="pill pill-research">Research</span> <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>
+{ .feature-head #feature-unattended-relay-test-rig }
+
+Reported on Discord (#other-firmware, 18–20 Nov, atx): baseline Wi-Fi remote build uploads FENYKL.TST and power-cycles a dummy battery via a Raspberry Pi Pico relay with automatic fallback on crash; lab PSU instability and IBIS/lens motor back-current noted as risks.
 
 [OM-D E-M10 Mark II](../cameras/em10-ii.md)
 { .card-meta }
@@ -206,5 +232,8 @@ No release; the README calls it an early-stage experimental project, not ready f
 - [fenykl contrast client](../sources/fenykl.afc.md)
 - [fenykl Button Function entries](../sources/fenykl.fnfunc.md)
 - [fenykl dev monitor](../sources/fenykl.devmon.md)
+- [fenykl own DSP programs](../sources/fenykl.dsp.md)
+- [E-M10 II DSP core explainer](../sources/fenykl.dsp-explainer.md)
+- [Caduceus Discord —](../sources/caduceus-discord.other-firmware.md)
 
-[Canonical record](../../records/projects/fenykl.yaml) · Substantively reviewed: 2026-12-02.
+[Canonical record](../../records/projects/fenykl.yaml) · Substantively reviewed: 2026-12-06.

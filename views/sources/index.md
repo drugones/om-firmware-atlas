@@ -7,6 +7,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | Entry | What you will find |
 |---|---|
 | [Caduceus Discord server](caduceus-discord.md) | Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels. |
+| [Caduceus Discord —](caduceus-discord.other-firmware.md) | Public |
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
 | [db firmware support server, v0.4.7 notes and feature catalogue](db.catalog047.md) | The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5 Mark II features on 2026-12-02. |
 | [db firmware support server, 0.4.8 notes](db.catalog048.md) | The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest release by the support server on 2026-12-05, when no GitHub tag or release for it existed. |
@@ -64,6 +65,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Handheld High Res Shot](em5n.hhhr.md) | How the OM-5 does HHHR, how far the port got, and where the research closed on 2026-11-24. |
 | [Histogram](em5n.histogram.md) | How the live and playback histograms are measured, and what a live RGB histogram would need. |
 | [E-M5 III image engine (technical notes)](em5n.image-engine.md) | Where job programs live, jobs per body, the parameter window, job records and safe submission. |
+| [E-M5 III image engine overview](em5n.image-engine-overview.md) | Human-facing overview of image-engine jobs (0 to 10 on E-M5 III, OM-5 Live ND job 11, HHHR jobs 14 to 17) and instruction-set decoding status. |
 | [Interrupts, timers and DMA](em5n.interrupts.md) | How the main chip handles hardware events, keeps time and moves data without the CPU. |
 | [E-M5 III image-stabiliser controller](em5n.is-controller.md) | The separate two-core chip that runs the in-body stabiliser, with its program, the commands it handles and the OM-5 version. |
 | [Lens communication](em5n.lens-communication.md) | How the body talks to a Micro Four Thirds lens: identification, focus, aperture and power zoom commands, read from the firmware. |
@@ -164,6 +166,8 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [fenykl update-file container code](fenykl.container-code.md) | Block header layout, type and model signatures, scrambling and the checksum rule of Olympus .BIN files. |
 | [fenykl stock-image unpack tests](fenykl.container-tests.md) | Pins the unpacked blocks of the stock E-M10 Mark II 1.4 file: names, sizes and digests. |
 | [fenykl dev monitor](fenykl.devmon.md) | A Wi-Fi access point and protocol for memory reads and writes, test programs, card files and screen capture on the running camera. |
+| [fenykl own DSP programs](fenykl.dsp.md) | Running custom image-DSP kernels on E-M10 Mark II 1.4 via CPU1 setup wrapper at 0x9D000000, distinguishing camera-tested cmd 0xE live-view runs from simulator-tested cmd 0xF jobs. |
+| [E-M10 II DSP core explainer](fenykl.dsp-explainer.md) | Architectural walkthrough of the TruePic VII horizontal-microcode VLIW DSP (320-bit words, 294/320 bits decoded, 32x16-bit SIMD lanes at ~190M words/s, 363/509 jobs matched against camera). |
 | [fenykl stock firmware identity](fenykl.firmware.md) | File name, size and SHA-256 of the stock E-M10 Mark II 1.4 update file the loader patch applies to. |
 | [fenykl Button Function entries](fenykl.fnfunc.md) | A plugin function in the stock Button Function pickers of Fn1, Fn2, Fn3, REC and L-Fn, and what a press does without the plugin. |
 | [fenykl firmware symbol table for E-M10 Mark II 1.4](fenykl.fwapi.md) | Firmware functions and data a plugin may use, with call frames, sections, core scope and the evidence for each. |
@@ -176,6 +180,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [fenykl settings tab library](fenykl.ui.md) | The native Custom menu tab L: limits, persistence and the E-M10 Mark II install, with its camera runs. |
 | [Finding space for added code](fishcu.code-space.md) | How to qualify free code space; PEN-F section 3 and OM-3 1100 section tails. |
 | [OE container reference](fishcu.containers.md) | Component wrappers, transform and checksum scope. |
+| [Other debug files and execution points](fishcu.debug-files.md) | PEN-F 3101 post-import parameter callback queue, diagnostic RAM capture parameter 0xF981, strobe cache refresh and stock sdk macro key-event replay. |
 | [IDA 4.9 profile](fishcu.ida.md) | The specific optional tested IDA/MN103 combination. |
 | [PEN-F startup function and service map](fishcu.pen-f-functions.md) | PEN-F 3101 startup tasks, section loading and kernel services, with evidence per row. |
 | [PEN-F HSL tables](fishcu.pen-f-hsl-tables.md) | PEN-F 3101 COLOR table layout, sector order and the HSL extension point. |
@@ -184,9 +189,11 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [PEN-F HSL releases](fishcu.releases.md) | The two PEN-F HSL alpha releases and their stated limits. |
 | [Research reproduction](fishcu.reproduce.md) | Exact PEN-F input identity and bounded native probes. |
 | [Validation reference](fishcu.validation.md) | Scoped checks and alignment blind spots. |
+| [Stock SD parameters and Wi-Fi debug shell](fishcu.wifi-debug.md) | Enabling the stock Wi-Fi diagnostic shell via PARAMDT/CP000001.CSV (parameter 0xF971), reported physically on E-M5 III 1.7 and traced in PEN-F 3101. |
 | [OM-3 downstream experiment](fork.readme.md) | Experimental changes intended to contribute upstream. |
 | [Ghidra MN103 pointer-register compiler spec](gmn103.ptrregs.md) | Optional ptrregs spec, expanded validation and supported Ghidra versions. |
 | [Ghidra MN103 module README](gmn103.readme.md) | Installation, import for several bodies, scripts (sections, register names), decompiler checks and calling-convention validation. |
+| [oly-truepic-harness overview](harness.readme.md) | MN10300/AM33 emulation harness, parallel test lane, negative-control mutation checks and per-body profile layout, published from om10mi-mods with zero firmware included. |
 | [Atlas source issue 45, E148 1.1 English in the Japanese slot](jpen.atlas-issue.md) | The researcher's submission to the Atlas, publication context and the scope of the camera result. |
 | [OM-5 Mark II JP English r01 design](jpen.design.md) | Component 0101's resource records on E148 1.1, the English-based table and the eight-byte descriptor change that points the Japanese slot at it. |
 | [OM-5 Mark II JP English one-camera report](jpen.hardware.md) | One owner's installation of r01 on a Japanese-market OM-5 Mark II on 1.1 on 26 November 2026, with the steps, stop conditions and an evidence table. |
@@ -271,3 +278,6 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Original OM-5 port notes (tadejs)](tom5.port.md) | Static and emulator analysis of OM-5 1.2, the C1–C5 camera ladder and the emulator-only COLOR 1–3 back end. |
 | [OM-5 port pull request (tadejs)](tom5.pr1.md) | Open PR bringing branch om5-port into the fork's main; summarises scope, camera results and open items. |
 | [OM-5 camera ladder log (tadejs)](tom5.worklog.md) | Dated owner results for C1–C5 on an original OM-5 and the COLOR back-end batch. |
+| [Ghidra-Rare MN10300 processor module (aleph-void fork)](tooling.ghidra-rare.md) | Alternative SLEIGH specification for MN10300, AM33 and AM33-2 targeting Ghidra 12.1.x–12.2, including setlb loop context and UDF20–35 immediate forms. |
+| [Panasonic MN103 development tools (1998–2002 archive)](tooling.panasonic-dev-tools.md) | Archived Japanese Panasonic MN103 toolchain documentation on Internet Archive, referenced for ABI and calling-convention register preservation details. |
+| [Olympus / OM System USB service protocol and E-M10 IV debug console gist](usb.aleksejs-gist.md) | Reverse-engineered OlyGin.dll/OlyBar.dll PTP-over-SCSI service protocol, firmware version/dump commands and unadvertised E-M10 Mark IV USB debug console (0x902B/0x902A), checked against E-M10 IV hardware. |

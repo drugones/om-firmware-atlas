@@ -666,6 +666,7 @@ A research wiki with advice on mods. It ships no mods, builds, firmware or decom
 - [Small body devices](../sources/em5n.small-devices.md)
 - [SoC overview](../sources/em5n.soc-overview.md)
 - [Image stabiliser](../sources/em5n.stabiliser.md)
+- [E-M5 III image engine overview](../sources/em5n.image-engine-overview.md)
 - [USB](../sources/em5n.usb.md)
 
 [Canonical record](../../records/projects/em5-iii-notes.yaml) · Substantively reviewed: 2026-11-29.

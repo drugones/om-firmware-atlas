@@ -16,12 +16,16 @@ records:
   - source.fenykl.afc
   - source.fenykl.fnfunc
   - source.fenykl.devmon
+  - source.fenykl.dsp
+  - source.fenykl.dsp-explainer
+  - source.caduceus-discord.other-firmware
   topics:
   - patching
   - platform
   - capture
   - tooling
-  last_reviewed: '2026-12-02'
+  - emulation
+  last_reviewed: '2026-12-06'
   url: https://github.com/atx/fenykl
   kind: mod
   camera_ids:
@@ -52,6 +56,10 @@ records:
     url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md
   - label: Firmware symbol table, 1.4
     url: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/firmware.toml
+  - label: Own DSP programs
+    url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/docs/dsp.md
+  - label: E-M10 II DSP core explainer
+    url: https://m.atx.name/dsp.html
   features:
   - name: Card-loaded plugins
     summary: A one-time loader patch runs FENYKL.BIN from the card on power-switch and battery-connect boots. Without a
@@ -97,11 +105,21 @@ records:
     status: testing
     source_ref: source.fenykl.fnfunc
   - name: Wi-Fi dev monitor
-    summary: An opt-in plugin that opens the camera's access point for memory reads and writes, small test programs,
-      card files and screen capture from a PC.
+    summary: An opt-in CPU1 TCP monitor over the camera's own access point while buttons and shooting remain live. Headless AP, PING, READ, LOG and clean power-off ran on the camera; WRITE, test programs, FENYKL.* file transfer and photo/screenshot fetch ran in the simulator.
     camera_ids: *id001
     status: testing
     source_ref: source.fenykl.devmon
+  - name: Own DSP programs and VLIW simulator
+    summary: Python assembler/simulator and C wrapper for the TruePic VII 320-bit horizontal-microcode VLIW DSP (32x16-bit SIMD lanes at ~190M words/s). Live-view cmd 0xE jobs ran on the camera; general cmd 0xF wrapper jobs ran in the simulator.
+    camera_ids: *id001
+    status: testing
+    source_ref: source.fenykl.dsp
+  - name: Unattended relay test rig
+    summary: 'Reported on Discord (#other-firmware, 18–20 Nov, atx): baseline Wi-Fi remote build uploads FENYKL.TST and power-cycles a dummy battery via a Raspberry Pi Pico relay with automatic fallback on crash; lab PSU instability and IBIS/lens motor back-current noted as risks.'
+    camera_ids: *id001
+    status: research
+    source_ref: source.caduceus-discord.other-firmware
+    review_status: draft
   - name: Pixel-art Picture Modes
     summary: Three extra entries in the stock Picture Mode list (Pixel Crisp, Arcade-32, Handheld-4) that pixelize
       the live view and stills with the camera's DSP. The SDK notes say the preview, stills and Rec View ran on the
