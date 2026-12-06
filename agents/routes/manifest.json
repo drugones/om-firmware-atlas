@@ -226,8 +226,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/community/venues.yaml": {
-      "approx_tokens": 330,
-      "bytes": 1320,
+      "approx_tokens": 679,
+      "bytes": 2714,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/caduceus-om3-emu.yaml": {
@@ -356,8 +356,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om3.yaml": {
-      "approx_tokens": 7999,
-      "bytes": 31995,
+      "approx_tokens": 8984,
+      "bytes": 35936,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om5-tadejs.yaml": {
@@ -366,8 +366,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om5.yaml": {
-      "approx_tokens": 2198,
-      "bytes": 8789,
+      "approx_tokens": 2401,
+      "bytes": 9603,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/camera-stuff.yaml": {

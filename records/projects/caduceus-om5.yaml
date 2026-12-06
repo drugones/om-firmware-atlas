@@ -14,12 +14,13 @@ records:
   - source.om5.v020-alpha1
   - source.om5.dev0565
   - source.om5.cp-grain
+  - source.caduceus-discord.other-firmware
   topics:
   - platform
   - patching
   - colour
   - interfaces
-  last_reviewed: '2026-12-05'
+  last_reviewed: '2026-12-06'
   url: https://github.com/xulfr/caduceus-om5
   kind: mod
   camera_ids:
@@ -35,6 +36,19 @@ records:
   - project.caduceus-ep7
   - project.oly-fw-analysis
   - project.om-emu
+  work_items:
+  - summary: 'OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.'
+    state: open
+    url: https://discord.gg/fKpcKGsNPY
+    owner: xulfr
+    source_ref: source.caduceus-discord.other-firmware
+    review_status: draft
+  - summary: 'Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.other-firmware
+    review_status: draft
   tagline: Looks and a full colour editor for the OM-5 Mark II. Experimental.
   camera_notes:
   - camera_id: camera.om5

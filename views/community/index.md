@@ -7,6 +7,8 @@ Meet other camera owners and researchers. Choose a venue for discussion; use the
 | Entry | What you will find | Visit |
 |---|---|---|
 | [Caduceus Discord](caduceus-discord.md) | Public invite linked by the OM-3 project and confirmed for this directory by the Atlas maintainer. | [Discord](https://discord.gg/fKpcKGsNPY) |
+| [Firmware Hero (Caduceus OM-3 tracker)](firmware-hero.md) | Independent community project tracker covering Caduceus for OM-3 updates. | [Other](https://firmwarehero.com/projects/caduceus-om3) |
 | [r/M43](m43.md) | Broad Micro Four Thirds photography discussion, including Caduceus discussion identified by the Atlas maintainer. | [Reddit](https://www.reddit.com/r/M43/) |
+| [OM Recipes](om-recipes.md) | Community directory for sharing OM System and Caduceus OM-3 film looks (note on Discord reports COLOR 1–4 looks currently parse as native profiles pending a firmware fix). | [Other](https://om-recipes.com) |
 
 [How to turn a discussion into durable knowledge](../../docs/add.md#from-a-discussion-to-documentation).

@@ -17,3 +17,38 @@ records:
   last_checked: '2026-11-17'
   publication: public
   reuse_note: Link and original description only; no copied posts or membership data.
+- type: source
+  id: source.community.firmware-hero
+  title: Firmware Hero — Caduceus OM-3 tracker
+  summary: Community tracker page for Caduceus for OM-3 releases and activity, reported on Caduceus Discord.
+  source_refs: []
+  topics:
+  - community
+  last_reviewed: '2026-12-06'
+  url: https://firmwarehero.com/projects/caduceus-om3
+  source_kind: web-page
+  upstream_repo: null
+  revision: null
+  locator: firmwarehero.com/projects/caduceus-om3
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Link and high-level description only; third-party tracker content not imported.
+- type: source
+  id: source.community.om-recipes
+  title: OM Recipes community look directory
+  summary: Community site for sharing OM System and Caduceus OM-3 colour looks and recipes.
+  source_refs: []
+  topics:
+  - community
+  - interfaces
+  last_reviewed: '2026-12-06'
+  url: https://om-recipes.com
+  source_kind: web-page
+  upstream_repo: null
+  revision: null
+  locator: om-recipes.com landing page
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Link and high-level description only; user-submitted recipes retain their own terms.

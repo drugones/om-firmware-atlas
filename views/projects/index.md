@@ -7,6 +7,16 @@ Independent projects by members of the community, each with its own home, mainta
 ## Open research questions
 
 - [Caduceus for E-P7](caduceus-ep7.md) · [E-M10 IV target needs physical-camera evidence](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
+- [Caduceus for OM-3](caduceus-om3.md) · [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Clock reset after flashing (#om3-help 17 Nov, DavidFromPhila, Fanatic): v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Video crash and recovery (#om3-help 17 Nov): v0.30.x video crash recovered by running S&Q mode until power-off](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Refusal to power off (#om3-help 22 Nov): v0.40.2 build refused to switch off and needed a battery pull](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [EVF eye-sensor boot loop (#om3-help 22 Nov, Xulfer): ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Aspect-menu ghost rows (#dev-general 19 Nov, nerdyjem): ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-3](caduceus-om3.md) · [Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-5](caduceus-om5.md) · [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading](https://discord.gg/fKpcKGsNPY)
+- [Caduceus for OM-5](caduceus-om5.md) · [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared](https://discord.gg/fKpcKGsNPY)
 - [EPM2Mod](epm2mod.md) · [ISO LOW candidate (about ISO 100, as on the E-PL6) needs more camera tests. Two frames on 2026-12-05 gave one stop more exposure with EXIF ISO 100, but cannot rule out a higher sensor gain; M, highlights, ISO Auto, playback information and movie are untested](https://github.com/cfu288/EPM2Mod/pull/43)
 - [om10mi-mods](om10mi-mods.md) · [The reporter confirmed immediate freeze and automatic restart during single-shot JPEG + RAW while trying looks, with no reset of User Hue. The exact look and build remain unspecified](https://github.com/Meghnus/om10mi-mods/issues/4)
 

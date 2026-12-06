@@ -61,7 +61,7 @@ It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus f
 ### What it's working towards
 
 - Make Color Profile mode the best JPEG maker of any camera. The owner now lists the colour profiles as complete.
-- Photos only. On 2026-11-25 the owner closed the video requests (films in video, 10-bit, H.265, open gate) as not planned; video keeps working as stock, and a change that breaks it is still treated as a bug.
+- Photos only. On 2026-11-25 the owner closed the video requests (films in video, 10-bit, H.265, open gate) as not planned after video-mode trials caused lag, freezes and reboots; video keeps working as stock, and a change that breaks it is still treated as a bug.
 - Film Rolls is being reworked after it was left out of v0.41-beta5; its separate roadmap file was removed from the repository by 2026-12-01.
 - Panasonic aperture-ring and lens stabilisation support were marked not planned on 2026-11-25; until mid-November the roadmap had the aperture ring as planned.
 
@@ -805,7 +805,7 @@ OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/n
 
 ## Where to talk
 
-[Caduceus Discord](../community/caduceus-discord.md), [r/M43](../community/m43.md). For a reproducible bug, use the project's issue tracker.
+[Caduceus Discord](../community/caduceus-discord.md), [Firmware Hero (Caduceus OM-3 tracker)](../community/firmware-hero.md), [r/M43](../community/m43.md), [OM Recipes](../community/om-recipes.md). For a reproducible bug, use the project's issue tracker.
 
 [Report a camera result](../../docs/report.md) with the exact model, starting firmware, build, file hash if known, steps and outcome.
 
@@ -816,6 +816,18 @@ OM-3 · [Report your result](https://github.com/xulfr/om-firmware-atlas/issues/n
 ## Research notes
 
 The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-tested by the maintainer as v0.40.3-beta4. The newest test release, v0.41-beta7 (2026-12-01), adds Cross and Ticks grid lines, film grain and halation radius carried from LookLab, and films that follow the card; the maintainer reports a camera test of each beta. Film Rolls, introduced in v0.41-beta2, was left out from v0.41-beta5 while it is reworked. The v0.41 betas write photo code om3.2, which older readers need updating for. On 2026-11-25 the owner made the port photo-only.
+
+- [Optional SD-card build (#dev-general 22–23 Nov & #om3-help 25 Nov, androidfanman): proposed pairing a small flashed stub with card-loaded feature code, trading boot speed and card safety against scarce flash space.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — proposed; owner: androidfanman.
+- [Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [Clock reset after flashing (#om3-help 17 Nov, DavidFromPhila, Fanatic): v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [Video crash and recovery (#om3-help 17 Nov): v0.30.x video crash recovered by running S&Q mode until power-off.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [Grain edit stopping photo saves (#om3-help 17–19 Nov, Redsin): reported on v0.30.3 / v0.40-beta2 and cleared by resetting shooting settings.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — paused; owner: not assigned here.
+- [Refusal to power off (#om3-help 22 Nov): v0.40.2 build refused to switch off and needed a battery pull.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [EVF eye-sensor boot loop (#om3-help 22 Nov, Xulfer): ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [Aspect-menu ghost rows (#dev-general 19 Nov, nerdyjem): ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+- [Resolved Discord reports (#dev-general 19 Nov; #om3-help 22 Nov, Yima): half-press debug-log shutter lag and slow older halation/glow JPEG writes were fixed in v0.40.3-beta3; rapid OK-menu film-switch crash on v0.40.2 was fixed in v0.40.3-beta4.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — paused; owner: androidfanman.
+- [Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
 
 ## Sources and record
 
@@ -849,5 +861,8 @@ The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-te
 - [Caduceus for OM-3 v0.41-beta6 (test version)](../sources/om3.v041-beta6.md)
 - [Caduceus for OM-3 v0.41-beta7 (test version)](../sources/om3.v041-beta7.md)
 - [Caduceus OM-3 Film ISO notes](../sources/om3.film-iso.md)
+- [Caduceus Discord —](../sources/caduceus-discord.dev-general.md)
+- [Caduceus Discord —](../sources/caduceus-discord.om3-help.md)
+- [Caduceus Discord —](../sources/caduceus-discord.general.md)
 
-[Canonical record](../../records/projects/caduceus-om3.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/projects/caduceus-om3.yaml) · Substantively reviewed: 2026-12-06.

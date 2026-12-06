@@ -35,12 +35,15 @@ records:
   - source.om3.v041-beta6
   - source.om3.v041-beta7
   - source.om3.film-iso
+  - source.caduceus-discord.dev-general
+  - source.caduceus-discord.om3-help
+  - source.caduceus-discord.general
   topics:
   - colour
   - interfaces
   - capture
   - emulation
-  last_reviewed: '2026-12-05'
+  last_reviewed: '2026-12-06'
   url: https://github.com/androidfanman/caduceus-om3
   kind: mod
   camera_ids:
@@ -55,6 +58,73 @@ records:
   related_projects:
   - project.caduceus-ep7
   - project.om-emu
+  work_items:
+  - summary: 'Optional SD-card build (#dev-general 22–23 Nov & #om3-help 25 Nov, androidfanman): proposed pairing a small flashed stub with card-loaded feature code, trading boot speed and card safety against scarce flash space.'
+    state: proposed
+    url: https://discord.gg/fKpcKGsNPY
+    owner: androidfanman
+    source_ref: source.caduceus-discord.dev-general
+    review_status: draft
+  - summary: 'Battery drain reports (#dev-general 22–23 Nov, androidfanman & fishku; #om3-help 23 Nov, Yima): early v0.40.x observation of ~21.6% per 100 shots (~460 vs CIPA 590), alongside a v0.40.3-beta4 counter-report of 136 shots over 2 h at −2 °C with 94% left when switched off between shots.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.dev-general
+    review_status: draft
+  - summary: 'Cold start-up speed (#om3-help 23 Nov, Yima): start-up reported about 2× slower than stock on v0.40.3-beta4.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.om3-help
+    review_status: draft
+  - summary: 'Clock reset after flashing (#om3-help 17 Nov, DavidFromPhila, Fanatic): v0.3x builds showed orange "ymd" and dated files 2025-01-01 after an update.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.om3-help
+    review_status: draft
+  - summary: 'Video crash and recovery (#om3-help 17 Nov): v0.30.x video crash recovered by running S&Q mode until power-off.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.om3-help
+    review_status: draft
+  - summary: 'Grain edit stopping photo saves (#om3-help 17–19 Nov, Redsin): reported on v0.30.3 / v0.40-beta2 and cleared by resetting shooting settings.'
+    state: paused
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.om3-help
+    review_status: draft
+  - summary: 'Refusal to power off (#om3-help 22 Nov): v0.40.2 build refused to switch off and needed a battery pull.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.om3-help
+    review_status: draft
+  - summary: 'EVF eye-sensor boot loop (#om3-help 22 Nov, Xulfer): ~v0.40.3-beta boot-looped when powered on with an eye at the EVF and loaded normally after switching to the rear screen.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.om3-help
+    review_status: draft
+  - summary: 'Aspect-menu ghost rows (#dev-general 19 Nov, nerdyjem): ghost 4:3 entries and a blank info column appeared in the aspect menu with the new crops on v0.40-beta.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.dev-general
+    review_status: draft
+  - summary: 'Resolved Discord reports (#dev-general 19 Nov; #om3-help 22 Nov, Yima): half-press debug-log shutter lag and slow older halation/glow JPEG writes were fixed in v0.40.3-beta3; rapid OK-menu film-switch crash on v0.40.2 was fixed in v0.40.3-beta4.'
+    state: paused
+    url: https://discord.gg/fKpcKGsNPY
+    owner: androidfanman
+    source_ref: source.caduceus-discord.dev-general
+    review_status: draft
+  - summary: 'Stock OM-3 Wi-Fi boot freeze (#general 25 Nov, fishku): stock firmware bug (not caused by Caduceus) where tapping the Wi-Fi icon immediately after boot freezes the camera.'
+    state: needs-evidence
+    url: https://discord.gg/fKpcKGsNPY
+    owner: null
+    source_ref: source.caduceus-discord.general
+    review_status: draft
   tagline: Film looks and a full colour editor, built into the OM SYSTEM OM-3.
   description:
   - 'Caduceus for OM-3 adds 20 film simulations and a colour editor to the OM-3''s own Picture Mode. The
@@ -74,7 +144,8 @@ records:
   - Make Color Profile mode the best JPEG maker of any camera. The owner now lists the colour profiles as
     complete.
   - Photos only. On 2026-11-25 the owner closed the video requests (films in video, 10-bit, H.265, open gate) as not
-    planned; video keeps working as stock, and a change that breaks it is still treated as a bug.
+    planned after video-mode trials caused lag, freezes and reboots; video keeps working as stock, and a change that
+    breaks it is still treated as a bug.
   - Film Rolls is being reworked after it was left out of v0.41-beta5; its separate roadmap file was removed from
     the repository by 2026-12-01.
   - Panasonic aperture-ring and lens stabilisation support were marked not planned on 2026-11-25; until mid-November
