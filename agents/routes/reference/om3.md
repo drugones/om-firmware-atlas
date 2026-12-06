@@ -8,8 +8,10 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Rule | Status | Detail |
 |---|---|---|
+| Avoid heavy mod work on switch-on or dial turns, and keep half-press lean | draft | — |
 | Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d1] |
 | Point OSD picture descriptors into the heap | camera-confirmed | [d2] |
+| Do not remap the power lever without handling the hardware power-on state | draft | — |
 | Gate on section initialisation, not on the load request | disputed | [d3] |
 | Only call code in a section that has already loaded | camera-confirmed | [d4] |
 | Keep work done with interrupts masked short | corroborated | [d5] |

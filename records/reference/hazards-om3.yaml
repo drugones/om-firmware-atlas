@@ -56,3 +56,62 @@ records:
     summary: A test build with a descriptor at 0x60f9... blanked the menu; heap descriptors work.
   conflicts: []
   upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#issue-64-the-wheels-dial-label-names-the-page-2026-11-16-featuredial-label-per-page-camera-tested
+- type: reference
+  id: reference.hazard.defer-work-to-half-press
+  title: Avoid heavy mod work on switch-on or dial turns, and keep half-press lean
+  summary: Running look or state updates on power-on or dial events caused freezes, lag and restarts on the OM-3.
+  source_refs:
+  - source.caduceus-discord.dev-general
+  topics:
+  - patching
+  - capture
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hazard
+  camera_ids:
+  - camera.om3
+  firmware_ids:
+  - firmware.om3-1100
+  note: '[observed] Stock OM-3 firmware applies its own shooting updates at shutter half-press; moving Caduceus work to switch-on or dial turns caused instability, while overloading half-press itself risks shutter lag.'
+  consequence: Freezes, dial lag, shutter delay or unexpected restarts during shooting.
+  symptoms:
+  - symptom.freeze
+  - symptom.restart-in-use
+  observations:
+  - method: physical-camera
+    source_ref: source.caduceus-discord.dev-general
+    project_id: project.caduceus-om3
+    author_handle: androidfanman
+    message_date: '2026-11-21'
+    summary: '[observed] Moving Caduceus updates to switch-on or dial turns caused freezes, lag and restarts; proposed adding nothing new to half-press without strong reason.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.hazard.power-lever-remap
+  title: Do not remap the power lever without handling the hardware power-on state
+  summary: When the OM-3 power lever is remapped to Fn, the firmware still registers power as on.
+  source_refs:
+  - source.caduceus-discord.dev-general
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hazard
+  camera_ids:
+  - camera.om3
+  firmware_ids:
+  - firmware.om3-1100
+  note: '[observed] Altering power-lever handling risks leaving the camera unable to power off or power back on; the Caduceus OM-3 maintainer avoids patching it.'
+  consequence: Risk of a camera that cannot switch off cleanly or fails to power back on.
+  symptoms:
+  - symptom.power-control
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.dev-general
+    project_id: project.caduceus-om3
+    author_handle: androidfanman
+    message_date: '2026-11-16'
+    summary: '[observed] Even when remapped to Fn in menus, firmware registers power as on; modifying power-lever logic risks breaking power on/off.'
+  conflicts: []
+  upstream_detail: null

@@ -2,13 +2,14 @@
 
 # Technical reference: Olympus PEN-F
 
-Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Follow Detail for the explanation.
+Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Draft entries are unverified Discord leads, not confirmed facts. Follow Detail for the explanation.
 
 ## Trouble spots
 
 | Rule | Status | Detail |
 |---|---|---|
 | Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d1] |
+| Do not rely on the in-camera updater to reject every malformed image | draft | — |
 | Align structures with 32-bit fields to four bytes | camera-confirmed | [d2] |
 
 ## firmware.pen-f-3101: platform and built-in features

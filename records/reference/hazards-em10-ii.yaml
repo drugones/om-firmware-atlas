@@ -100,18 +100,21 @@ records:
   source_refs:
   - source.fenykl.sdk
   - source.fenykl.fwapi
+  - source.caduceus-discord.dev-general
   topics:
   - patching
   - platform
-  last_reviewed: '2026-11-21'
+  last_reviewed: '2026-12-06'
   category: hazard
   camera_ids:
   - camera.em10-ii
+  - camera.em5-iii
   firmware_ids:
   - firmware.em10-ii-1400
+  - firmware.em5-iii-1700
   note: After a write through the uncached alias, write the D-cache back and invalidate the I-cache of the core that
     patched. For an entry another core may run, keep the patched bytes in one aligned 8-byte line, patch while no
-    other core can be inside it, and pass that core's calls through.
+    other core can be inside it, and pass that core's calls through; a base-image stub could also flush other cores.
   consequence: A core with a stale line runs old code, or a half-written jump if the patched bytes span two lines.
   symptoms:
   - symptom.restart-in-use
@@ -120,5 +123,39 @@ records:
     source_ref: source.fenykl.sdk
     project_id: project.fenykl
     summary: No cross-core publication protocol found in the E-M10 Mark II 1.4 firmware; the hook rules follow from it.
+  - method: static-analysis
+    source_ref: source.caduceus-discord.dev-general
+    author_handle: nsud
+    message_date: '2026-11-22'
+    summary: '[inference] Code on other MN103 cores may not see runtime patches applied by CPU0 unless a base-image stub flushes their caches.'
   conflicts: []
   upstream_detail: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#hooks
+- type: reference
+  id: reference.hazard.menu-array-length-loops
+  title: Reuse a dormant menu slot rather than growing fixed-length menu arrays
+  summary: Stock menus iterate with hard-coded array-length bounds scattered across many instructions.
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - patching
+  - interfaces
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hazard
+  camera_ids:
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em10-ii-1400
+  note: '[observed] Growing a menu table requires finding and patching every hard-coded loop bound and index check; repurposing an unused stock slot (such as the Eye-Fi row on E-M10 Mark II) avoids out-of-bounds reads.'
+  consequence: Missing one loop bound truncates the added row or indexes past related state arrays.
+  symptoms:
+  - symptom.wrong-output
+  - symptom.restart-in-use
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-17'
+    summary: '[observed] Menus use array-length loops across many sites; atx reused the stock Eye-Fi entry instead of extending the array.'
+  conflicts: []
+  upstream_detail: null

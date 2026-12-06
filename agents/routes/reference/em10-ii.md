@@ -8,7 +8,9 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Rule | Status | Detail |
 |---|---|---|
-| Stop card writes once a USB cable has been seen | camera-confirmed | [d1] |
+| Stop card writes once a USB cable has been seen | single-source | [d1] |
+| Reuse a dormant menu slot rather than growing fixed-length menu arrays | draft | — |
+| Runtime card loaders run too late to alter boot layouts or early IBIS init | draft | — |
 | Only call code in a section that has already loaded | camera-confirmed | [d2] |
 | Block, never spin, at or above the watchdog task's priority | single-source | [d3] |
 | A code patch refreshes only the patching core's I-cache | single-source | [d4] |
@@ -53,4 +55,4 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d11]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/loader/loader.S
 [d12]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#e-m10-ii-loader-which-boots-which-file
 
-Records: [em10-ii-1400-platform.yaml](../../../records/reference/em10-ii-1400-platform.yaml), [em10-ii-1400.yaml](../../../records/reference/em10-ii-1400.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).
+Records: [em10-ii-1400-platform.yaml](../../../records/reference/em10-ii-1400-platform.yaml), [em10-ii-1400.yaml](../../../records/reference/em10-ii-1400.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

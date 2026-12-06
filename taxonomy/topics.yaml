@@ -73,3 +73,4 @@ symptoms:
   symptom.freeze: {title: Freezes until the battery is pulled}
   symptom.wrong-output: {title: 'Wrong picture, screen or card file'}
   symptom.recovery-at-risk: {title: Firmware update or recovery at risk}
+  symptom.power-control: {title: Cannot switch off cleanly or ignores power switch}

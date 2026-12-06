@@ -286,7 +286,9 @@ Results belong to the named project and package. Emulator output does not establ
 - [Keep CPU reads of image memory below 0xc0000000](../reference/hazard.cpu-read-high-ram.md)
 - [Check image-engine records against the bridge's limits](../reference/hazard.engine-record-refused.md)
 - [Never write to the logical flash range](../reference/hazard.logical-flash-writes.md)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](../reference/hazard.runtime-loader-after-boot-layout.md)
 - [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md)
+- [A code patch refreshes only the patching core's I-cache](../reference/hazard.stale-icache-other-cores.md)
 - [A hung task does not trigger the watchdog](../reference/hazard.task-hang-no-reset.md)
 - [Give added shooting states a handler for every event they can receive](../reference/hazard.unhandled-state-event.md)
 
