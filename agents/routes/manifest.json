@@ -6,28 +6,33 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/emulation/coverage.md": {
-      "approx_tokens": 674,
-      "bytes": 2695,
+      "approx_tokens": 991,
+      "bytes": 3962,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "knowledge/interfaces/debug-and-rigs.md": {
+      "approx_tokens": 946,
+      "bytes": 3782,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/interfaces/looks.md": {
-      "approx_tokens": 422,
-      "bytes": 1688,
+      "approx_tokens": 761,
+      "bytes": 3044,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/methods/patching.md": {
-      "approx_tokens": 1239,
-      "bytes": 4955,
+      "approx_tokens": 1901,
+      "bytes": 7603,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/platform/identity.md": {
-      "approx_tokens": 431,
-      "bytes": 1721,
+      "approx_tokens": 622,
+      "bytes": 2488,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/subsystems/colour.md": {
-      "approx_tokens": 751,
-      "bytes": 3003,
+      "approx_tokens": 1315,
+      "bytes": 5258,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/subsystems/display.md": {
@@ -35,9 +40,14 @@
       "bytes": 4471,
       "method": "ceil(utf8-bytes/4)"
     },
+    "knowledge/subsystems/imaging-video-power.md": {
+      "approx_tokens": 1306,
+      "bytes": 5224,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "knowledge/tooling/analysis.md": {
-      "approx_tokens": 392,
-      "bytes": 1566,
+      "approx_tokens": 1018,
+      "bytes": 4072,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em1-iii.yaml": {
@@ -431,8 +441,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/caduceus-discord.yaml": {
-      "approx_tokens": 1046,
-      "bytes": 4183,
+      "approx_tokens": 1219,
+      "bytes": 4875,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/db.yaml": {
