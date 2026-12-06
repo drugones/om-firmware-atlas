@@ -15,5 +15,14 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Graphics / display GPU | Present (used for slideshows and thumbnails) | draft | — |
 | Video encoder blocks | 3 identical encoders (2 paired above 4096 px width) | draft | — |
 
+## firmware.om1-ii-1300
 
-Records: [om1-ii-1300-platform.yaml](../../../records/reference/om1-ii-1300-platform.yaml).
+| Name | Space | Address | Kind | Status | Detail |
+|---|---|---|---|---|---|
+| Main CPU code base | runtime-cached | `0x60021020` | layout | draft | — |
+| Memory PLL frequency table | runtime-cached | `0x600841ed` | table | draft | — |
+| Dual video-encoder pairing routine | runtime-cached | `0x617639da` | function | draft | — |
+| Memory controller clock register | runtime-uncached | `0x9880050c` | data | draft | — |
+
+
+Records: [om1-ii-1300-platform.yaml](../../../records/reference/om1-ii-1300-platform.yaml), [om1-ii-1300.yaml](../../../records/reference/om1-ii-1300.yaml).

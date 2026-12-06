@@ -46,10 +46,12 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | fclose | runtime-cached | `0x608d4d2b` | function | camera-confirmed | [d6] |
 | fread | runtime-cached | `0x608d4eb7` | function | camera-confirmed | [d6] |
 | Section 4 free tail | runtime-cached | `0x60a8f088..0x60a8f800` | free-space | single-source | [d1] |
+| Section 6 post-end gap and remaining code space | runtime-cached | `0x60f49800..0x6103f000` | free-space | disputed | [d7] |
 | Start a software timer | runtime-cached | `0x612970e8` | function | camera-confirmed | [d9] |
 | Touch timer re-arm | runtime-cached | `0x612a8db3` | hook-site | camera-confirmed | [d9] |
 | Screen factory table | runtime-cached | `0x615025d8` | table | single-source | [d9] |
 | Section 9 free tail | runtime-cached | `0x619a966c..0x619a9800` | free-space | single-source | [d1] |
+| Settings store M unused tail | runtime-cached | `0x6295a700..0x62960700` | free-space | draft | [d12] |
 | Section copied mask | runtime-uncached | `0xa32de590` | data | corroborated | [d8] |
 
 [d1]: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
@@ -63,5 +65,6 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d9]: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#75-picture-mode-closes-after-30-s-idle-not-8-s-2026-11-17-experimentfilm-page-timeout-fix-camera-tested
 [d10]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#83-what-in-their-recent-work-is-useful-to-om-emu
 [d11]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#27-the-creative-dial-and-the-settings-getters
+[d12]: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#25-store-ms-tail
 
 Records: [hazards-om3.yaml](../../../records/reference/hazards-om3.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml), [om3-1100-boot.yaml](../../../records/reference/om3-1100-boot.yaml), [om3-1100-gui.yaml](../../../records/reference/om3-1100-gui.yaml), [om3-1100-platform.yaml](../../../records/reference/om3-1100-platform.yaml), [om3-1100.yaml](../../../records/reference/om3-1100.yaml).

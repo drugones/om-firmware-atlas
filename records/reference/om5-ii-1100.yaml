@@ -211,3 +211,37 @@ records:
     summary: Stock path observed during a forced-guard emulator boot.
   conflicts: []
   upstream_detail: https://github.com/xulfr/caduceus-om5/blob/a72851a4ada5eab8eed02f7a06afd7f9297bbe81/research/OM5II-BRICK-RISK.md#hook-and-edit-map
+- type: reference
+  id: reference.om5-ii-1100.debug-damage-cmd
+  title: Debug shell damage command handler
+  summary: Debug shell command at 0x60174685 that prints damage counts, alongside flash/dump and res/dump commands.
+  source_refs:
+  - source.caduceus-discord.general
+  - source.caduceus-discord.other-firmware
+  topics:
+  - tooling
+  - interfaces
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: function
+  camera_ids:
+  - camera.om5-ii
+  firmware_ids:
+  - firmware.om5-ii-1100
+  address:
+    space: runtime-cached
+    value: '0x60174685'
+  note: '[observed] Runtime-cached address (base 0x60021020). Prints damage counts (possibly flash health). Companion shell commands reported without addresses: flash/dump copies 1 KiB blocks to a fixed RAM buffer; res/dump reads 512 B across 43 slots with no null checks and no wrap to slot 0.'
+  observations:
+  - method: physical-camera
+    source_ref: source.caduceus-discord.general
+    author_handle: CURLY3Y
+    message_date: '2026-11-17'
+    summary: '[observed] Reported flash/dump (1 KiB blocks to fixed RAM) and res/dump (512 B across 43 slots, no null check or wrap).'
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: CURLY3Y
+    message_date: '2026-11-18'
+    summary: '[observed] Debug shell damage command at 0x60174685 prints damage counts, possibly flash health.'
+  conflicts: []
+  upstream_detail: null

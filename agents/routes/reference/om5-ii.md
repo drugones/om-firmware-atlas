@@ -38,6 +38,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Name | Space | Address | Kind | Status | Detail |
 |---|---|---|---|---|---|
 | Section descriptor table | runtime-cached | `0x600284fc` | table | single-source | [d2] |
+| Debug shell damage command handler | runtime-cached | `0x60174685` | function | draft | — |
 | FastEndCb hook site | runtime-cached | `0x601b1362` | hook-site | camera-confirmed | [d9] |
 | White balance commit | runtime-cached | `0x602d19b6` | hook-site | single-source | [d10] |
 | Section 2 tail filler | runtime-cached | `0x605af4c0..0x605af800` | free-space | camera-confirmed | [d9] |
