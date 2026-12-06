@@ -9,9 +9,10 @@ records:
   - source.em5n.mn103
   - source.ep7.rea
   - source.gmn103.ptrregs
+  - source.tooling.ghidra-rare
   topics:
   - tooling
-  last_reviewed: '2026-11-29'
+  last_reviewed: '2026-12-06'
   url: https://github.com/nsud-dev/ghidra-mn103
   kind: tool
   camera_ids: &id001
@@ -65,8 +66,9 @@ records:
     source_ref: source.gmn103.ptrregs
   - name: Firmware sections and register names
     summary: The import splits the main block into the boot part and sections 1 to 10, read from the firmware's own
-      section table, and adds the uncached view. It names the power block, debug serial port, lock bits, doorbells,
-      pads and shared memory, and the 422 display controller registers from the firmware's own name table.
+      section table, and adds the uncached view at 0xa0000000. It names peripheral registers (such as PWR_WAKE_ENABLE
+      at 0x98e00054, debug serial port, lock bits, doorbells, pads and shared memory) and the 422 display controller
+      registers from the firmware's own name table.
     camera_ids:
     - camera.em5-iii
     - camera.om5

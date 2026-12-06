@@ -224,3 +224,40 @@ records:
   last_checked: '2026-11-21'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fenykl.dsp
+  title: fenykl own DSP programs
+  summary: Running custom image-DSP kernels on E-M10 Mark II 1.4 via CPU1 setup wrapper at 0x9D000000, distinguishing camera-tested cmd 0xE live-view runs from simulator-tested cmd 0xF jobs.
+  source_refs: []
+  topics:
+  - emulation
+  - tooling
+  last_reviewed: '2026-12-06'
+  url: https://github.com/atx/fenykl/blob/3d676fc60dc9914f3d0954c33279dbf46ba518ac/sdk/docs/dsp.md
+  source_kind: github-file
+  upstream_repo: atx/fenykl
+  revision: 3d676fc60dc9914f3d0954c33279dbf46ba518ac
+  locator: sdk/docs/dsp.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fenykl.dsp-explainer
+  title: E-M10 II DSP core explainer
+  summary: Architectural walkthrough of the TruePic VII horizontal-microcode VLIW DSP (320-bit words, 294/320 bits decoded, 32x16-bit SIMD lanes at ~190M words/s, 363/509 jobs matched against camera).
+  source_refs: []
+  topics:
+  - platform
+  - emulation
+  last_reviewed: '2026-12-06'
+  url: https://m.atx.name/dsp.html
+  source_kind: web-page
+  upstream_repo: null
+  revision: '2026-11-24'
+  content_sha256: a1124e71e8ae9a674007865809bf54892c0f17bac157a26a051846603b48130b
+  locator: m.atx.name/dsp.html
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; public architecture explainer without firmware binaries.

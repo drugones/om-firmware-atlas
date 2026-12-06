@@ -17,3 +17,21 @@ records:
   last_checked: '2026-12-06'
   publication: public
   reuse_note: Summary of public firmware-development discussion; channel sub-sources carry channel scope and observations carry author/date traceability.
+- type: source
+  id: source.caduceus-discord.other-firmware
+  title: Caduceus Discord — #other-firmware
+  summary: Public #other-firmware channel discussion on the Caduceus Discord server (13 Nov – 6 Dec 2026).
+  topics:
+  - community
+  last_reviewed: '2026-12-06'
+  url: https://discord.gg/fKpcKGsNPY
+  source_kind: discord
+  server: Caduceus Discord
+  channel: other-firmware
+  upstream_repo: null
+  revision: null
+  locator: '#other-firmware channel, 13 Nov – 6 Dec 2026'
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Attributed summary of public channel messages; individual claims carry draft status and per-message author/date attribution.

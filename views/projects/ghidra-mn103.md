@@ -131,7 +131,7 @@ The optional ptrregs compiler spec places typed pointer arguments in the MN103 a
 **Firmware sections and register names** <span class="pill pill-released">Available</span>
 { .feature-head #feature-firmware-sections-and-register-names }
 
-The import splits the main block into the boot part and sections 1 to 10, read from the firmware's own section table, and adds the uncached view. It names the power block, debug serial port, lock bits, doorbells, pads and shared memory, and the 422 display controller registers from the firmware's own name table.
+The import splits the main block into the boot part and sections 1 to 10, read from the firmware's own section table, and adds the uncached view at 0xa0000000. It names peripheral registers (such as PWR_WAKE_ENABLE at 0x98e00054, debug serial port, lock bits, doorbells, pads and shared memory) and the 422 display controller registers from the firmware's own name table.
 
 [OM-D E-M5 Mark III](../cameras/em5-iii.md), [OM-5](../cameras/om5.md)
 { .card-meta }
@@ -178,5 +178,6 @@ Built and checked against E-M5 III 1.7 block 0, with the import steps also run o
 - [MN103 CPU on the E-M5 III](../sources/em5n.mn103.md)
 - [E-P7 Ghidra/REA profile](../sources/ep7.rea.md)
 - [Ghidra MN103 pointer-register compiler spec](../sources/gmn103.ptrregs.md)
+- [Ghidra-Rare MN10300 processor module (aleph-void fork)](../sources/tooling.ghidra-rare.md)
 
-[Canonical record](../../records/projects/ghidra-mn103.yaml) · Substantively reviewed: 2026-11-29.
+[Canonical record](../../records/projects/ghidra-mn103.yaml) · Substantively reviewed: 2026-12-06.

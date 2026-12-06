@@ -1,0 +1,59 @@
+schema_version: 1
+records:
+- type: source
+  id: source.tooling.ghidra-rare
+  title: Ghidra-Rare MN10300 processor module (aleph-void fork)
+  summary: Alternative SLEIGH specification for MN10300, AM33 and AM33-2 targeting Ghidra 12.1.x–12.2, including setlb loop context and UDF20–35 immediate forms.
+  source_refs: []
+  topics:
+  - tooling
+  last_reviewed: '2026-12-06'
+  url: https://github.com/aleph-void/ghidra-mn103-extension/blob/32d7ce4d79dfd4c16c064e48858b2f087f165c4e/GHIDRA-RARE.md
+  source_kind: github-file
+  upstream_repo: aleph-void/ghidra-mn103-extension
+  revision: 32d7ce4d79dfd4c16c064e48858b2f087f165c4e
+  tracked_ref: ghidra-rare
+  locator: GHIDRA-RARE.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; Apache-2.0 per the repository notice.
+- type: source
+  id: source.tooling.panasonic-dev-tools
+  title: Panasonic MN103 development tools (1998–2002 archive)
+  summary: Archived Japanese Panasonic MN103 toolchain documentation on Internet Archive, referenced for ABI and calling-convention register preservation details.
+  source_refs: []
+  topics:
+  - tooling
+  last_reviewed: '2026-12-06'
+  url: https://archive.org/details/panasonic_dev_tools
+  source_kind: web-page
+  upstream_repo: null
+  revision: panasonic_dev_tools-20240112
+  content_sha256: d175ee95c4394cb0878b1773819698043744efe94dde2b356a0e578d0845f0fc
+  locator: Internet Archive item panasonic_dev_tools
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  published_on: '2024-01-12'
+  publication: public
+  reuse_note: Metadata and public archive listing referenced for ABI documentation only; tools are not executed or redistributed.
+- type: source
+  id: source.usb.aleksejs-gist
+  title: Olympus / OM System USB service protocol and E-M10 IV debug console gist
+  summary: Reverse-engineered OlyGin.dll/OlyBar.dll PTP-over-SCSI service protocol, firmware version/dump commands and unadvertised E-M10 Mark IV USB debug console (0x902B/0x902A), checked against E-M10 IV hardware.
+  source_refs: []
+  topics:
+  - interfaces
+  - tooling
+  - platform
+  last_reviewed: '2026-12-06'
+  url: https://gist.github.com/aleksejspopovs/388cf0878700e600a0b3006a90ebde00/65da36bdfd0990955d0e287492acaf86645a50fc
+  source_kind: web-page
+  upstream_repo: null
+  revision: 65da36bdfd0990955d0e287492acaf86645a50fc
+  locator: oly_usb_protocol.md and oly_usb.py at gist revision 65da36bd
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  published_on: '2026-11-21'
+  publication: public
+  reuse_note: Linked and synthesised; protocol notes only, scripts not executed.

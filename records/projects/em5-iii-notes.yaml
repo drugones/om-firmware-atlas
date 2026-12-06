@@ -63,6 +63,7 @@ records:
   - source.em5n.small-devices
   - source.em5n.soc-overview
   - source.em5n.stabiliser
+  - source.em5n.image-engine-overview
   - source.em5n.usb
   topics:
   - platform

@@ -188,5 +188,7 @@ Existing topic-based references and PEN-F HSL releases are useful upstream homes
 - [Research reproduction](../sources/fishcu.reproduce.md)
 - [Validation reference](../sources/fishcu.validation.md)
 - [PEN-F HSL releases](../sources/fishcu.releases.md)
+- [Stock SD parameters and Wi-Fi debug shell](../sources/fishcu.wifi-debug.md)
+- [Other debug files and execution points](../sources/fishcu.debug-files.md)
 
 [Canonical record](../../records/projects/oly-fw-analysis.yaml) · Substantively reviewed: 2026-11-17.
