@@ -31,11 +31,23 @@ UPSTREAM_ONLY = (
 )
 
 
+def is_discord_source(records, source_id):
+    return records.get(source_id, {}).get("source_kind") == "discord"
+
+
+def all_discord_sources(records, source_ids):
+    return bool(source_ids) and all(is_discord_source(records, s) for s in source_ids)
+
+
 def reference_status(records, row):
-    """Derived, never hand-set: disputed, camera-confirmed, corroborated or single-source."""
+    """Derived, never hand-set: disputed, draft, camera-confirmed, corroborated or single-source."""
     if row.get("conflicts"):
         return "disputed"
-    observations = row.get("observations", [])
+    if row.get("review_status") == "draft":
+        return "draft"
+    observations = [o for o in row.get("observations", []) if not is_discord_source(records, o["source_ref"])]
+    if not observations:
+        return "draft"
     if any(o["method"] == "physical-camera" for o in observations):
         return "camera-confirmed"
     repos = {records.get(o["source_ref"], {}).get("upstream_repo") or o["source_ref"] for o in observations}
@@ -189,6 +201,11 @@ class Catalogue:
             firmware = self.ref(row.get("firmware_id"), "firmware")
             if firmware and firmware["camera_id"] != row.get("camera_id"):
                 errors.append(f"{node_id}: firmware {firmware['id']} belongs to {firmware['camera_id']}, not {row.get('camera_id')}; fix target scope.")
+            if row["type"] == "source" and row.get("source_kind") == "discord":
+                if not row.get("server"):
+                    errors.append(f"{node_id}: discord source requires server.")
+                if row.get("message_url") and not row.get("message_date"):
+                    errors.append(f"{node_id}: message_url requires message_date.")
             if row["type"] == "source" and row.get("source_kind") == "github-file":
                 revision = row.get("revision") or ""
                 if not re.fullmatch(r"[0-9a-f]{40}", revision) or f"/blob/{revision}/" not in row.get("url", ""):
@@ -201,6 +218,10 @@ class Catalogue:
                 for item in row.get("work_items", []):
                     if "tester_camera_id" in item and item["tester_camera_id"] not in row["camera_ids"]:
                         errors.append(f"{node_id}: testing request names a camera outside the project.")
+                    if item.get("source_ref"):
+                        check_ref(node_id, f"work_item '{item['summary']}' source_ref", item["source_ref"], "source")
+                        if is_discord_source(self.records, item["source_ref"]) and item.get("review_status", "verified") != "draft":
+                            errors.append(f"{node_id}: work_item '{item['summary']}' cites a discord source and must set review_status: draft.")
                 noted = [note["camera_id"] for note in row.get("camera_notes", [])]
                 for camera in noted:
                     if camera not in row["camera_ids"]:
@@ -210,6 +231,8 @@ class Catalogue:
                 for feature in row.get("features", []):
                     label = f"feature '{feature['name']}'"
                     check_ref(node_id, f"{label} source_ref", feature["source_ref"], "source")
+                    if is_discord_source(self.records, feature["source_ref"]) and feature.get("review_status", "verified") != "draft":
+                        errors.append(f"{node_id}: {label} cites a discord source and must set review_status: draft.")
                     for camera in feature["camera_ids"]:
                         if camera not in row["camera_ids"]:
                             errors.append(f"{node_id}: {label} names {camera}, which is not in the project's camera_ids; add the camera or narrow the feature.")
@@ -260,6 +283,8 @@ class Catalogue:
                     if not (self.root / "docs" / image["path"]).is_file():
                         errors.append(f"{node_id}: image docs/{image['path']} does not exist.")
             if row["type"] == "capability":
+                if all_discord_sources(self.records, row.get("source_refs", [])) and row.get("review_status", "verified") != "draft":
+                    errors.append(f"{node_id}: capability citing only discord sources must set review_status: draft.")
                 if row.get("feature_id") not in self.taxonomy["features"]:
                     errors.append(f"{node_id}: add feature_id to taxonomy/features or select an existing feature.")
                 for evidence_id in row.get("evidence_refs", []) + row.get("contradicting_refs", []):
@@ -269,6 +294,8 @@ class Catalogue:
                             if evidence.get(field) != row.get(field):
                                 errors.append(f"{node_id}: {evidence_id} has different {field}; select matching evidence or narrow the assertion.")
             if row["type"] == "evidence":
+                if all_discord_sources(self.records, row.get("source_refs", [])) and row.get("review_status", "verified") != "draft":
+                    errors.append(f"{node_id}: evidence citing only discord sources must set review_status: draft.")
                 if row.get("identity_level") in ("release-label-only", "not-applicable") and row.get("package_sha256"):
                     errors.append(f"{node_id}: a label-only/not-applicable identity cannot supply a reported/observed package hash; keep expected_package_sha256 separate.")
                 if row.get("identity_level") in ("reported-hash", "observed-hash") and not row.get("package_sha256"):
@@ -376,7 +403,9 @@ class Catalogue:
         if row["category"] not in TRAIT_CATEGORIES and any(field in row for field in TRAIT_FIELDS):
             errors.append(f"{node_id}: trait, feature_id, presence and value belong to platform and native-feature entries.")
         repos = set()
+        obs_sources = []
         for item in row["observations"] + row["conflicts"]:
+            obs_sources.append(item["source_ref"])
             source = self.ref(item["source_ref"], "source")
             check_ref(node_id, "observation source_ref", item["source_ref"], "source")
             if item.get("project_id"):
@@ -385,9 +414,22 @@ class Catalogue:
                 repos.add(source.get("upstream_repo"))
                 if item["source_ref"] not in row.get("source_refs", []):
                     errors.append(f"{node_id}: add {item['source_ref']} to source_refs.")
-                if not (source.get("revision") or source.get("content_sha256")):
+                pinned = source.get("revision") or source.get("content_sha256") or (
+                    source.get("source_kind") == "discord" and source.get("server")
+                )
+                if not pinned:
                     errors.append(f"{node_id}: {item['source_ref']} is not pinned; cite a revision or a content digest for technical reference.")
-        if not any(repo and row["upstream_detail"].startswith(f"https://github.com/{repo}/") for repo in repos):
+        discord_only = all_discord_sources(self.records, obs_sources)
+        if discord_only and row.get("review_status", "verified") != "draft":
+            errors.append(f"{node_id}: reference citing only discord sources must set review_status: draft.")
+        detail = row.get("upstream_detail")
+        if row.get("review_status") == "draft" and discord_only:
+            if detail is not None and not (
+                detail.startswith(("https://discord.com/", "https://discord.gg/"))
+                or any(repo and detail.startswith(f"https://github.com/{repo}/") for repo in repos)
+            ):
+                errors.append(f"{node_id}: draft discord-only upstream_detail must be null or a Discord/cited-repo link.")
+        elif not detail or not any(repo and detail.startswith(f"https://github.com/{repo}/") for repo in repos):
             errors.append(f"{node_id}: upstream_detail must link the detailed section in a cited source's repository.")
         texts = [row["title"], row["summary"], row["note"], row.get("consequence", ""), row.get("value", "")]
         texts += [item["summary"] for item in row["observations"] + row["conflicts"]]

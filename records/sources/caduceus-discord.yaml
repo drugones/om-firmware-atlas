@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: source
+  id: source.caduceus-discord
+  title: Caduceus Discord server
+  summary: Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels.
+  topics:
+  - community
+  last_reviewed: '2026-12-06'
+  url: https://discord.gg/fKpcKGsNPY
+  source_kind: discord
+  server: Caduceus Discord
+  upstream_repo: null
+  revision: null
+  locator: Caduceus Discord server (per-channel sub-sources added as channels are cited)
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Summary of public firmware-development discussion; channel sub-sources carry channel scope and observations carry author/date traceability.

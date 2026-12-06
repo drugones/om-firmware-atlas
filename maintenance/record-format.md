@@ -19,6 +19,10 @@ Physical evidence marked `complete` requires target/build, package hash from the
 
 Repository file sources use the same full commit in `revision` and `/blob/<commit>/` URL. A file source that follows a side branch, or release notes pinned at a tag, names that branch or tag in `tracked_ref`, so freshness checks compare with it rather than the default branch. Release descriptions and comments are mutable; a reviewed body digest can provide a baseline for future checks. The freshness checker reports missing baselines rather than claiming unchanged content.
 
+Discord sources use `source_kind: discord` with per-channel granularity (`source.caduceus-discord` at server level and `source.caduceus-discord.<channel>` per channel), recording `server` (required) and optional `channel`, `message_date`, `author_handle` and `message_url`, with `upstream_repo: null` and `revision: null`. Reference observations and conflicts may also carry `message_date`, `author_handle` and `message_url`.
+
+Claim-bearing records (`reference`, `capability`, `evidence`) and project `features` and `work_items` carry an optional `review_status` (`draft | verified`, defaulting to `verified`). Any claim whose cited sources are all `discord` must set `review_status: draft`. See [decision 0011](decisions/0011-discord-sources-and-draft.md).
+
 ## Project showcase fields
 
 Release records may include `camera_limits`, mapping cameras named in that release to `reported-not-working` (the project explicitly reports failure) or `features-unspecified` (the release names the camera without identifying its features). Cite the release through its existing source reference. An omitted entry means no such limitation is recorded. It makes no claim about successful testing. The latest release is the first matching entry in the project's newest-first release list, including pre-releases. Records determine the order for tags on the same date.

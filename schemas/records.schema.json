@@ -14,6 +14,7 @@
     "date": {"type": "string", "format": "date"},
     "link": {"type": "object", "additionalProperties": false, "required": ["label", "url"], "properties": {"label": {"$ref": "#/$defs/text"}, "url": {"type": "string", "format": "uri"}}},
     "hash": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "review_status": {"enum": ["draft", "verified"]},
     "base": {
       "type": "object",
       "required": ["type", "id", "title", "summary", "last_reviewed"],
@@ -64,7 +65,9 @@
             "required": ["summary", "state", "url"], "properties": {
               "summary": {"$ref": "#/$defs/text"}, "state": {"enum": ["proposed", "open", "paused", "needs-evidence"]},
               "url": {"type": "string", "format": "uri"}, "owner": {"type": ["string", "null"]},
-              "tester_camera_id": {"type": "string"}
+              "tester_camera_id": {"type": "string"},
+              "source_ref": {"type": "string"},
+              "review_status": {"$ref": "#/$defs/review_status"}
             }}},
           "tagline": {"$ref": "#/$defs/text"},
           "camera_notes": {"type": "array", "items": {"type": "object", "additionalProperties": false,
@@ -81,7 +84,8 @@
               "status": {"enum": ["released", "beta", "alpha", "testing", "in-development", "planned", "research"]},
               "since": {"type": ["string", "null"]}, "source_ref": {"type": "string"},
               "capability_id": {"type": ["string", "null"]},
-              "spotlight_until": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+              "spotlight_until": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+              "review_status": {"$ref": "#/$defs/review_status"}
             }}},
           "releases": {"type": "array", "items": {"type": "object", "additionalProperties": false,
             "required": ["tag", "title", "date", "url", "prerelease", "camera_ids", "highlights", "source_ref"], "properties": {
@@ -115,7 +119,8 @@
           "availability": {"enum": ["research", "experimental-branch", "candidate", "published-release", "withdrawn"]},
           "implementation": {"enum": ["proposed", "reported", "inspected"]},
           "evidence_refs": {"$ref": "#/$defs/ids"}, "contradicting_refs": {"$ref": "#/$defs/ids"},
-          "limitations": {"$ref": "#/$defs/ids"}
+          "limitations": {"$ref": "#/$defs/ids"},
+          "review_status": {"$ref": "#/$defs/review_status"}
         }}
       ], "unevaluatedProperties": false
     },
@@ -138,7 +143,8 @@
           "emulator": {"type": "object", "additionalProperties": false, "required": ["url", "revision", "model", "stand_ins"], "properties": {
             "url": {"type": "string", "format": "uri"}, "revision": {"$ref": "#/$defs/text"},
             "model": {"$ref": "#/$defs/text"}, "stand_ins": {"$ref": "#/$defs/ids"}
-          }}
+          }},
+          "review_status": {"$ref": "#/$defs/review_status"}
         }}
       ], "unevaluatedProperties": false
     },
@@ -148,13 +154,18 @@
         {"required": ["url", "source_kind", "upstream_repo", "revision", "locator", "retrieved_on", "last_checked", "publication", "reuse_note"], "properties": {
           "type": {"const": "source"}, "id": {"pattern": "^source\\."},
           "url": {"type": "string", "format": "uri"},
-          "source_kind": {"enum": ["github-file", "github-release", "github-comment", "web-page"]},
+          "source_kind": {"enum": ["github-file", "github-release", "github-comment", "web-page", "discord"]},
           "upstream_repo": {"type": ["string", "null"]}, "revision": {"type": ["string", "null"]},
           "locator": {"$ref": "#/$defs/text"}, "retrieved_on": {"$ref": "#/$defs/date"},
           "last_checked": {"$ref": "#/$defs/date"}, "published_on": {"type": ["string", "null"], "format": "date"},
           "publication": {"enum": ["public", "authorised-summary"]}, "reuse_note": {"$ref": "#/$defs/text"},
           "content_sha256": {"$ref": "#/$defs/hash"},
-          "tracked_ref": {"type": "string", "pattern": "^[A-Za-z0-9._/-]+$"}
+          "tracked_ref": {"type": "string", "pattern": "^[A-Za-z0-9._/-]+$"},
+          "server": {"$ref": "#/$defs/text"},
+          "channel": {"$ref": "#/$defs/text"},
+          "message_date": {"$ref": "#/$defs/date"},
+          "author_handle": {"$ref": "#/$defs/text"},
+          "message_url": {"type": "string", "format": "uri"}
         }}
       ], "unevaluatedProperties": false
     },
@@ -196,13 +207,20 @@
             "required": ["method", "source_ref", "summary"], "properties": {
               "method": {"enum": ["static-analysis", "emulator", "physical-camera"]},
               "source_ref": {"type": "string"}, "project_id": {"type": ["string", "null"]},
-              "summary": {"type": "string", "minLength": 1, "maxLength": 300}
+              "summary": {"type": "string", "minLength": 1, "maxLength": 300},
+              "message_date": {"$ref": "#/$defs/date"},
+              "author_handle": {"$ref": "#/$defs/text"},
+              "message_url": {"type": "string", "format": "uri"}
             }}},
           "conflicts": {"type": "array", "items": {"type": "object", "additionalProperties": false,
             "required": ["source_ref", "summary"], "properties": {
-              "source_ref": {"type": "string"}, "summary": {"type": "string", "minLength": 1, "maxLength": 300}
+              "source_ref": {"type": "string"}, "summary": {"type": "string", "minLength": 1, "maxLength": 300},
+              "message_date": {"$ref": "#/$defs/date"},
+              "author_handle": {"$ref": "#/$defs/text"},
+              "message_url": {"type": "string", "format": "uri"}
             }}},
-          "upstream_detail": {"type": "string", "format": "uri", "pattern": "^https://"}
+          "upstream_detail": {"type": ["string", "null"], "format": "uri", "pattern": "^https://"},
+          "review_status": {"$ref": "#/$defs/review_status"}
         }}
       ], "unevaluatedProperties": false
     },

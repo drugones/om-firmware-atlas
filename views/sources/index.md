@@ -6,6 +6,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 
 | Entry | What you will find |
 |---|---|
+| [Caduceus Discord server](caduceus-discord.md) | Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels. |
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
 | [db firmware support server, v0.4.7 notes and feature catalogue](db.catalog047.md) | The maintainer's v0.4.7 release notes (dated 2026-11-27, Korean and English) and the per-body feature list used for user test reports, which the notes say is synced with the desktop tool. No user reports were shown for the OM-5 Mark II features on 2026-12-02. |
 | [db firmware support server, 0.4.8 notes](db.catalog048.md) | The maintainer's notes for db firmware 0.4.8 (dated 2026-12-04, Korean and English), listed as the latest release by the support server on 2026-12-05, when no GitHub tag or release for it existed. |

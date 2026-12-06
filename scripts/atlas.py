@@ -231,6 +231,8 @@ def inspect_remote(source, fetcher=get_remote, cache=None):
             state = "thread-updated" if updated > source["last_checked"] else "thread-quiet"
             return dict(state=state, observed_updated=updated, comments=data.get("comments"),
                         note="Thread activity after the last check; read the new comments before changing assertions.")
+        if kind == "discord":
+            return dict(state="unsupported", note="Discord channels and messages are not fetched automatically; check manually.")
         status = fetch(source["url"], False)
         return dict(state="reachable", http_status=status, note="Reachability only; activity and content were not validated.")
     except (urllib.error.URLError, TimeoutError, OSError, ValueError, KeyError, IndexError, AttributeError, TypeError) as exc:

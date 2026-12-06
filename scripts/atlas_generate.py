@@ -32,7 +32,30 @@ def cell(value):
 CAMERA_LINES = ("OM SYSTEM", "Olympus OM-D", "Olympus PEN", "Other")
 PRESENCE = {"native": "Native", "dormant": "Dormant code", "partial": "Partial", "strings-only": "Strings only", "absent": "Absent"}
 REFERENCE_STATUS = {"camera-confirmed": ("Camera-confirmed", "released"), "corroborated": ("Corroborated", "beta"),
-                    "single-source": ("Single source", "planned"), "disputed": ("Disputed", "alpha")}
+                    "single-source": ("Single source", "planned"), "disputed": ("Disputed", "alpha"),
+                    "draft": ("Draft, unverified (Discord)", "draft")}
+
+
+def draft_pill(row):
+    return ' <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>' if row.get("review_status") == "draft" else ""
+
+
+def obs_attribution(item):
+    parts = [item[k] for k in ("author_handle", "message_date") if item.get(k)]
+    if not parts and not item.get("message_url"):
+        return ""
+    label_text = ", ".join(parts) if parts else "message"
+    return f" ([{cell(label_text)}]({item['message_url']}))" if item.get("message_url") else f" ({cell(label_text)})"
+
+
+def ref_status_cell(records, row):
+    status = reference_status(records, row)
+    text = REFERENCE_STATUS[status][0]
+    if row.get("review_status") == "draft":
+        if status == "disputed":
+            return f'{text} <span class="pill pill-draft" data-review-status="draft">Draft</span>'
+        return f'<span class="pill pill-draft" data-review-status="draft">{text}</span>'
+    return text
 INDEX_TITLES = {"reference": "Technical reference", "camera": "Cameras", "firmware": "Firmware", "project": "Projects and tools", "capability": "Feature claims",
                 "evidence": "Test evidence", "source": "Sources", "community": "Find the community"}
 INDEX_INTROS = {
@@ -743,7 +766,7 @@ def render(catalogue):
                 text += '<div class="feature-grid" markdown="1">\n\n'
                 for feature in row["features"]:
                     text += '<div class="feature-card" markdown="1">\n\n'
-                    text += f"**{cell(feature['name'])}** {pill(feature['status'])}\n{{ .feature-head #{feature_anchor(feature)} }}\n\n{feature['summary']}\n\n"
+                    text += f"**{cell(feature['name'])}** {pill(feature['status'])}{draft_pill(feature)}\n{{ .feature-head #{feature_anchor(feature)} }}\n\n{feature['summary']}\n\n"
                     meta = []
                     if feature["camera_ids"]:
                         meta.append(", ".join(f"[{cell(short_name(records[c]['title']))}]({link(path, view_path(records[c]))})" for c in feature["camera_ids"]))
@@ -782,9 +805,9 @@ def render(catalogue):
             text += "\n## Related work\n\n" + refs(path, row["related_projects"]) + ". These links do not assign ownership or imply identical implementations.\n"
             text += f"\n## Research notes\n\n{row['status_summary']}\n"
             if row.get("work_items"):
-                text += "\n" + "".join(f"- [{item['summary']}]({item['url']}) — {label(item['state'])}; owner: {item.get('owner') or 'not assigned here'}.\n" for item in row["work_items"])
+                text += "\n" + "".join(f"- [{item['summary']}]({item['url']}){draft_pill(item)} — {label(item['state'])}; owner: {item.get('owner') or 'not assigned here'}.\n" for item in row["work_items"])
         elif kind == "capability":
-            text += f"\n**Camera:** {ref(path, row['camera_id'])} · **Project:** {ref(path, row['project_id'])}\n"
+            text += f"\n**Camera:** {ref(path, row['camera_id'])} · **Project:** {ref(path, row['project_id'])}{draft_pill(row)}\n"
             text += f"\n**Firmware:** {ref(path, row['firmware_id']) if row['firmware_id'] else 'Unknown / unspecified'} · **Mod build:** {row['mod_build'] or 'unspecified'}\n"
             text += f"\n{row['assertion']}\n\n**Availability:** {label(row['availability'])}. **Implementation basis:** {label(row['implementation'])}.\n"
             text += "\n## Supporting observations\n\n"
@@ -796,7 +819,7 @@ def render(catalogue):
                 text += "\n## Contradicting observations\n\n" + refs(path, row["contradicting_refs"]) + ".\n"
             text += "\n## Limits\n\n" + ("\n".join(f"- {x}" for x in row["limitations"]) or "No additional limit recorded; follow the source scope.") + "\n"
         elif kind == "evidence":
-            text += f"\n**{evidence_label(row)}.**\n"
+            text += f"\n**{evidence_label(row)}.**{draft_pill(row)}\n"
             text += f"\n**Camera:** {ref(path, row['camera_id']) if row['camera_id'] else 'Not camera-specific'} · **Project:** {ref(path, row['project_id'])}\n"
             text += f"\n**Firmware:** {ref(path, row['firmware_id']) if row['firmware_id'] else 'Not recorded'} · **Mod build:** {row['mod_build'] or 'Not specified'}\n"
             if row["camera_id"]:
@@ -814,11 +837,27 @@ def render(catalogue):
             text += "\n## Limits and assumptions\n\n" + ("\n".join(f"- {x}" for x in row["limitations"] + row["assumptions"]) or "None additionally recorded.") + "\n"
         elif kind == "source":
             text += f"\n**[Open original source]({row['url']})**\n\n**Kind:** {label(row['source_kind'])}. **Locator:** {row['locator']}.\n"
-            text += f"\n**Revision / release:** `{row['revision'] or 'Mutable page; no pinned revision'}`. **Retrieved:** {row['retrieved_on']}. **Last source check:** {row['last_checked']}.\n"
+            if row["source_kind"] == "discord":
+                parts = [f"**Server:** {row['server']}"]
+                if row.get("channel"):
+                    parts.append(f"**Channel:** #{row['channel']}")
+                if row.get("author_handle"):
+                    parts.append(f"**Author:** {row['author_handle']}")
+                if row.get("message_date"):
+                    parts.append(f"**Message date:** {row['message_date']}")
+                if row.get("message_url"):
+                    parts.append(f"[Message link]({row['message_url']})")
+                text += "\n" + " · ".join(parts) + "\n"
+                text += f"\n**Retrieved:** {row['retrieved_on']}. **Last source check:** {row['last_checked']}.\n"
+            else:
+                text += f"\n**Revision / release:** `{row['revision'] or 'Mutable page; no pinned revision'}`. **Retrieved:** {row['retrieved_on']}. **Last source check:** {row['last_checked']}.\n"
             text += f"\n**Publication:** {label(row['publication'])}. {row['reuse_note']}\n"
         elif kind == "reference":
-            status, tone = REFERENCE_STATUS[reference_status(records, row)]
+            ref_status = reference_status(records, row)
+            status, tone = REFERENCE_STATUS[ref_status]
             facts = [f"**Category:** {label(row['category'])}", f'<span class="pill pill-{tone}">{status}</span>']
+            if row.get("review_status") == "draft" and ref_status == "disputed":
+                facts.append('<span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span>')
             if row.get("address"):
                 address = row["address"]
                 span = f"`{address['value']}`" + (f" to `{address['end']}`" if address.get("end") else "")
@@ -836,10 +875,15 @@ def render(catalogue):
             text += "\n## Observations\n\n"
             for item in row["observations"]:
                 who = f" ({ref(path, item['project_id'])})" if item.get("project_id") else ""
-                text += f"- **{label(item['method']).capitalize()}**{who}: {item['summary']} Source: {ref(path, item['source_ref'])}.\n"
+                text += f"- **{label(item['method']).capitalize()}**{who}: {item['summary']} Source: {ref(path, item['source_ref'])}{obs_attribution(item)}.\n"
             if row["conflicts"]:
-                text += "\n## Conflicting reports\n\n" + "".join(f"- {c['summary']} Source: {ref(path, c['source_ref'])}.\n" for c in row["conflicts"])
-            text += f"\n**[Full detail upstream]({row['upstream_detail']})**\n"
+                text += "\n## Conflicting reports\n\n" + "".join(
+                    f"- {c['summary']} Source: {ref(path, c['source_ref'])}{obs_attribution(c)}.\n" for c in row["conflicts"]
+                )
+            if row.get("upstream_detail"):
+                text += f"\n**[Full detail upstream]({row['upstream_detail']})**\n"
+            else:
+                text += "\n*Draft from Discord; no upstream repository detail link yet.*\n"
         elif kind == "community":
             text += f"\n**[Visit {row['title']}]({row['url']})**\n\n{row['scope']}\n"
             text += f"\n**Platform:** {label(row['platform'])}. **Access:** {label(row['access'])}. **Listing basis:** {label(row['listing_basis'])}.\n"
@@ -880,13 +924,16 @@ def render(catalogue):
             continue
         if kind == "reference":
             text += ("[Firmware builds](../firmware/index.md) · [Known hazards](#trouble-spots) · [Diagnose by symptom](#diagnose-by-symptom) · "
-                     "[Stock features](#built-in-features-by-build) · [Platform comparison](#platform-by-build)\n\n")
+                     "[Stock features](#built-in-features-by-build) · [Platform comparison](#platform-by-build)\n\n"
+                     '<div class="draft-filter" data-draft-filter hidden>\n'
+                     '  <label><input type="checkbox" data-draft-toggle checked> Show unverified Discord drafts</label>\n'
+                     '</div>\n\n')
             rows = catalogue.of_type("reference")
             hazards = [r for r in rows if r["category"] == "hazard"]
             if hazards:
                 text += "## Trouble spots\n\n| Rule | Cameras | Status |\n|---|---|---|\n"
                 for row in hazards:
-                    text += f"| {ref(path, row['id'])} | {', '.join(short_name(records[c]['title']) for c in row['camera_ids'])} | {REFERENCE_STATUS[reference_status(records, row)][0]} |\n"
+                    text += f"| {ref(path, row['id'])} | {', '.join(short_name(records[c]['title']) for c in row['camera_ids'])} | {ref_status_cell(records, row)} |\n"
                 text += "\n"
                 text += symptom_index(catalogue, path, hazards, ref)
             for category, heading, intro in (
@@ -903,7 +950,11 @@ def render(catalogue):
                     cells = []
                     for firmware in builds:
                         match = [r for r in cat_rows if (r.get("trait") or r["feature_id"]) == key and r["firmware_ids"][0] == firmware["id"]]
-                        cells.append(f"[{cell(trait_value(match[0]))}]({link(path, view_path(match[0]))})" if match else "")
+                        if match:
+                            mark = ' <span class="draft-mark" data-review-status="draft">(draft)</span>' if match[0].get("review_status") == "draft" else ""
+                            cells.append(f"[{cell(trait_value(match[0]))}]({link(path, view_path(match[0]))}){mark}")
+                        else:
+                            cells.append("")
                     title = trait_title(catalogue, {"category": category, "trait": key, "feature_id": key})
                     text += f"| {cell(title)} | " + " | ".join(cells) + " |\n"
                 text += "\n"
@@ -912,7 +963,7 @@ def render(catalogue):
                 if entries:
                     text += f"## {records[firmware['camera_id']]['title']}, {firmware['title']}\n\n| Name | Address | Category | Status |\n|---|---|---|---|\n"
                     for row in entries:
-                        text += f"| {ref(path, row['id'])} | `{row['address']['value']}` | {label(row['category'])} | {REFERENCE_STATUS[reference_status(records, row)][0]} |\n"
+                        text += f"| {ref(path, row['id'])} | `{row['address']['value']}` | {label(row['category'])} | {ref_status_cell(records, row)} |\n"
                     text += "\n"
             text += "What belongs here, and what stays upstream: [the reference policy](../../maintenance/reference-policy.md). For detailed research, start with [Olympus firmware research](../projects/oly-fw-analysis.md).\n"
             outputs[path] = text
@@ -1002,10 +1053,14 @@ def render(catalogue):
             continue
         path = f"agents/routes/reference/{slug(camera['id'])}.md"
         text = GENERATED + f"# Technical reference: {camera['title']}\n\n"
-        text += "Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Follow Detail for the explanation.\n\n"
+        has_drafts = any(r.get("review_status") == "draft" or reference_status(records, r) == "draft" for r in entries)
+        draft_note = " Draft entries are unverified Discord leads, not confirmed facts." if has_drafts else ""
+        text += f"Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict.{draft_note} Follow Detail for the explanation.\n\n"
         details = []
 
         def detail(url):
+            if not url:
+                return "—"
             if url not in details:
                 details.append(url)
             return f"[d{details.index(url) + 1}]"
