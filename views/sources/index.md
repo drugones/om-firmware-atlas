@@ -10,6 +10,7 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Caduceus Discord —](caduceus-discord.central-repo.md) | Public |
 | [Caduceus Discord —](caduceus-discord.dev-general.md) | Public |
 | [Caduceus Discord —](caduceus-discord.general.md) | Public |
+| [Caduceus Discord —](caduceus-discord.om3-help.md) | Public |
 | [Caduceus Discord —](caduceus-discord.om3-updates.md) | Public |
 | [Caduceus Discord —](caduceus-discord.other-firmware.md) | Public |
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |

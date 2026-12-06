@@ -7,6 +7,7 @@ Containers, exact inputs, components, addressing and startup.
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [models.md](../../../knowledge/comparisons/models.md) | Use shared code as a research lead while retaining model, build and method boundaries. Load when: planning a port; comparing firmware families | 4,323 | ~1,081 |
-| [identity.md](../../../knowledge/platform/identity.md) | Separate model/version labels, byte identity and component/runtime mappings. Load when: identifying firmware; decoding containers; interpreting addresses | 1,721 | ~431 |
+| [identity.md](../../../knowledge/platform/identity.md) | Separate model/version labels, byte identity and component/runtime mappings. Load when: identifying firmware; decoding containers; interpreting addresses | 2,488 | ~622 |
+| [imaging-video-power.md](../../../knowledge/subsystems/imaging-video-power.md) | TruePic DSP jobs, subject-detection hardware paths, H.264/H.265 encoder limits and camera power observations. Load when: working on Live ND or DSP jobs; investigating subject detection; analysing video modes or open gate; checking battery and power behaviour | 5,224 | ~1,306 |
 
 Load declared guide dependencies first; at most three guides along a dependency path. A scoped upstream claim is not a community-wide rule.
