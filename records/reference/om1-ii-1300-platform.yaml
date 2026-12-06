@@ -1,0 +1,171 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.om1-ii-1300.soc-id
+  title: SoC identifier, OM-1 Mark II 1.3
+  summary: 'SoC device-tree identifier for OM-1 Mark II 1.3: ntcj,nep1.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  trait: trait.soc-id
+  value: ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic)
+  note: '[observed] Device-tree compatible string reported identical between OM-1 Mark II 1.3 and OM-3 1.1.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Reported device-tree name ntcj,nep1 in OM-1 Mark II 1.3 and OM-3 1.1.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.main-cpu
+  title: Main CPU, OM-1 Mark II 1.3
+  summary: 'Main CPU for OM-1 Mark II 1.3: four MN103 cores (CPU0 to CPU3), managing ARM cluster power.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  trait: trait.main-cpu
+  value: MN103/AM33-2, 4 cores (CPU0 to CPU3)
+  note: '[observed] Task names include REC_MAIN_CPU2 and MDET_CALC_MAIN_CPU3; the MN103 side powers the ARM cluster up and down via TSK_CA53PWR_MNGR.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Identified four MN103 cores (CPU0–CPU3) and TSK_CA53PWR_MNGR.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.arm-coprocessor
+  title: ARM co-processor, OM-1 Mark II 1.3
+  summary: 'ARM co-processor for OM-1 Mark II 1.3: dual-core Cortex-A53 running 64-bit Linux 4.14.222 (~82 MiB RAM).'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  trait: trait.arm-coprocessor
+  value: 2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM)
+  note: '[observed] Linux kernel built 21 Feb 2025 handles Wi-Fi, USB and SD with no imaging hardware on the ARM side.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Reported 64-bit Linux 4.14.222 (built 21 Feb 2025) with ~82 MiB RAM handling Wi-Fi, USB and SD.'
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: nsud
+    message_date: '2026-11-19'
+    summary: '[observed] Confirmed 2 Cortex-A53 cores from device tree and kernel configuration.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.subject-accelerator
+  title: Subject-detection / AI block, OM-1 Mark II 1.3
+  summary: 'Subject detection on OM-1 Mark II 1.3 runs on CPU3 driving a dedicated deep-learning peripheral (~9 MB networks).'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - capture
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  trait: trait.subject-accelerator
+  value: CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets)
+  note: '[observed / inference] Subject detection runs as tasks on CPU3 with ~9 MB weight blobs; clock list names a deep-learning block.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed / inference] Subject detection tasks on CPU3 with ~9 MB networks suggesting hardware acceleration.'
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: nsud
+    message_date: '2026-11-24'
+    summary: '[observed] CPU3 drives a separate NPU-style peripheral; clock list names a deep-learning block.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.gpu
+  title: Graphics / display GPU, OM-1 Mark II 1.3
+  summary: 'OM-1 Mark II 1.3 includes a GPU used for slideshows and thumbnails.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - display
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  trait: trait.gpu
+  value: Present (used for slideshows and thumbnails)
+  note: '[observed] Reported alongside the OM-1 Mark II 1.3 SoC peripheral survey.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] GPU present in firmware and used for slideshows and thumbnails.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.video-encoders
+  title: Video encoder blocks, OM-1 Mark II 1.3
+  summary: 'OM-1 Mark II 1.3 has three identical video encoders, pairing two for frames wider than 4096 px.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - capture
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  trait: trait.video-encoders
+  value: 3 identical encoders (2 paired above 4096 px width)
+  note: '[observed] Stock firmware already pairs two encoders for frames wider than 4096 pixels; see the addressed entry for the pairing routine.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Three identical video encoder blocks; stock firmware pairs two when frame width exceeds 4096 px.'
+  conflicts: []
+  upstream_detail: null

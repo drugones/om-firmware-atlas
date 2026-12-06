@@ -44,6 +44,16 @@ How to install official OM SYSTEM firmware from an SD card.
 
 </div>
 
+<div class="model-panel" markdown="1">
+
+### OM-1 Mark II { #for-om1-ii }
+
+The camera page links this project as a research reference.
+
+[Mods and installation](../cameras/om1-ii.md) · [Test results](../research/om1-ii.md#evidence)
+
+</div>
+
 
 ## About
 

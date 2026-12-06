@@ -24,11 +24,15 @@ Choose your exact model to see its firmware projects and release status.
 
 [OM-D E-M10 Mark IV · E140](em10-iv.md){ data-names="Olympus OM-D E-M10 Mark IV|E-M10 IV|E-M10 Mark IV|EM10IV|E140|E140" }
 
+[OM-D E-M1X · E134](em1x.md){ data-names="Olympus OM-D E-M1X|E-M1X|EM1X|E134|E134" }
+
 [OM-D E-M5 Mark III · E137](em5-iii.md){ data-names="Olympus OM-D E-M5 Mark III|E-M5 III|E-M5 Mark III|EM5III|EM5 Mk3|E137|E137" }
 
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
+
+[OM-1 Mark II · E146](om1-ii.md){ data-names="OM SYSTEM OM-1 Mark II|OM-1 II|OM-1 Mark II|OM1II|E146|E146" }
 
 [OM-3 · E147](om3.md){ data-names="OM SYSTEM OM-3|OM-3|OM3|E147|E147" }
 
@@ -45,6 +49,20 @@ Choose your exact model to see its firmware projects and release status.
 ## OM SYSTEM
 
 <div class="camera-grid" markdown="1">
+
+<div class="camera-card" markdown="1">
+
+[OM-1 Mark II](om1-ii.md){ .card-title }
+
+E146
+{ .model-code }
+
+E146: TruePic X platform comparisons, emulator coverage and Discord firmware research leads; no open-source mod release catalogued here.
+
+No mods catalogued · discovery only
+{ .card-meta }
+
+</div>
 
 <div class="camera-card" markdown="1">
 
@@ -146,6 +164,20 @@ E140
 E140: port/signature research and emulator coverage; no physical feature report imported.
 
 1 mod or port, none released yet · discovery only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[OM-D E-M1X](em1x.md){ .card-title }
+
+E134
+{ .model-code }
+
+E134: dual-TruePic VIII architecture and subject-detection reference comparisons; no open-source mod release catalogued here.
+
+No mods catalogued · discovery only
 { .card-meta }
 
 </div>

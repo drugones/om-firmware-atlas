@@ -235,3 +235,22 @@ records:
   last_checked: '2026-12-06'
   publication: public
   reuse_note: Linked and synthesised; Apache-2.0 per the repository licence.
+- type: source
+  id: source.harness.compatibility
+  title: oly-truepic-harness camera compatibility survey
+  summary: Model codes (including E134 E-M1X and E146 OM-1 Mark II), TruePic generations and MN10300/AM33 ISA survey across Olympus and OM System bodies.
+  source_refs: []
+  topics:
+  - platform
+  - emulation
+  last_reviewed: '2026-12-06'
+  url: https://github.com/Meghnus/oly-truepic-harness/blob/6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef/docs/COMPATIBILITY.md
+  source_kind: github-file
+  upstream_repo: Meghnus/oly-truepic-harness
+  revision: 6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef
+  tracked_ref: master
+  locator: docs/COMPATIBILITY.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; Apache-2.0 per the repository licence.
