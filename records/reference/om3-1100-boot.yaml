@@ -189,3 +189,82 @@ records:
     summary: Runs as stock in the lab; only its interrupt-mask half takes effect there.
   conflicts: []
   upstream_detail: https://github.com/androidfanman/caduceus-om3/blob/e32363a01aef5f0119e750f35bc96644e6d9b4eb/research/NOTES.md#per-film-r--g--b-tone-curves-build-2026-11-15-featurergb-curves-emulator-only
+- type: reference
+  id: reference.om3-1100.section-6-gap
+  title: Section 6 post-end gap and remaining code space
+  summary: Unloaded 0xFF gap after stock section 6 (~1 MB total), extended by Caduceus with disputed remaining headroom.
+  source_refs:
+  - source.emu.caduceus-om3
+  - source.caduceus-discord.general
+  - source.caduceus-discord.om3-updates
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: free-space
+  camera_ids:
+  - camera.om3
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x60f49800'
+    end: '0x6103f000'
+  note: '[observed + conflict] Runtime-cached (decoded main + 0x60021020; om-emu 0x50f287e0..0x5101dfef). Stock section 6 ends at 0x60f49800 (operand at 0x60045e9a); v0.29 raised the end to 0x60fa3000. Discord reports disagree on remaining safe space (~1 MB vs 37 B vs <1 KB), likely measuring total gap vs current slice.'
+  observations:
+  - method: static-analysis
+    source_ref: source.emu.caduceus-om3
+    project_id: project.om-emu
+    summary: Gap after section 6 spans 0x60f49800..0x6103f000 (1,005,568 bytes); Caduceus v0.29 raised the loader end at 0x60045e9a to 0x60fa3000.
+  - method: physical-camera
+    source_ref: source.caduceus-discord.general
+    project_id: project.caduceus-om3
+    author_handle: androidfanman
+    message_date: '2026-11-17'
+    summary: '[observed] Extending section 6 loader end gave about 1 MB of code space, tested step by step on a camera with a pattern.'
+  conflicts:
+  - source_ref: source.caduceus-discord.general
+    author_handle: androidfanman
+    message_date: '2026-11-24'
+    summary: '[conflict] Reported "37 bytes left" of remaining code space on OM-3 (likely within an active tail or bounded loader slice).'
+  - source_ref: source.caduceus-discord.om3-updates
+    author_handle: androidfanman
+    message_date: '2026-11-25'
+    summary: '[conflict] Reported "under 1 KB of proven-safe space left" on OM-3.'
+  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#21-the-section-table-and-the-loaders-end-words
+- type: reference
+  id: reference.om3-1100.settings-store-m-tail
+  title: Settings store M unused tail
+  summary: Unused ~24–27 KB tail at the end of the 256 KiB settings store M RAM image, flushed to flash by stock firmware.
+  source_refs:
+  - source.emu.caduceus-om3
+  - source.caduceus-discord.general
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: free-space
+  camera_ids:
+  - camera.om3
+  firmware_ids:
+  - firmware.om3-1100
+  address:
+    space: runtime-cached
+    value: '0x6295a700'
+    end: '0x62960700'
+  note: '[observed] Store M sits at 0x62920700 (0x40000 = 256 KiB). Stock settings leave the last ~24–27 KB (from offset 0x3A000 = 0x6295a700) unused; since v0.29 Caduceus keeps ~20 KB of film/mode settings there, saved to flash by stock routine 0x60063d73 without custom flash writes.'
+  observations:
+  - method: emulator
+    source_ref: source.emu.caduceus-om3
+    project_id: project.om-emu
+    summary: Store M RAM image at 0x62920700 (262,144 bytes) carries bytes at offset 0x3A000 (0x6295a700) across native power-off via 0x60063d73.
+  - method: physical-camera
+    source_ref: source.caduceus-discord.general
+    project_id: project.caduceus-om3
+    author_handle: androidfanman
+    message_date: '2026-11-17'
+    summary: '[observed] Settings memory is 256 KB with ~27 KB free at the end; Caduceus stores ~20 KB there and relies on stock settings flush.'
+  conflicts: []
+  upstream_detail: https://github.com/flatpanda/om-emu/blob/750ad39fec02157897c09e1c520f042d95fdae4e/analysis/caduceus-om3/README.md#25-store-ms-tail

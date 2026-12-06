@@ -132,6 +132,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | MVR_ENC task | runtime-cached | `0x60344f67` | function | single-source | [d54] |
 | MVR_MAIN task | runtime-cached | `0x6034804e` | function | single-source | [d54] |
 | WB_MOV task entry | runtime-cached | `0x60352daf` | function | single-source | [d30] |
+| Photo develop tone check and ROM-to-RAM tone table lead | runtime-cached | `0x6036f16e` | hook-site | draft | [d49] |
 | Movie recording size switch | runtime-cached | `0x603ecf4b` | function | single-source | [d55] |
 | AVM_FILE_MAIN task | runtime-cached | `0x603f1fa5` | function | single-source | [d54] |
 | TAKE_EXPOSE task entry | runtime-cached | `0x60442be9` | function | single-source | [d30] |

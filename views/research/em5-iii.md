@@ -225,6 +225,7 @@ Results belong to the named project and package. Emulator output does not establ
 - [NAND read pages](../reference/em5-iii-1700.nand-read-pages.md)
 - [NMI handler](../reference/em5-iii-1700.nmi-handler.md)
 - [Panasonic lens status check](../reference/em5-iii-1700.panasonic-lens-status.md)
+- [Photo develop tone check and ROM-to-RAM tone table lead](../reference/em5-iii-1700.photo-develop-tone-check.md)
 - [Picture mode loader](../reference/em5-iii-1700.picture-mode-loader.md)
 - [play_load_header_exec](../reference/em5-iii-1700.play-load-header.md)
 - [Playback load kind table](../reference/em5-iii-1700.play-load-kinds.md)

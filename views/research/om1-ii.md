@@ -25,6 +25,13 @@ No feature-level assertion is catalogued yet. This is a coverage gap, not a find
 
 [File identity, platform and stock features](../firmware/om1-ii-1300.md)
 
+### Build-specific reference
+
+- [Main CPU code base](../reference/om1-ii-1300.main-code-base.md)
+- [Memory controller clock register](../reference/om1-ii-1300.memory-clock-reg.md)
+- [Memory PLL frequency table](../reference/om1-ii-1300.memory-pll-table.md)
+- [Dual video-encoder pairing routine](../reference/om1-ii-1300.video-encoder-pair.md)
+
 [Community and discussion](../../docs/community.md){ #talk }
 
 ## Sources and record

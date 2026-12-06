@@ -159,6 +159,7 @@ Results belong to the named project and package. Emulator output does not establ
 - [Keep patch state out of the loaded firmware image](../reference/hazard.state-in-loaded-image.md)
 - [Never write into the unprotected bootloader region](../reference/hazard.unprotected-bootloader.md)
 - [Leave the compressed section holding the card updater stock](../reference/hazard.updater-section-stock.md)
+- [Debug shell damage command handler](../reference/om5-ii-1100.debug-damage-cmd.md)
 - [Free DRAM gap](../reference/om5-ii-1100.dram-free-gap.md)
 - [Picture editor setting read](../reference/om5-ii-1100.editor-read.md)
 - [FastEndCb hook site](../reference/om5-ii-1100.fastendcb-hook.md)

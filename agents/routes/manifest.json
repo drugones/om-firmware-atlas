@@ -431,8 +431,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/caduceus-discord.yaml": {
-      "approx_tokens": 870,
-      "bytes": 3477,
+      "approx_tokens": 1046,
+      "bytes": 4183,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/db.yaml": {

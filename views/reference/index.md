@@ -258,6 +258,7 @@ Hardware and layout facts per stock firmware build.
 | [MVR_ENC task](em5-iii-1700.mvr-enc-task.md) | `0x60344f67` | function | Single source |
 | [MVR_MAIN task](em5-iii-1700.mvr-main-task.md) | `0x6034804e` | function | Single source |
 | [WB_MOV task entry](em5-iii-1700.wb-mov-task.md) | `0x60352daf` | function | Single source |
+| [Photo develop tone check and ROM-to-RAM tone table lead](em5-iii-1700.photo-develop-tone-check.md) | `0x6036f16e` | hook site | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Movie recording size switch](em5-iii-1700.movie-size-switch.md) | `0x603ecf4b` | function | Single source |
 | [AVM_FILE_MAIN task](em5-iii-1700.avm-file-main-task.md) | `0x603f1fa5` | function | Single source |
 | [TAKE_EXPOSE task entry](em5-iii-1700.take-expose-task.md) | `0x60442be9` | function | Single source |
@@ -326,6 +327,15 @@ Hardware and layout facts per stock firmware build.
 |---|---|---|---|
 | [Main CPU base, E-PM2 1.6](epm2-1600.main-cpu-base.md) | `0x7e421020` | layout | Camera-confirmed |
 
+## OM SYSTEM OM-1 Mark II, om1-ii firmware 1.3, build 1300
+
+| Name | Address | Category | Status |
+|---|---|---|---|
+| [Main CPU code base](om1-ii-1300.main-code-base.md) | `0x60021020` | layout | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Memory PLL frequency table](om1-ii-1300.memory-pll-table.md) | `0x600841ed` | table | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Dual video-encoder pairing routine](om1-ii-1300.video-encoder-pair.md) | `0x617639da` | function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Memory controller clock register](om1-ii-1300.memory-clock-reg.md) | `0x9880050c` | data | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
 ## OM SYSTEM OM-3, om3 firmware 1.1, build 1100
 
 | Name | Address | Category | Status |
@@ -346,10 +356,12 @@ Hardware and layout facts per stock firmware build.
 | [fclose](om3-1100.fclose.md) | `0x608d4d2b` | function | Camera-confirmed |
 | [fread](om3-1100.fread.md) | `0x608d4eb7` | function | Camera-confirmed |
 | [Section 4 free tail](om3-1100.section-4-tail.md) | `0x60a8f088` | free space | Single source |
+| [Section 6 post-end gap and remaining code space](om3-1100.section-6-gap.md) | `0x60f49800` | free space | Disputed <span class="pill pill-draft" data-review-status="draft">Draft</span> |
 | [Start a software timer](om3-1100.timer-start.md) | `0x612970e8` | function | Camera-confirmed |
 | [Touch timer re-arm](om3-1100.touch-timer-rearm.md) | `0x612a8db3` | hook site | Camera-confirmed |
 | [Screen factory table](om3-1100.screen-factory.md) | `0x615025d8` | table | Single source |
 | [Section 9 free tail](om3-1100.section-9-tail.md) | `0x619a966c` | free space | Single source |
+| [Settings store M unused tail](om3-1100.settings-store-m-tail.md) | `0x6295a700` | free space | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Section copied mask](om3-1100.copied-mask.md) | `0xa32de590` | data | Corroborated |
 
 ## OM SYSTEM OM-5, om5 firmware 1.2, build 1200
@@ -366,6 +378,7 @@ Hardware and layout facts per stock firmware build.
 | Name | Address | Category | Status |
 |---|---|---|---|
 | [Section descriptor table](om5-ii-1100.section-table.md) | `0x600284fc` | table | Single source |
+| [Debug shell damage command handler](om5-ii-1100.debug-damage-cmd.md) | `0x60174685` | function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [FastEndCb hook site](om5-ii-1100.fastendcb-hook.md) | `0x601b1362` | hook site | Camera-confirmed |
 | [White balance commit](om5-ii-1100.wb-commit.md) | `0x602d19b6` | hook site | Single source |
 | [Section 2 tail filler](om5-ii-1100.section-2-tail.md) | `0x605af4c0` | free space | Camera-confirmed |

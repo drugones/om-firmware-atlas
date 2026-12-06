@@ -1,0 +1,118 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.om1-ii-1300.main-code-base
+  title: Main CPU code base
+  summary: Runtime-cached base of the decoded main block; om-emu addresses equal runtime minus 0x10021020.
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - emulation
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: layout
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  address:
+    space: runtime-cached
+    value: '0x60021020'
+  note: '[observed] Runtime-cached addresses equal decoded main offset + 0x60021020 (matching OM-3 1.1). Because om-emu maps the decoded main block at 0x50000000, om-emu address = OM-1 Mark II 1.3 runtime address - 0x10021020.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Reported om-emu address = OM-1 Mark II 1.3 runtime address - 0x10021020 (base 0x60021020 vs 0x50000000).'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.memory-pll-table
+  title: Memory PLL frequency table
+  summary: Table of memory PLL operating points from 840 MHz to 1600 MHz in OM-1 Mark II 1.3.
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: table
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  address:
+    space: runtime-cached
+    value: '0x600841ed'
+  note: '[observed] Runtime-cached address (om-emu 0x500631cd). Stock clk debug command prints memory-controller clocks; active selection is reflected in 0x9880050c.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Memory PLL chosen from an 840–1600 MHz table at runtime address 0x600841ed.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.video-encoder-pair
+  title: Dual video-encoder pairing routine
+  summary: Routine that pairs two of the three identical video encoders for frames wider than 4096 pixels.
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - capture
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: function
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  address:
+    space: runtime-cached
+    value: '0x617639da'
+  note: '[observed] Runtime-cached address (om-emu 0x517429ba). Stock firmware already splits frames wider than 4096 px across two encoder blocks.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Routine at runtime address 0x617639da pairs two video encoders when frame width exceeds 4096 px.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.om1-ii-1300.memory-clock-reg
+  title: Memory controller clock register
+  summary: MMIO register whose bits 12 to 15 hold the active memory clock; blank 800 MHz stand-in in om-emu.
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - emulation
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: data
+  camera_ids:
+  - camera.om1-ii
+  firmware_ids:
+  - firmware.om1-ii-1300
+  address:
+    space: runtime-uncached
+    value: '0x9880050c'
+  note: '[observed + emulator] Bits 12–15 report the real memory clock selected from 0x600841ed; om-emu shows 800 MHz because the MMIO word reads zero/blank.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[observed] Bits 12–15 of MMIO register 0x9880050c hold the active memory clock.'
+  - method: emulator
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: AnAnonymousApe
+    message_date: '2026-11-19'
+    summary: '[emulator] om-emu reports 800 MHz for this register because the unmodelled MMIO address is blank.'
+  conflicts: []
+  upstream_detail: null
