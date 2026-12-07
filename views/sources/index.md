@@ -7,12 +7,12 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | Entry | What you will find |
 |---|---|
 | [Caduceus Discord server](caduceus-discord.md) | Public firmware-development channels on the Caduceus Discord server; per-channel sub-sources pin individual channels. |
-| [Caduceus Discord —](caduceus-discord.central-repo.md) | Public |
-| [Caduceus Discord —](caduceus-discord.dev-general.md) | Public |
-| [Caduceus Discord —](caduceus-discord.general.md) | Public |
-| [Caduceus Discord —](caduceus-discord.om3-help.md) | Public |
-| [Caduceus Discord —](caduceus-discord.om3-updates.md) | Public |
-| [Caduceus Discord —](caduceus-discord.other-firmware.md) | Public |
+| [Caduceus Discord — #central-repo](caduceus-discord.central-repo.md) | Public #central-repo channel discussion on the Caduceus Discord server (13 Nov – 6 Dec 2026). |
+| [Caduceus Discord — #dev-general](caduceus-discord.dev-general.md) | Public #dev-general channel discussion on the Caduceus Discord server (13 Nov – 6 Dec 2026). |
+| [Caduceus Discord — #general](caduceus-discord.general.md) | Public #general channel discussion on the Caduceus Discord server (13 Nov – 6 Dec 2026). |
+| [Caduceus Discord — #om3-help](caduceus-discord.om3-help.md) | Public #om3-help user reports and troubleshooting channel on the Caduceus Discord server (13 Nov – 6 Dec 2026). |
+| [Caduceus Discord — #om3-updates](caduceus-discord.om3-updates.md) | Public #om3-updates channel announcements and release notes on the Caduceus Discord server (13 Nov – 6 Dec 2026). |
+| [Caduceus Discord — #other-firmware](caduceus-discord.other-firmware.md) | Public #other-firmware channel discussion on the Caduceus Discord server (13 Nov – 6 Dec 2026). |
 | [Caduceus for E-M10 Mark IV address map, E140 1.1](cem10iv.address-map.md) | Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis. |
 | [Caduceus for E-M10 Mark IV hardware test log](cem10iv.hardware.md) | Phase 4 camera steps 1 to 6 with package hashes, the v0.1.0 release gates, and the 31-look, combined-build and base-curve follow-ups. |
 | [Caduceus for E-M10 Mark IV install guide](cem10iv.install.md) | Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features of current builds. |

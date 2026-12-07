@@ -270,6 +270,6 @@ The owner reports overall success with v0.2.0-alpha1 on the Mark II running stoc
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 - [Color Profile grain note](../sources/om5.cp-grain.md)
-- [Caduceus Discord —](../sources/caduceus-discord.other-firmware.md)
+- [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
 [Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-06.

@@ -19,6 +19,6 @@ A discussion venue is a place to find people and sources. It is not evidence tha
 ## Sources and record
 
 - [Firmware Hero — Caduceus OM-3 tracker](../sources/community.firmware-hero.md)
-- [Caduceus Discord —](../sources/caduceus-discord.general.md)
+- [Caduceus Discord — #general](../sources/caduceus-discord.general.md)
 
 [Canonical record](../../records/community/venues.yaml) · Substantively reviewed: 2026-12-06.

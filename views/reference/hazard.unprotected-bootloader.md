@@ -17,12 +17,12 @@ On the OM-5 Mark II the bootloader region is neither read- nor write-protected a
 
 ## Observations
 
-- **Physical camera**: [observed] OM-5 Mark II bootloader was readable and lacked write protection; boot ROM recovery access remains unknown. Source: [Caduceus Discord —](../sources/caduceus-discord.central-repo.md) (CURLY3Y, 2026-11-18).
+- **Physical camera**: [observed] OM-5 Mark II bootloader was readable and lacked write protection; boot ROM recovery access remains unknown. Source: [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md) (CURLY3Y, 2026-11-18).
 
 *Draft from Discord; no upstream repository detail link yet.*
 
 ## Sources and record
 
-- [Caduceus Discord —](../sources/caduceus-discord.central-repo.md)
+- [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md)
 
 [Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.

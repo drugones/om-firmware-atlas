@@ -861,8 +861,8 @@ The project's current stable release is v0.40.3 for OM-3 firmware 1.1, camera-te
 - [Caduceus for OM-3 v0.41-beta6 (test version)](../sources/om3.v041-beta6.md)
 - [Caduceus for OM-3 v0.41-beta7 (test version)](../sources/om3.v041-beta7.md)
 - [Caduceus OM-3 Film ISO notes](../sources/om3.film-iso.md)
-- [Caduceus Discord —](../sources/caduceus-discord.dev-general.md)
-- [Caduceus Discord —](../sources/caduceus-discord.om3-help.md)
-- [Caduceus Discord —](../sources/caduceus-discord.general.md)
+- [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
+- [Caduceus Discord — #om3-help](../sources/caduceus-discord.om3-help.md)
+- [Caduceus Discord — #general](../sources/caduceus-discord.general.md)
 
 [Canonical record](../../records/projects/caduceus-om3.yaml) · Substantively reviewed: 2026-12-06.
