@@ -7,6 +7,6 @@ Binutils, Ghidra/REA and optional IDA setups.
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
 | [debug-and-rigs.md](../../../knowledge/interfaces/debug-and-rigs.md) | Stock SD debug triggers, Wi-Fi and USB diagnostic shells, firmware dump paths and automated hardware test rigs. Load when: enabling a debug shell; dumping stock firmware; building a camera test rig; investigating USB or Wi-Fi protocols | 3,828 | ~957 |
-| [analysis.md](../../../knowledge/tooling/analysis.md) | Distinguish GNU tools, a specific Ghidra/REA setup and optional IDA configurations. Load when: setting up disassembly; choosing decompiler or MCP access | 4,072 | ~1,018 |
+| [analysis.md](../../../knowledge/tooling/analysis.md) | Distinguish GNU tools, a specific Ghidra/REA setup and optional IDA configurations. Load when: setting up disassembly; choosing decompiler or MCP access | 4,078 | ~1,020 |
 
 Load declared guide dependencies first; at most three guides along a dependency path. A scoped upstream claim is not a community-wide rule.

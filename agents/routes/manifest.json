@@ -46,8 +46,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/tooling/analysis.md": {
-      "approx_tokens": 1018,
-      "bytes": 4072,
+      "approx_tokens": 1020,
+      "bytes": 4078,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em1-iii.yaml": {

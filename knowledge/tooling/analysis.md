@@ -19,7 +19,7 @@ For agent-accessible decompilation, the E-P7 [REA setup](../../views/sources/ep7
 
 The [IDA profile](../../views/sources/fishcu.ida.md) documents a tested historical combination. The REA guide describes different availability/requirements. Keep those configurations attributed rather than declaring a universal IDA requirement. Installation steps and tool/module revisions remain in the pinned upstream profile.
 
-# Ghidra MN103 modules and compiler ABI references
+# MN103 disassembler modules and compiler ABI references
 
 Two SLEIGH modules cover the MN103 family: [ghidra-mn103](../../views/projects/ghidra-mn103.md) (generated from GNU binutils tables with `ptrregs` calling-convention support, section splitting and peripheral register scripts) and the alternative [Ghidra-Rare fork](../../views/sources/tooling.ghidra-rare.md) (`mn10300` / `am33` / `AM33-2` with `setlb` loop-context tracking and `UDF20–35` forms).
 
