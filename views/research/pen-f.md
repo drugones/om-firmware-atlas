@@ -46,6 +46,7 @@ Results belong to the named project and package. Emulator output does not establ
 ### Build-specific reference
 
 - [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md)
+- [Do not rely on the in-camera updater to reject every malformed image](../reference/hazard.inactive-flasher-checks.md)
 - [Align structures with 32-bit fields to four bytes](../reference/hazard.word-alignment.md)
 - [COLOR builder call site](../reference/pen-f-3101.color-builder-call.md)
 - [COLOR table](../reference/pen-f-3101.color-table.md)

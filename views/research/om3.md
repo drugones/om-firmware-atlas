@@ -63,8 +63,10 @@ Results belong to the named project and package. Emulator output does not establ
 
 ### Build-specific reference
 
+- [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](../reference/hazard.defer-work-to-half-press.md)
 - [Take section bounds from the loader, not from 0xFF runs](../reference/hazard.ff-is-not-free.md)
 - [Point OSD picture descriptors into the heap](../reference/hazard.osd-pictures-in-heap.md)
+- [Do not remap the power lever without handling the hardware power-on state](../reference/hazard.power-lever-remap.md)
 - [Gate on section initialisation, not on the load request](../reference/hazard.ready-not-requested.md)
 - [Only call code in a section that has already loaded](../reference/hazard.section-load-order.md)
 - [Keep work done with interrupts masked short](../reference/hazard.short-masked-windows.md)
@@ -82,10 +84,12 @@ Results belong to the named project and package. Emulator output does not establ
 - [Screen factory table](../reference/om3-1100.screen-factory.md)
 - [Section 1 free tail](../reference/om3-1100.section-1-tail.md)
 - [Section 4 free tail](../reference/om3-1100.section-4-tail.md)
+- [Section 6 post-end gap and remaining code space](../reference/om3-1100.section-6-gap.md)
 - [Section 9 free tail](../reference/om3-1100.section-9-tail.md)
 - [Section loader](../reference/om3-1100.section-loader.md)
 - [Section descriptor table](../reference/om3-1100.section-table.md)
 - [Setting getter by id](../reference/om3-1100.setting-getter.md)
+- [Settings store M unused tail](../reference/om3-1100.settings-store-m-tail.md)
 - [Start a software timer](../reference/om3-1100.timer-start.md)
 - [Software timer table](../reference/om3-1100.timer-table.md)
 - [Touch timer re-arm](../reference/om3-1100.touch-timer-rearm.md)

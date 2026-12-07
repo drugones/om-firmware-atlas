@@ -123,7 +123,10 @@ class AtlasTests(unittest.TestCase):
             raise urllib.error.URLError("synthetic offline fixture")
 
         report = freshness(self.catalogue, fetch=True, today=dt.date(2026, 11, 18), fetcher=unavailable)
-        self.assertTrue(all(row["state"] == "check-failed" for row in report["sources"]))
+        self.assertTrue(all(
+            row["state"] == ("unsupported" if self.catalogue.records[row["id"]]["source_kind"] == "discord" else "check-failed")
+            for row in report["sources"]
+        ))
         self.assertEqual(before, self.catalogue.records)
 
     @staticmethod
@@ -527,6 +530,112 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("## Firmware and technical reference", outputs["views/research/em5-iii.md"])
         self.assertIn("## Built-in features", outputs["views/firmware/om5-1200.md"])
         self.assertIn("platform and built-in features", outputs["agents/routes/reference/om5.md"])
+
+    def _add_discord_channel_source(self, source_id="source.caduceus-discord.dev-general", channel="dev-general"):
+        row = copy.deepcopy(self.catalogue.records["source.caduceus-discord"])
+        row.update(id=source_id, channel=channel, locator=f"#{channel} on Caduceus Discord")
+        self.catalogue.records[source_id] = row
+        self.catalogue.paths[source_id] = "records/sources/caduceus-discord.yaml"
+        return row
+
+    def test_discord_source_validation(self):
+        row = self._add_discord_channel_source()
+        self.assertEqual(self.catalogue.validate(), [])
+
+        del row["server"]
+        self.assertTrue(any("discord source requires server" in e for e in self.catalogue.validate()))
+        row["server"] = "Caduceus Discord"
+        row["tracked_ref"] = "main"
+        self.assertTrue(any("tracked_ref" in e for e in self.catalogue.validate()))
+        del row["tracked_ref"]
+        row["message_url"] = "https://discord.com/channels/1/2/3"
+        self.assertTrue(any("message_url requires message_date" in e for e in self.catalogue.validate()))
+
+    def test_discord_only_claims_require_draft(self):
+        src = self._add_discord_channel_source()
+        ref_row = self.reference()
+        ref_row["source_refs"] = [src["id"]]
+        ref_row["observations"] = [{"method": "physical-camera", "source_ref": src["id"], "summary": "Observed on camera."}]
+        ref_row["upstream_detail"] = None
+        self.assertTrue(any("must set review_status: draft" in e for e in self.catalogue.validate()))
+        ref_row["review_status"] = "draft"
+        self.assertEqual(self.catalogue.validate(), [])
+
+        cap = self.catalogue.records["capability.om5-ii-alpha12-overall"]
+        cap["source_refs"] = [src["id"]]
+        self.assertTrue(any("capability citing only discord sources must set review_status: draft" in e for e in self.catalogue.validate()))
+        cap["review_status"] = "draft"
+
+        ev = self.catalogue.records["evidence.om5-prealpha1-boot"]
+        ev["source_refs"] = [src["id"]]
+        self.assertTrue(any("evidence citing only discord sources must set review_status: draft" in e for e in self.catalogue.validate()))
+        ev["review_status"] = "draft"
+
+        proj = self.catalogue.records["project.caduceus-om3"]
+        proj["features"][0]["source_ref"] = src["id"]
+        self.assertTrue(any("cites a discord source and must set review_status: draft" in e for e in self.catalogue.validate()))
+        proj["features"][0]["review_status"] = "draft"
+
+        proj.setdefault("work_items", []).append({
+            "summary": "Discord-reported issue", "state": "open",
+            "url": "https://discord.gg/fKpcKGsNPY", "source_ref": src["id"],
+        })
+        self.assertTrue(any("cites a discord source and must set review_status: draft" in e for e in self.catalogue.validate()))
+        proj["work_items"][-1]["review_status"] = "draft"
+        self.assertEqual(self.catalogue.validate(), [])
+
+    def test_draft_reference_status_and_upstream_detail_rules(self):
+        s1 = self._add_discord_channel_source("source.caduceus-discord.ch1", "ch1")
+        s2 = self._add_discord_channel_source("source.caduceus-discord.ch2", "ch2")
+        ref_row = self.reference()
+        ref_row["source_refs"] = [s1["id"], s2["id"]]
+        ref_row["observations"] = [
+            {"method": "physical-camera", "source_ref": s1["id"], "summary": "First report.", "author_handle": "alice", "message_date": "2026-12-01"},
+            {"method": "static-analysis", "source_ref": s2["id"], "summary": "Second report."},
+        ]
+        ref_row["upstream_detail"] = None
+        ref_row["review_status"] = "draft"
+        self.assertEqual(reference_status(self.catalogue.records, ref_row), "draft")
+
+        ref_row["conflicts"] = [{"source_ref": s2["id"], "summary": "Disputed size."}]
+        self.assertEqual(reference_status(self.catalogue.records, ref_row), "disputed")
+        ref_row["conflicts"] = []
+
+        # Adding a pinned non-Discord physical-camera observation and flipping to verified promotes it.
+        non_discord_src = next(
+            s["id"] for s in self.catalogue.of_type("source")
+            if s.get("upstream_repo") and (s.get("revision") or s.get("content_sha256"))
+        )
+        ref_row["source_refs"].append(non_discord_src)
+        ref_row["observations"].append({"method": "physical-camera", "source_ref": non_discord_src, "summary": "Verified on hardware."})
+        # Without upstream_detail, verified fails validation.
+        ref_row["review_status"] = "verified"
+        self.assertTrue(any("upstream_detail must link" in e for e in self.catalogue.validate()))
+        ref_row["upstream_detail"] = f"https://github.com/{self.catalogue.records[non_discord_src]['upstream_repo']}/blob/main/README.md"
+        self.assertEqual(self.catalogue.validate(), [])
+        self.assertEqual(reference_status(self.catalogue.records, ref_row), "camera-confirmed")
+
+    def test_discord_freshness_is_unsupported(self):
+        src = self._add_discord_channel_source()
+        result = inspect_remote(src, lambda *a, **kw: (_ for _ in ()).throw(AssertionError("should not fetch")))
+        self.assertEqual(result["state"], "unsupported")
+
+    def test_draft_badge_and_route_warning_rendered(self):
+        src = self._add_discord_channel_source()
+        ref_row = self.reference()
+        ref_row["source_refs"] = [src["id"]]
+        ref_row["observations"] = [{"method": "static-analysis", "source_ref": src["id"], "summary": "Lead.", "author_handle": "bob", "message_date": "2026-12-02"}]
+        ref_row["upstream_detail"] = None
+        ref_row["review_status"] = "draft"
+        outputs = render(self.catalogue)
+        page = outputs[f"views/reference/{ref_row['id'].split('.', 1)[1]}.md"]
+        self.assertIn("Draft, unverified (Discord)", page)
+        self.assertIn("bob, 2026-12-02", page)
+        self.assertIn("no upstream repository detail link yet", page)
+        self.assertIn('data-draft-filter', outputs["views/reference/index.md"])
+        self.assertIn('data-review-status="draft"', outputs["views/reference/index.md"])
+        cam_slug = ref_row["camera_ids"][0].split(".", 1)[1]
+        self.assertIn("Draft entries are unverified Discord leads, not confirmed facts.", outputs[f"agents/routes/reference/{cam_slug}.md"])
 
 
 if __name__ == "__main__":

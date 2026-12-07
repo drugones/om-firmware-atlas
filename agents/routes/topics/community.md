@@ -6,6 +6,6 @@ Public discussion venues and how to turn a message into a source.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [venues.yaml](../../../records/community/venues.yaml) | Community links and their listing/check scope; not technical test evidence | 1,320 | ~330 |
+| [venues.yaml](../../../records/community/venues.yaml) | Community links and their listing/check scope; not technical test evidence | 2,714 | ~679 |
 
 Load declared guide dependencies first; at most three guides along a dependency path. A scoped upstream claim is not a community-wide rule.

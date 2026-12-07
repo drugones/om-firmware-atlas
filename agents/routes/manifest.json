@@ -1,33 +1,38 @@
 {
   "files": {
     "knowledge/comparisons/models.md": {
-      "approx_tokens": 620,
-      "bytes": 2478,
+      "approx_tokens": 1081,
+      "bytes": 4323,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/emulation/coverage.md": {
-      "approx_tokens": 674,
-      "bytes": 2695,
+      "approx_tokens": 991,
+      "bytes": 3962,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "knowledge/interfaces/debug-and-rigs.md": {
+      "approx_tokens": 957,
+      "bytes": 3828,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/interfaces/looks.md": {
-      "approx_tokens": 422,
-      "bytes": 1688,
+      "approx_tokens": 761,
+      "bytes": 3044,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/methods/patching.md": {
-      "approx_tokens": 1239,
-      "bytes": 4955,
+      "approx_tokens": 1943,
+      "bytes": 7771,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/platform/identity.md": {
-      "approx_tokens": 431,
-      "bytes": 1721,
+      "approx_tokens": 677,
+      "bytes": 2706,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/subsystems/colour.md": {
-      "approx_tokens": 751,
-      "bytes": 3003,
+      "approx_tokens": 1315,
+      "bytes": 5258,
       "method": "ceil(utf8-bytes/4)"
     },
     "knowledge/subsystems/display.md": {
@@ -35,9 +40,14 @@
       "bytes": 4471,
       "method": "ceil(utf8-bytes/4)"
     },
+    "knowledge/subsystems/imaging-video-power.md": {
+      "approx_tokens": 1306,
+      "bytes": 5224,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "knowledge/tooling/analysis.md": {
-      "approx_tokens": 392,
-      "bytes": 1566,
+      "approx_tokens": 1018,
+      "bytes": 4072,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/em1-iii.yaml": {
@@ -60,6 +70,11 @@
       "bytes": 502,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/cameras/em1x.yaml": {
+      "approx_tokens": 122,
+      "bytes": 486,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/cameras/em5-iii.yaml": {
       "approx_tokens": 151,
       "bytes": 602,
@@ -78,6 +93,11 @@
     "records/cameras/epm2.yaml": {
       "approx_tokens": 116,
       "bytes": 461,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/cameras/om1-ii.yaml": {
+      "approx_tokens": 136,
+      "bytes": 542,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/cameras/om3.yaml": {
@@ -221,8 +241,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/community/venues.yaml": {
-      "approx_tokens": 330,
-      "bytes": 1320,
+      "approx_tokens": 679,
+      "bytes": 2714,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/evidence/caduceus-em10-iv.yaml": {
@@ -315,6 +335,11 @@
       "bytes": 631,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/firmware/em1x/em1x-2400.yaml": {
+      "approx_tokens": 154,
+      "bytes": 616,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/firmware/em5-iii/em5-iii-1700.yaml": {
       "approx_tokens": 171,
       "bytes": 682,
@@ -333,6 +358,11 @@
     "records/firmware/epm2/epm2-1600.yaml": {
       "approx_tokens": 161,
       "bytes": 641,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/firmware/om1-ii/om1-ii-1300.yaml": {
+      "approx_tokens": 153,
+      "bytes": 611,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/firmware/om3/om3-1100.yaml": {
@@ -366,8 +396,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om3.yaml": {
-      "approx_tokens": 7999,
-      "bytes": 31995,
+      "approx_tokens": 8984,
+      "bytes": 35936,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om5-tadejs.yaml": {
@@ -376,8 +406,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om5.yaml": {
-      "approx_tokens": 2198,
-      "bytes": 8789,
+      "approx_tokens": 2401,
+      "bytes": 9603,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/camera-stuff.yaml": {
@@ -396,8 +426,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/em5-iii-notes.yaml": {
-      "approx_tokens": 5531,
-      "bytes": 22124,
+      "approx_tokens": 5541,
+      "bytes": 22162,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/epm2mod.yaml": {
@@ -406,8 +436,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/fenykl.yaml": {
-      "approx_tokens": 1414,
-      "bytes": 5656,
+      "approx_tokens": 1725,
+      "bytes": 6899,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/fovea.yaml": {
@@ -416,8 +446,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/ghidra-mn103.yaml": {
-      "approx_tokens": 1028,
-      "bytes": 4111,
+      "approx_tokens": 1052,
+      "bytes": 4206,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/manual-update.yaml": {
@@ -426,8 +456,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/oly-fw-analysis.yaml": {
-      "approx_tokens": 1099,
-      "bytes": 4396,
+      "approx_tokens": 1114,
+      "bytes": 4455,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/om-emu-additions.yaml": {
@@ -441,8 +471,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/om10mi-mods.yaml": {
-      "approx_tokens": 2549,
-      "bytes": 10193,
+      "approx_tokens": 2626,
+      "bytes": 10503,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/om5-ii-jp-english.yaml": {
@@ -453,6 +483,11 @@
     "records/projects/omkit.yaml": {
       "approx_tokens": 1921,
       "bytes": 7684,
+      "method": "ceil(utf8-bytes/4)"
+    },
+    "records/sources/caduceus-discord.yaml": {
+      "approx_tokens": 1225,
+      "bytes": 4899,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/caduceus-em10-iv.yaml": {
@@ -476,8 +511,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em5-iii-notes-platform.yaml": {
-      "approx_tokens": 1844,
-      "bytes": 7375,
+      "approx_tokens": 2042,
+      "bytes": 8167,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/em5-iii-notes-research.yaml": {
@@ -510,14 +545,19 @@
       "bytes": 20695,
       "method": "ceil(utf8-bytes/4)"
     },
+    "records/sources/external-tools.yaml": {
+      "approx_tokens": 658,
+      "bytes": 2630,
+      "method": "ceil(utf8-bytes/4)"
+    },
     "records/sources/fenykl.yaml": {
-      "approx_tokens": 2403,
-      "bytes": 9611,
+      "approx_tokens": 2780,
+      "bytes": 11118,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/fishcu.yaml": {
-      "approx_tokens": 1627,
-      "bytes": 6505,
+      "approx_tokens": 2025,
+      "bytes": 8099,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/fork.yaml": {
@@ -541,8 +581,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om10mi-mods.yaml": {
-      "approx_tokens": 2367,
-      "bytes": 9468,
+      "approx_tokens": 2767,
+      "bytes": 11067,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om3.yaml": {

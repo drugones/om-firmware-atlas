@@ -6,6 +6,7 @@ Card wrappers, shared settings, exporters and sharing formats.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [looks.md](../../../knowledge/interfaces/looks.md) | Separate shared colour settings from card wrappers, sharing schemes and export targets. Load when: moving looks between bodies; adding an exporter; comparing look editors | 1,688 | ~422 |
+| [debug-and-rigs.md](../../../knowledge/interfaces/debug-and-rigs.md) | Stock SD debug triggers, Wi-Fi and USB diagnostic shells, firmware dump paths and automated hardware test rigs. Load when: enabling a debug shell; dumping stock firmware; building a camera test rig; investigating USB or Wi-Fi protocols | 3,828 | ~957 |
+| [looks.md](../../../knowledge/interfaces/looks.md) | Separate shared colour settings from card wrappers, sharing schemes and export targets. Load when: moving looks between bodies; adding an exporter; comparing look editors | 3,044 | ~761 |
 
 Load declared guide dependencies first; at most three guides along a dependency path. A scoped upstream claim is not a community-wide rule.

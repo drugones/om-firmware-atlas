@@ -20,6 +20,7 @@ Use the descriptor table and end selector, then check references, initialiser co
 - **Static analysis** ([Olympus firmware research](../projects/oly-fw-analysis.md)): Large FF runs in OM-3 1100 are mostly outside the loads. Source: [Finding space for added code](../sources/fishcu.code-space.md).
 - **Static analysis** ([Caduceus for OM-5](../projects/caduceus-om5.md)): An OM-5 II overlay ran 3,036 bytes past section 5; a direct-memory emulator fixture hid it. Source: [OM-5 Mark II startup readiness correction](../sources/om5.startup-fix.md).
 - **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): Caduceus gap probes on the OM-3 found leftover RAM, not 0xFF, between sections. Source: [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md).
+- **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): [observed] om-emu loads the inter-section gaps whereas the OM-3 body does not, so code placed in gaps runs in om-emu and fails on hardware. Source: [Caduceus Discord — #general](../sources/caduceus-discord.general.md) (androidfanman, 2026-11-17).
 
 **[Full detail upstream](https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent)**
 
@@ -28,5 +29,6 @@ Use the descriptor table and end selector, then check references, initialiser co
 - [Finding space for added code](../sources/fishcu.code-space.md)
 - [OM-5 Mark II startup readiness correction](../sources/om5.startup-fix.md)
 - [OM-Emu study of Caduceus OM-3](../sources/emu.caduceus-om3.md)
+- [Caduceus Discord — #general](../sources/caduceus-discord.general.md)
 
-[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-11-18.
+[Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.

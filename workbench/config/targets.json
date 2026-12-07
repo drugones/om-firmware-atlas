@@ -5,6 +5,7 @@
     "em10-1400": {"runtime_base": "0x7d991020", "runtime_base_source": "workbench-inferred: pointer/string-offset histogram (36 votes against 14 for the runner-up); string-pointer score 0 at 0x60021020"},
     "em1-iii-1600": {"runtime_base": "0x60021020", "runtime_base_source": "workbench-inferred: string-pointer score 0.108 at 0x60021020, at most 0.005 elsewhere"},
     "om3-1100": {"runtime_base": "0x60021020", "runtime_base_source": "workbench-inferred: string-pointer score 0.051 at 0x60021020, at most 0.004 elsewhere; Atlas OM-3 boot records use 0x6002xxxx runtime addresses"},
-    "om5-ii-1100": {"runtime_base": "0x60021020", "runtime_base_source": "caduceus-om5 tools/om5ii_boot_audit.py BASE (the expanded main image's address); string-pointer score 0.106"}
+    "om5-ii-1100": {"runtime_base": "0x60021020", "runtime_base_source": "caduceus-om5 tools/om5ii_boot_audit.py BASE (the expanded main image's address); string-pointer score 0.106"},
+    "em1x-2400": {"runtime_base": "0x60021020", "runtime_base_source": "olympus-firmware-notes comparison-technical.md: shared block0 base address across post-E-M5 I bodies"}
   }
 }

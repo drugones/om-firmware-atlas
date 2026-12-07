@@ -45,9 +45,10 @@ records:
   - source.fishcu.code-space
   - source.om5.startup-fix
   - source.emu.caduceus-om3
+  - source.caduceus-discord.general
   topics:
   - patching
-  last_reviewed: '2026-11-18'
+  last_reviewed: '2026-12-06'
   category: hazard
   camera_ids:
   - camera.om3
@@ -75,6 +76,12 @@ records:
     source_ref: source.emu.caduceus-om3
     project_id: project.caduceus-om3
     summary: Caduceus gap probes on the OM-3 found leftover RAM, not 0xFF, between sections.
+  - method: physical-camera
+    source_ref: source.caduceus-discord.general
+    project_id: project.caduceus-om3
+    author_handle: androidfanman
+    message_date: '2026-11-17'
+    summary: '[observed] om-emu loads the inter-section gaps whereas the OM-3 body does not, so code placed in gaps runs in om-emu and fails on hardware.'
   conflicts: []
   upstream_detail: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/safety/CODE_SPACE.md#om-3-v22-precedent
 - type: reference
@@ -169,3 +176,96 @@ records:
       transfers out of patched early-loaded code, 88 of them into segments 2 or 3.
   conflicts: []
   upstream_detail: https://github.com/cfu288/EPM2Mod/blob/3b6827892ed4f031a72acb7fec4496aaf9a29348/experiments/2026-11-24-slow-boot/NOTES.md
+- type: reference
+  id: reference.hazard.runtime-loader-after-boot-layout
+  title: Runtime card loaders run too late to alter boot layouts or early IBIS init
+  summary: Card-loaded hooks start after section lengths, buffer pools and IBIS MCU startup are already set.
+  source_refs:
+  - source.caduceus-discord.dev-general
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hazard
+  camera_ids:
+  - camera.em5-iii
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  - firmware.em10-ii-1400
+  note: '[inference] Make section-length, memory-map and capture-pool changes in the flashed base image rather than a card payload; IBIS has also already started before the card loader runs, and reloading IBIS firmware later is unproven.'
+  consequence: Boot-time layout changes have no effect or corrupt already-allocated pools; early IBIS behaviour stays stock.
+  symptoms:
+  - symptom.start-failure
+  - symptom.wrong-output
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.dev-general
+    author_handle: nsud
+    message_date: '2026-11-22'
+    summary: '[inference] Runtime hooks run too late for section-length, memory or buffer-layout changes, and after IBIS startup.'
+  - method: static-analysis
+    source_ref: source.caduceus-discord.dev-general
+    author_handle: atx
+    message_date: '2026-11-22'
+    summary: '[inference] Confirmed the same late-boot limits on E-M10 Mark II card payloads; whether IBIS firmware can reload later is unknown.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.hazard.inactive-flasher-checks
+  title: Do not rely on the in-camera updater to reject every malformed image
+  summary: Some safety checks in the stock flasher are effectively inactive, though recovery sits outside main firmware on newer bodies.
+  source_refs:
+  - source.caduceus-discord.central-repo
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hazard
+  camera_ids:
+  - camera.pen-f
+  firmware_ids:
+  - firmware.pen-f-3101
+  note: '[observed] Validate section bounds, checksums and hook targets on the host before flashing; on newer bodies the power + OK recovery handler appears to sit outside main firmware, which helps recovery, but flasher checks alone are not a safety net.'
+  consequence: A malformed update that passes the container checksum can still be written to flash.
+  symptoms:
+  - symptom.recovery-at-risk
+  - symptom.start-failure
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.central-repo
+    author_handle: fishku
+    message_date: '2026-11-17'
+    summary: '[observed] Reported some in-camera flasher safety checks are effectively inactive, while newer bodies keep power + OK recovery outside main firmware.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.hazard.unprotected-bootloader
+  title: Never write into the unprotected bootloader region
+  summary: On the OM-5 Mark II the bootloader region is neither read- nor write-protected at runtime.
+  source_refs:
+  - source.caduceus-discord.central-repo
+  topics:
+  - patching
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hazard
+  camera_ids:
+  - camera.om5-ii
+  firmware_ids:
+  - firmware.om5-ii-1100
+  note: '[observed] Keep all flash and update writes strictly out of the bootloader range; boot ROM access for bricked recovery is unknown.'
+  consequence: Overwriting the bootloader risks an unrecoverable brick with no known boot-ROM recovery path.
+  symptoms:
+  - symptom.recovery-at-risk
+  observations:
+  - method: physical-camera
+    source_ref: source.caduceus-discord.central-repo
+    author_handle: CURLY3Y
+    message_date: '2026-11-18'
+    summary: '[observed] OM-5 Mark II bootloader was readable and lacked write protection; boot ROM recovery access remains unknown.'
+  conflicts: []
+  upstream_detail: null

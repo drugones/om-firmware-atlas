@@ -161,3 +161,39 @@ records:
   last_checked: '2026-11-18'
   publication: public
   reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fishcu.wifi-debug
+  title: Stock SD parameters and Wi-Fi debug shell
+  summary: Enabling the stock Wi-Fi diagnostic shell via PARAMDT/CP000001.CSV (parameter 0xF971), reported physically on E-M5 III 1.7 and traced in PEN-F 3101.
+  source_refs: []
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-06'
+  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/protocols/pen-f/WIFI_DEBUG.md
+  source_kind: github-file
+  upstream_repo: fishcu/oly_fw_analysis
+  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  locator: docs/protocols/pen-f/WIFI_DEBUG.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.
+- type: source
+  id: source.fishcu.debug-files
+  title: Other debug files and execution points
+  summary: PEN-F 3101 post-import parameter callback queue, diagnostic RAM capture parameter 0xF981, strobe cache refresh and stock sdk macro key-event replay.
+  source_refs: []
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-06'
+  url: https://github.com/fishcu/oly_fw_analysis/blob/d565cb664d3bc37f883f844a3a0c9620efe018e4/docs/protocols/pen-f/DEBUG_FILES.md
+  source_kind: github-file
+  upstream_repo: fishcu/oly_fw_analysis
+  revision: d565cb664d3bc37f883f844a3a0c9620efe018e4
+  locator: docs/protocols/pen-f/DEBUG_FILES.md
+  retrieved_on: '2026-12-06'
+  last_checked: '2026-12-06'
+  publication: public
+  reuse_note: Linked and synthesised; upstream material retains its own terms.

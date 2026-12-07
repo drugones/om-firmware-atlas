@@ -9,6 +9,8 @@ records:
   - source.fishcu.reproduce
   - source.fishcu.validation
   - source.fishcu.releases
+  - source.fishcu.wifi-debug
+  - source.fishcu.debug-files
   topics:
   - platform
   - patching

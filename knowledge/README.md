@@ -11,7 +11,9 @@
 
 - [Display and drawing](subsystems/display.md)
 - [Colour and settings research](subsystems/colour.md)
+- [Image engine, video encoders and power](subsystems/imaging-video-power.md)
 - [Looks and interfaces](interfaces/looks.md)
+- [Debug interfaces, USB protocols and test rigs](interfaces/debug-and-rigs.md)
 
 ## Comparing cameras
 

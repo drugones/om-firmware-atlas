@@ -6,6 +6,7 @@ ND, recording, lens controls, localisation and network features.
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [colour.md](../../../knowledge/subsystems/colour.md) | Find existing colour work and separate preview, saved output and settings persistence. Load when: investigating HSL or film looks; choosing a colour-research home | 3,003 | ~751 |
+| [colour.md](../../../knowledge/subsystems/colour.md) | Find existing colour work and separate preview, saved output and settings persistence. Load when: investigating HSL or film looks; choosing a colour-research home | 5,258 | ~1,315 |
+| [imaging-video-power.md](../../../knowledge/subsystems/imaging-video-power.md) | TruePic DSP jobs, subject-detection hardware paths, H.264/H.265 encoder limits and camera power observations. Load when: working on Live ND or DSP jobs; investigating subject detection; analysing video modes or open gate; checking battery and power behaviour | 5,224 | ~1,306 |
 
 Load declared guide dependencies first; at most three guides along a dependency path. A scoped upstream claim is not a community-wide rule.

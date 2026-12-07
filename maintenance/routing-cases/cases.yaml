@@ -23,7 +23,7 @@ cases:
     request: {job: research, camera: om5-ii, topic: interfaces}
     required: [agents/routes/topics/interfaces.md, knowledge/interfaces/looks.md]
     forbidden: [knowledge/tooling/analysis.md]
-    max_routing_tokens: 3000
+    max_routing_tokens: 3500
   - id: ep7-ghidra-v1
     prompt: Set up Ghidra/MCP for an E-P7 investigation.
     request: {job: research, camera: ep7, topic: tooling}
@@ -61,7 +61,7 @@ cases:
     required: [agents/routes/cameras/om3.md, agents/routes/reference/om3.md]
     forbidden: [records/reference/, research/NOTES.md, agents/routes/reference/ep7.md]
     ordered: [[agents/routes/cameras/om3.md, agents/routes/reference/om3.md]]
-    max_routing_tokens: 3000
+    max_routing_tokens: 3500
   - id: firmware-workbench-setup-v1
     prompt: Set up the firmware research environment for the OM-5 Mark II and OM-3.
     request: {job: firmware, camera: om5-ii}

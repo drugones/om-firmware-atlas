@@ -2,7 +2,7 @@
 
 # Technical reference: OM SYSTEM OM-5 Mark II
 
-Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Follow Detail for the explanation.
+Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Draft entries are unverified Discord leads, not confirmed facts. Follow Detail for the explanation.
 
 ## Trouble spots
 
@@ -11,6 +11,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Take section bounds from the loader, not from 0xFF runs | camera-confirmed | [d1] |
 | Gate on section initialisation, not on the load request | disputed | [d2] |
 | Keep patch state out of the loaded firmware image | camera-confirmed | [d3] |
+| Never write into the unprotected bootloader region | draft | — |
 | Leave the compressed section holding the card updater stock | single-source | [d4] |
 
 ## firmware.om5-ii-1100: platform and built-in features
@@ -37,6 +38,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Name | Space | Address | Kind | Status | Detail |
 |---|---|---|---|---|---|
 | Section descriptor table | runtime-cached | `0x600284fc` | table | single-source | [d2] |
+| Debug shell damage command handler | runtime-cached | `0x60174685` | function | draft | — |
 | FastEndCb hook site | runtime-cached | `0x601b1362` | hook-site | camera-confirmed | [d9] |
 | White balance commit | runtime-cached | `0x602d19b6` | hook-site | single-source | [d10] |
 | Section 2 tail filler | runtime-cached | `0x605af4c0..0x605af800` | free-space | camera-confirmed | [d9] |

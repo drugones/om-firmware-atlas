@@ -143,6 +143,26 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 
 </div>
 
+<div class="model-panel" markdown="1">
+
+### OM-D E-M1X { #for-em1x }
+
+The camera page links this project as a research reference.
+
+[Mods and installation](../cameras/em1x.md) · [Test results](../research/em1x.md#evidence)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-1 Mark II { #for-om1-ii }
+
+The camera page links this project as a research reference.
+
+[Mods and installation](../cameras/om1-ii.md) · [Test results](../research/om1-ii.md#evidence)
+
+</div>
+
 
 ## About
 

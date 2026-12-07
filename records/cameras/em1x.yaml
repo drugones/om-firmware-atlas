@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.em1x
+  title: Olympus OM-D E-M1X
+  summary: 'E134: dual-TruePic VIII architecture and subject-detection reference comparisons; no open-source mod release catalogued here.'
+  source_refs:
+  - source.em5n.subject-detection
+  - source.harness.compatibility
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  aliases:
+  - E-M1X
+  - EM1X
+  - E134
+  model_codes:
+  - E134
+  project_ids:
+  - project.om-emu
+  coverage: discovery-only

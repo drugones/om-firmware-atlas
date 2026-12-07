@@ -1,0 +1,135 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.em10-ii-1400.image-dsp
+  title: Image DSP architecture, E-M10 Mark II 1.4
+  summary: 'E-M10 Mark II 1.4 uses a proprietary horizontal-microcode VLIW DSP coprocessor.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em10-ii-1400
+  trait: trait.image-dsp
+  value: Proprietary horizontal-microcode VLIW DSP coprocessor
+  note: '[observed] TruePic VII image processing runs on a custom VLIW SIMD DSP coprocessor driven by job programs.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-17'
+    summary: '[observed] Proprietary VLIW DSP coprocessor identified in E-M10 Mark II 1.4.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.em10-ii-1400.face-detect-block
+  title: Face-detection hardware block, E-M10 Mark II 1.4
+  summary: 'Face detection on E-M10 Mark II 1.4 uses a fixed Omron hardware block that does not appear reconfigurable.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - capture
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em10-ii-1400
+  trait: trait.face-detect-block
+  value: Fixed Omron face-detection block (not reconfigurable)
+  note: '[observed / inference] Dedicated Omron block handles face detection and does not appear programmable for custom networks.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-17'
+    summary: '[observed / inference] Face detection uses a fixed Omron block that does not appear reconfigurable.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.em10-ii-1400.watchdog
+  title: Hardware watchdog, E-M10 Mark II 1.4
+  summary: 'A hardware watchdog on E-M10 Mark II 1.4 automatically reboots badly broken firmware.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - patching
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em10-ii-1400
+  trait: trait.watchdog
+  value: Auto-reboot hardware watchdog
+  note: '[observed] Reboots the camera automatically when a badly broken plugin or firmware hangs.'
+  observations:
+  - method: physical-camera
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-17'
+    summary: '[observed] Watchdog automatically reboots a badly broken firmware run on E-M10 Mark II.'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.em10-ii-1400.ibis-mcu
+  title: IBIS controller MCU, E-M10 Mark II 1.4
+  summary: 'IBIS on E-M10 Mark II 1.4 runs on a separate Renesas H8S MCU whose firmware is named "Alex".'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em10-ii-1400
+  trait: trait.ibis-mcu
+  value: Renesas H8S ("Alex" firmware)
+  note: '[observed] Dedicated Renesas H8S microcontroller runs in-body stabilisation ("Alex"); other bodies may use an MCU firmware named "Luke".'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-19'
+    summary: '[observed] E-M10 Mark II IBIS runs on a separate Renesas H8S with firmware named "Alex" (other bodies may use "Luke").'
+  conflicts: []
+  upstream_detail: null
+- type: reference
+  id: reference.em10-ii-1400.wifi-mcu
+  title: Wi-Fi controller MCU, E-M10 Mark II 1.4
+  summary: 'E-M10 Mark II 1.4 uses a Broadcom BCM43362 Wi-Fi chip with its own Cortex-M3 firmware blob loaded at boot.'
+  source_refs:
+  - source.caduceus-discord.other-firmware
+  topics:
+  - platform
+  - interfaces
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: platform
+  camera_ids:
+  - camera.em10-ii
+  firmware_ids:
+  - firmware.em10-ii-1400
+  trait: trait.wifi-mcu
+  value: BCM43362 with internal Cortex-M3 (blob loaded at boot)
+  note: '[observed] Camera firmware embeds the BCM43362 Cortex-M3 firmware blob and uploads it during start-up.'
+  observations:
+  - method: static-analysis
+    source_ref: source.caduceus-discord.other-firmware
+    author_handle: atx
+    message_date: '2026-11-19'
+    summary: '[observed] BCM43362 has an internal Cortex-M3 whose firmware blob sits in the camera firmware and loads at start-up.'
+  conflicts: []
+  upstream_detail: null

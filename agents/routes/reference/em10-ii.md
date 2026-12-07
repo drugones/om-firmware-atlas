@@ -2,13 +2,15 @@
 
 # Technical reference: Olympus OM-D E-M10 Mark II
 
-Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Follow Detail for the explanation.
+Exact-build facts only: never apply an address to another build or body. Status: camera-confirmed > corroborated > single source; disputed entries list their conflict. Draft entries are unverified Discord leads, not confirmed facts. Follow Detail for the explanation.
 
 ## Trouble spots
 
 | Rule | Status | Detail |
 |---|---|---|
 | Stop card writes once a USB cable has been seen | camera-confirmed | [d1] |
+| Reuse a dormant menu slot rather than growing fixed-length menu arrays | draft | — |
+| Runtime card loaders run too late to alter boot layouts or early IBIS init | draft | — |
 | Only call code in a section that has already loaded | camera-confirmed | [d2] |
 | Block, never spin, at or above the watchdog task's priority | single-source | [d3] |
 | A code patch refreshes only the patching core's I-cache | single-source | [d4] |
@@ -21,6 +23,11 @@ Exact-build facts only: never apply an address to another build or body. Status:
 | Main CPU | MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2 | single-source | [d6] |
 | Update file magic | OE 12 00 | single-source | [d7] |
 | Firmware blocks | 3 | single-source | [d8] |
+| Image DSP architecture | Proprietary horizontal-microcode VLIW DSP coprocessor | draft | — |
+| IBIS controller MCU | Renesas H8S ("Alex" firmware) | draft | — |
+| Wi-Fi controller MCU | BCM43362 with internal Cortex-M3 (blob loaded at boot) | draft | — |
+| Face-detection hardware block | Fixed Omron face-detection block (not reconfigurable) | draft | — |
+| Hardware watchdog | Auto-reboot hardware watchdog | draft | — |
 
 ## firmware.em10-ii-1400
 
@@ -48,4 +55,4 @@ Exact-build facts only: never apply an address to another build or body. Status:
 [d11]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/arch/em10ii/loader/loader.S
 [d12]: https://github.com/atx/fenykl/blob/dd8dde0ead63bfc2a722f65a7b86e19577ad9778/sdk/README.md#e-m10-ii-loader-which-boots-which-file
 
-Records: [em10-ii-1400.yaml](../../../records/reference/em10-ii-1400.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).
+Records: [em10-ii-1400-platform.yaml](../../../records/reference/em10-ii-1400-platform.yaml), [em10-ii-1400.yaml](../../../records/reference/em10-ii-1400.yaml), [hazards-em10-ii.yaml](../../../records/reference/hazards-em10-ii.yaml), [hazards-sections.yaml](../../../records/reference/hazards-sections.yaml), [hazards.yaml](../../../records/reference/hazards.yaml).

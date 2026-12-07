@@ -17,6 +17,7 @@ Film looks, a colour wheel, colour editors and a longer video limit for the orig
 [Development and testing method](https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/DEVELOPMENT.md){ .btn .btn-ghost }
 [Looks and colour editors guide and test list](https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/GUIDE-56.md){ .btn .btn-ghost }
 [Look file spec (draft)](https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/lookfile/LOOKFILE_SPEC.md){ .btn .btn-ghost }
+[TruePic emulation and test harness (oly-truepic-harness)](https://github.com/Meghnus/oly-truepic-harness/blob/6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef/README.md){ .btn .btn-ghost }
 
 </div>
 
@@ -50,11 +51,11 @@ The repository holds no firmware. A builder downloads the official 1.4 file from
 
 The look data is numbers fitted to Fujifilm film-simulation, spektrafilm, HaldCLUT and Spectral Film LUT references; no LUT files are shipped. Caduceus for the E-P7 is credited as the design reference for the look editor and the colour-wheel idea, and the oly_fw_analysis notes for the image-processing map. Everything was made and tested on the author's one camera body.
 
-DEVELOPMENT.md describes how changes are checked before a camera trial: a byte comparison against the last passing image, censuses of references and runtime-written memory, emulation of the camera's own key and paint routes with negative controls, deliberately broken images, and two independent audits. The emulator and harness are to be published later.
+DEVELOPMENT.md describes how changes are checked before a camera trial: a byte comparison against the last passing image, censuses of references and runtime-written memory, emulation of the camera's own key and paint routes with negative controls, deliberately broken images, and two independent audits. The MN10300 emulator and pre-flash test harness are published separately as oly-truepic-harness.
 
 ### What it's working towards
 
-- Publishing the generic firmware tools (splitter, decoder, MN10300 emulator, census, byte oracle), with the GPL disassembler kept separate.
+- Extending oly-truepic-harness (MN10300/AM33 emulator, parallel test lane and negative-control checks) with per-body profiles across TruePic cameras, keeping any GPL disassembler separate.
 
 ## Features
 
@@ -230,5 +231,6 @@ Version 94 is the single current build for the original E-M10 on firmware 1.4. I
 - [Freezes and reboots with filters (issue 4)](../sources/om10mi.issue-4.md)
 - [om10mi-mods colour wheel guide](../sources/om10mi.color-wheel.md)
 - [om10mi-mods development and testing method](../sources/om10mi.development.md)
+- [oly-truepic-harness overview](../sources/harness.readme.md)
 
-[Canonical record](../../records/projects/om10mi-mods.yaml) · Substantively reviewed: 2026-11-25.
+[Canonical record](../../records/projects/om10mi-mods.yaml) · Substantively reviewed: 2026-12-06.

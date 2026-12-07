@@ -78,3 +78,37 @@ records:
     summary: Read from the stock E-M5 III 1.7 firmware by the notes' author.
   conflicts: []
   upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/pen-f-profiles-technical.md#address-reference
+- type: reference
+  id: reference.em5-iii-1700.photo-develop-tone-check
+  title: Photo develop tone check and ROM-to-RAM tone table lead
+  summary: Photo develop tone-curve gate; Discord notes report a ROM tone table copied to RAM when tone values change.
+  source_refs:
+  - source.em5n.profiles
+  - source.caduceus-discord.dev-general
+  topics:
+  - colour
+  - patching
+  last_reviewed: '2026-12-06'
+  review_status: draft
+  category: hook-site
+  camera_ids:
+  - camera.em5-iii
+  firmware_ids:
+  - firmware.em5-iii-1700
+  address:
+    space: runtime-cached
+    value: '0x6036f16e'
+  note: '[observed] Block0 runtime-cached address (base 0x60021020) from the profile notes. On Discord (23 Nov), nsud reported that while standard controls pass three tone values, a full tone table in ROM is copied to RAM on change so an arbitrary free curve can be mapped there (the table''s own address is not yet recorded).'
+  observations:
+  - method: static-analysis
+    source_ref: source.em5n.profiles
+    project_id: project.em5-iii-notes
+    summary: Listed as the photo develop tone check in the E-M5 III 1.7 profile address reference.
+  - method: static-analysis
+    source_ref: source.caduceus-discord.dev-general
+    project_id: project.em5-iii-notes
+    author_handle: nsud
+    message_date: '2026-11-23'
+    summary: '[observed] Usual tone controls pass three values, but a ROM tone table is copied to RAM on value change where a full free curve can be mapped.'
+  conflicts: []
+  upstream_detail: https://github.com/nsud-dev/olympus-firmware-notes/blob/4adfbf1a0bb749f05bd8cf35649af84ec94c78bc/docs/features/pen-f-profiles-technical.md#address-reference

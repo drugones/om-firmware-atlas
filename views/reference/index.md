@@ -6,6 +6,10 @@ Compact, sourced facts that projects and agents reuse: named addresses for one e
 
 [Firmware builds](../firmware/index.md) · [Known hazards](#trouble-spots) · [Diagnose by symptom](#diagnose-by-symptom) · [Stock features](#built-in-features-by-build) · [Platform comparison](#platform-by-build)
 
+<div class="draft-filter" data-draft-filter hidden>
+  <label><input type="checkbox" data-draft-toggle checked> Show unverified Discord drafts</label>
+</div>
+
 ## Trouble spots
 
 | Rule | Cameras | Status |
@@ -15,21 +19,27 @@ Compact, sourced facts that projects and agents reuse: named addresses for one e
 | [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md) | OM-D E-M10 Mark II, PEN E-PL3 | Camera-confirmed |
 | [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md) | PEN E-PM2 | Single source |
 | [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md) | OM-3, OM-5 Mark II, PEN-F | Camera-confirmed |
 | [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md) | OM-D E-M1 Mark III | Camera-confirmed |
+| [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md) | PEN-F | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md) | PEN E-PM2 | Camera-confirmed |
 | [Never write to the logical flash range](hazard.logical-flash-writes.md) | PEN E-P7, OM-D E-M5 Mark III | Corroborated |
+| [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md) | OM-D E-M10 Mark II | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md) | OM-3 | Camera-confirmed |
+| [Do not remap the power lever without handling the hardware power-on state](hazard.power-lever-remap.md) | OM-3 | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Never CPU-read an image buffer through its raw descriptor address](hazard.raw-image-buffer-read.md) | PEN E-P7 | Camera-confirmed |
 | [Gate on section initialisation, not on the load request](hazard.ready-not-requested.md) | OM-5 Mark II, OM-3 | Disputed |
+| [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md) | OM-D E-M5 Mark III, OM-D E-M10 Mark II | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Only call code in a section that has already loaded](hazard.section-load-order.md) | PEN E-P7, OM-3, OM-D E-M5 Mark III, OM-D E-M10 Mark II, PEN E-PM2 | Camera-confirmed |
 | [Keep work done with interrupts masked short](hazard.short-masked-windows.md) | OM-3 | Corroborated |
 | [Block, never spin, at or above the watchdog task's priority](hazard.spin-starves-watchdog.md) | OM-D E-M10 Mark II | Single source |
-| [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md) | OM-D E-M10 Mark II | Single source |
+| [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md) | OM-D E-M10 Mark II, OM-D E-M5 Mark III | Single source |
 | [Keep patch state out of the loaded firmware image](hazard.state-in-loaded-image.md) | PEN E-P7, OM-5 Mark II | Camera-confirmed |
 | [A hung task does not trigger the watchdog](hazard.task-hang-no-reset.md) | OM-D E-M5 Mark III | Camera-confirmed |
 | [Give added shooting states a handler for every event they can receive](hazard.unhandled-state-event.md) | OM-D E-M5 Mark III | Camera-confirmed |
+| [Never write into the unprotected bootloader region](hazard.unprotected-bootloader.md) | OM-5 Mark II | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Leave the compressed section holding the card updater stock](hazard.updater-section-stock.md) | OM-5 Mark II | Single source |
 | [Remove a card-loaded payload before a PC firmware update](hazard.usb-update-with-card-payload.md) | OM-D E-M10 Mark II | Single source |
 | [Align structures with 32-bit fields to four bytes](hazard.word-alignment.md) | PEN-F | Camera-confirmed |
@@ -43,8 +53,10 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Check hook targets in the built image, not in each patch's own bytes](hazard.check-built-image.md): PEN E-PM2 (single source)
 - [Take section bounds from the loader, not from 0xFF runs](hazard.ff-is-not-free.md): OM-3, OM-5 Mark II, PEN-F (camera-confirmed)
+- [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md): PEN-F (draft, unverified (discord))
 - [Test start-up changes after a long power-off, not a quick restart](hazard.kept-ram-hides-cold-start.md): PEN E-PM2 (camera-confirmed)
 - [Gate on section initialisation, not on the load request](hazard.ready-not-requested.md): OM-5 Mark II, OM-3 (disputed)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md): OM-D E-M5 Mark III, OM-D E-M10 Mark II (draft, unverified (discord))
 - [Only call code in a section that has already loaded](hazard.section-load-order.md): PEN E-P7, OM-3, OM-D E-M5 Mark III, OM-D E-M10 Mark II, PEN E-PM2 (camera-confirmed)
 - [Block, never spin, at or above the watchdog task's priority](hazard.spin-starves-watchdog.md): OM-D E-M10 Mark II (single source)
 - [Keep patch state out of the loaded firmware image](hazard.state-in-loaded-image.md): PEN E-P7, OM-5 Mark II (camera-confirmed)
@@ -61,16 +73,19 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Start or stop the ARM co-processor only between shots](hazard.arm-power-mid-shot.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Keep CPU reads of image memory below 0xc0000000](hazard.cpu-read-high-ram.md): OM-D E-M5 Mark III (camera-confirmed)
+- [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
 - [A hook must work on every path through the routine it patches](hazard.hook-early-out-paths.md): OM-D E-M1 Mark III (camera-confirmed)
+- [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Never CPU-read an image buffer through its raw descriptor address](hazard.raw-image-buffer-read.md): PEN E-P7 (camera-confirmed)
 - [Block, never spin, at or above the watchdog task's priority](hazard.spin-starves-watchdog.md): OM-D E-M10 Mark II (single source)
-- [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md): OM-D E-M10 Mark II (single source)
+- [A code patch refreshes only the patching core's I-cache](hazard.stale-icache-other-cores.md): OM-D E-M10 Mark II, OM-D E-M5 Mark III (single source)
 - [Keep patch state out of the loaded firmware image](hazard.state-in-loaded-image.md): PEN E-P7, OM-5 Mark II (camera-confirmed)
 - [Align structures with 32-bit fields to four bytes](hazard.word-alignment.md): PEN-F (camera-confirmed)
 
 <a id="freeze"></a>
 **Freezes until the battery is pulled**
 
+- [Avoid heavy mod work on switch-on or dial turns, and keep half-press lean](hazard.defer-work-to-half-press.md): OM-3 (draft, unverified (discord))
 - [Check image-engine records against the bridge's limits](hazard.engine-record-refused.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Keep work done with interrupts masked short](hazard.short-masked-windows.md): OM-3 (corroborated)
 - [A hung task does not trigger the watchdog](hazard.task-hang-no-reset.md): OM-D E-M5 Mark III (camera-confirmed)
@@ -80,15 +95,24 @@ Known causes of each symptom, on any body. A cause recorded for one camera is a 
 
 - [Write card files with 8.3 names from cached heap buffers](hazard.card-file-names.md): OM-D E-M5 Mark III (camera-confirmed)
 - [Stop card writes once a USB cable has been seen](hazard.card-writes-under-usb-storage.md): OM-D E-M10 Mark II, PEN E-PL3 (camera-confirmed)
+- [Reuse a dormant menu slot rather than growing fixed-length menu arrays](hazard.menu-array-length-loops.md): OM-D E-M10 Mark II (draft, unverified (discord))
 - [Point OSD picture descriptors into the heap](hazard.osd-pictures-in-heap.md): OM-3 (camera-confirmed)
+- [Runtime card loaders run too late to alter boot layouts or early IBIS init](hazard.runtime-loader-after-boot-layout.md): OM-D E-M5 Mark III, OM-D E-M10 Mark II (draft, unverified (discord))
 - [Give added shooting states a handler for every event they can receive](hazard.unhandled-state-event.md): OM-D E-M5 Mark III (camera-confirmed)
 
 <a id="recovery-at-risk"></a>
 **Firmware update or recovery at risk**
 
+- [Do not rely on the in-camera updater to reject every malformed image](hazard.inactive-flasher-checks.md): PEN-F (draft, unverified (discord))
 - [Never write to the logical flash range](hazard.logical-flash-writes.md): PEN E-P7, OM-D E-M5 Mark III (corroborated)
+- [Never write into the unprotected bootloader region](hazard.unprotected-bootloader.md): OM-5 Mark II (draft, unverified (discord))
 - [Leave the compressed section holding the card updater stock](hazard.updater-section-stock.md): OM-5 Mark II (single source)
 - [Remove a card-loaded payload before a PC firmware update](hazard.usb-update-with-card-payload.md): OM-D E-M10 Mark II (single source)
+
+<a id="power-control"></a>
+**Cannot switch off cleanly or ignores power switch**
+
+- [Do not remap the power lever without handling the hardware power-on state](hazard.power-lever-remap.md): OM-3 (draft, unverified (discord))
 
 ## Built-in features by build
 
@@ -107,16 +131,25 @@ What each stock firmware contains, before any project changes it. Absent means c
 
 Hardware and layout facts per stock firmware build.
 
-| | OM-D E-M10 Mark II 1.4 | OM-D E-M10 Mark IV 1.1 | OM-D E-M5 Mark III 1.7 | PEN E-P7 1.1 | PEN E-PL3 1.6 | PEN E-PM2 1.6 | OM-5 1.2 | OM-5 Mark II 1.1 | PEN-F 3.1 |
-|---|---|---|---|---|---|---|---|---|---|
-| Image processor generation |  | [TruePic VIII](em10-iv-1100.image-processor.md) | [TruePic VIII](em5-iii-1700.image-processor.md) |  |  | [TruePic VI](epm2-1600.image-processor.md) | [TruePic IX](om5-1200.image-processor.md) | [TruePic IX](om5-ii-1100.image-processor.md) |  |
-| Main CPU | [MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2](em10-ii-1400.main-cpu.md) | [MN103/AM33-2](em10-iv-1100.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](em5-iii-1700.main-cpu.md) | [MN103/AM33-2, several cores](ep7-1100.main-cpu.md) | [MN10300 base ISA (no AM33), cores CPU0 and CPU1](epl3-1600.main-cpu.md) | [MN103, two cores, uITRON](epm2-1600.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-1200.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-ii-1100.main-cpu.md) | [MN103, cores CPU0 to CPU2](pen-f-3101.main-cpu.md) |
-| ARM co-processor |  |  | [Cortex-A9, Linux 4.4](em5-iii-1700.arm-coprocessor.md) |  |  | [None](epm2-1600.arm-coprocessor.md) | [Cortex-A9, Linux 4.4](om5-1200.arm-coprocessor.md) | [Cortex-A9, Linux 5.10](om5-ii-1100.arm-coprocessor.md) |  |
-| Image memory class |  |  | [1 GB (image buffer map 924 MB)](em5-iii-1700.memory-class.md) |  |  |  | [1 GB (same buffer map span as the E-M5 III)](om5-1200.memory-class.md) | [1 GB (same layout as the OM-5)](om5-ii-1100.memory-class.md) |  |
-| Update file magic | [OE 12 00](em10-ii-1400.container-magic.md) |  | [OE 13 70](em5-iii-1700.container-magic.md) | [OE 14 20](ep7-1100.container-magic.md) |  | [OE 10 10](epm2-1600.container-magic.md) | [OE 14 40](om5-1200.container-magic.md) | [OE 14 80](om5-ii-1100.container-magic.md) |  |
-| Firmware blocks | [3](em10-ii-1400.firmware-blocks.md) |  | [5](em5-iii-1700.firmware-blocks.md) | [5](ep7-1100.firmware-blocks.md) | [5](epl3-1600.firmware-blocks.md) | [4, plus an image-stabiliser tail](epm2-1600.firmware-blocks.md) | [5](om5-1200.firmware-blocks.md) | [5](om5-ii-1100.firmware-blocks.md) | [4](pen-f-3101.firmware-blocks.md) |
-| Main program compression |  |  | [None](em5-iii-1700.main-compression.md) |  |  | [None](epm2-1600.main-compression.md) | [Two LZ4 sections](om5-1200.main-compression.md) | [Two LZ4 sections](om5-ii-1100.main-compression.md) |  |
-| Wi-Fi chip |  |  | [CYW43455](em5-iii-1700.wifi-chip.md) |  |  |  | [CYW43455](om5-1200.wifi-chip.md) | [CYW43439](om5-ii-1100.wifi-chip.md) |  |
+| | OM-D E-M10 Mark II 1.4 | OM-D E-M10 Mark IV 1.1 | OM-D E-M1X 2.4 | OM-D E-M5 Mark III 1.7 | PEN E-P7 1.1 | PEN E-PL3 1.6 | PEN E-PM2 1.6 | OM-1 Mark II 1.3 | OM-3 1.1 | OM-5 1.2 | OM-5 Mark II 1.1 | PEN-F 3.1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Image processor generation |  | [TruePic VIII](em10-iv-1100.image-processor.md) |  | [TruePic VIII](em5-iii-1700.image-processor.md) |  |  | [TruePic VI](epm2-1600.image-processor.md) |  |  | [TruePic IX](om5-1200.image-processor.md) | [TruePic IX](om5-ii-1100.image-processor.md) |  |
+| Main CPU | [MN103 base ISA (no AM33 or AM33-2), cores CPU0 to CPU2](em10-ii-1400.main-cpu.md) | [MN103/AM33-2](em10-iv-1100.main-cpu.md) | [Dual TruePic VIII SoCs (second chip adds 3 MN103 cores)](em1x-2400.main-cpu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [MN103/AM33-2, cores CPU0 to CPU2](em5-iii-1700.main-cpu.md) | [MN103/AM33-2, several cores](ep7-1100.main-cpu.md) | [MN10300 base ISA (no AM33), cores CPU0 and CPU1](epl3-1600.main-cpu.md) | [MN103, two cores, uITRON](epm2-1600.main-cpu.md) | [MN103/AM33-2, 4 cores (CPU0 to CPU3)](om1-ii-1300.main-cpu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [MN103/AM33-2, 4 cores (CPU0 to CPU3)](om3-1100.main-cpu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [MN103/AM33-2, cores CPU0 to CPU2](om5-1200.main-cpu.md) | [MN103/AM33-2, cores CPU0 to CPU2](om5-ii-1100.main-cpu.md) | [MN103, cores CPU0 to CPU2](pen-f-3101.main-cpu.md) |
+| ARM co-processor |  |  |  | [Cortex-A9, Linux 4.4](em5-iii-1700.arm-coprocessor.md) |  |  | [None](epm2-1600.arm-coprocessor.md) | [2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM)](om1-ii-1300.arm-coprocessor.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [2x Cortex-A53, 64-bit Linux 4.14.222 (~82 MiB RAM)](om3-1100.arm-coprocessor.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [Cortex-A9, Linux 4.4](om5-1200.arm-coprocessor.md) | [Cortex-A9, Linux 5.10](om5-ii-1100.arm-coprocessor.md) |  |
+| Image memory class |  |  |  | [1 GB (image buffer map 924 MB)](em5-iii-1700.memory-class.md) |  |  |  |  |  | [1 GB (same buffer map span as the E-M5 III)](om5-1200.memory-class.md) | [1 GB (same layout as the OM-5)](om5-ii-1100.memory-class.md) |  |
+| Update file magic | [OE 12 00](em10-ii-1400.container-magic.md) |  |  | [OE 13 70](em5-iii-1700.container-magic.md) | [OE 14 20](ep7-1100.container-magic.md) |  | [OE 10 10](epm2-1600.container-magic.md) |  |  | [OE 14 40](om5-1200.container-magic.md) | [OE 14 80](om5-ii-1100.container-magic.md) |  |
+| Firmware blocks | [3](em10-ii-1400.firmware-blocks.md) |  |  | [5](em5-iii-1700.firmware-blocks.md) | [5](ep7-1100.firmware-blocks.md) | [5](epl3-1600.firmware-blocks.md) | [4, plus an image-stabiliser tail](epm2-1600.firmware-blocks.md) |  |  | [5](om5-1200.firmware-blocks.md) | [5](om5-ii-1100.firmware-blocks.md) | [4](pen-f-3101.firmware-blocks.md) |
+| Main program compression |  |  |  | [None](em5-iii-1700.main-compression.md) |  |  | [None](epm2-1600.main-compression.md) |  |  | [Two LZ4 sections](om5-1200.main-compression.md) | [Two LZ4 sections](om5-ii-1100.main-compression.md) |  |
+| Wi-Fi chip |  |  |  | [CYW43455](em5-iii-1700.wifi-chip.md) |  |  |  |  |  | [CYW43455](om5-1200.wifi-chip.md) | [CYW43439](om5-ii-1100.wifi-chip.md) |  |
+| SoC identifier |  |  |  |  |  |  |  | [ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic)](om1-ii-1300.soc-id.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [ntcj,nep1 (Nuvoton Technology Corp. Japan, ex-Panasonic)](om3-1100.soc-id.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |
+| Subject-detection / AI block |  |  | [Second TruePic VIII DSP detection job (results over serial)](em1x-2400.subject-accelerator.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  | [CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets)](om1-ii-1300.subject-accelerator.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [CPU3 tasks driving dedicated NPU / deep-learning block (~9 MB nets)](om3-1100.subject-accelerator.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |
+| Graphics / display GPU |  |  |  |  |  |  |  | [Present (used for slideshows and thumbnails)](om1-ii-1300.gpu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> | [Present (used for slideshows and thumbnails)](om3-1100.gpu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |
+| Image DSP architecture | [Proprietary horizontal-microcode VLIW DSP coprocessor](em10-ii-1400.image-dsp.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
+| Video encoder blocks |  |  |  |  |  |  |  | [3 identical encoders (2 paired above 4096 px width)](om1-ii-1300.video-encoders.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |
+| IBIS controller MCU | [Renesas H8S ("Alex" firmware)](em10-ii-1400.ibis-mcu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
+| Wi-Fi controller MCU | [BCM43362 with internal Cortex-M3 (blob loaded at boot)](em10-ii-1400.wifi-mcu.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
+| Face-detection hardware block | [Fixed Omron face-detection block (not reconfigurable)](em10-ii-1400.face-detect-block.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
+| Hardware watchdog | [Auto-reboot hardware watchdog](em10-ii-1400.watchdog.md) <span class="draft-mark" data-review-status="draft">(draft)</span> |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Olympus OM-D E-M10 Mark II, E-M10 Mark II firmware 1.4, build 1400
 
@@ -232,6 +265,7 @@ Hardware and layout facts per stock firmware build.
 | [MVR_ENC task](em5-iii-1700.mvr-enc-task.md) | `0x60344f67` | function | Single source |
 | [MVR_MAIN task](em5-iii-1700.mvr-main-task.md) | `0x6034804e` | function | Single source |
 | [WB_MOV task entry](em5-iii-1700.wb-mov-task.md) | `0x60352daf` | function | Single source |
+| [Photo develop tone check and ROM-to-RAM tone table lead](em5-iii-1700.photo-develop-tone-check.md) | `0x6036f16e` | hook site | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Movie recording size switch](em5-iii-1700.movie-size-switch.md) | `0x603ecf4b` | function | Single source |
 | [AVM_FILE_MAIN task](em5-iii-1700.avm-file-main-task.md) | `0x603f1fa5` | function | Single source |
 | [TAKE_EXPOSE task entry](em5-iii-1700.take-expose-task.md) | `0x60442be9` | function | Single source |
@@ -308,6 +342,15 @@ Hardware and layout facts per stock firmware build.
 |---|---|---|---|
 | [Main CPU base, E-PM2 1.6](epm2-1600.main-cpu-base.md) | `0x7e421020` | layout | Camera-confirmed |
 
+## OM SYSTEM OM-1 Mark II, om1-ii firmware 1.3, build 1300
+
+| Name | Address | Category | Status |
+|---|---|---|---|
+| [Main CPU code base](om1-ii-1300.main-code-base.md) | `0x60021020` | layout | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Memory PLL frequency table](om1-ii-1300.memory-pll-table.md) | `0x600841ed` | table | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Dual video-encoder pairing routine](om1-ii-1300.video-encoder-pair.md) | `0x617639da` | function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+| [Memory controller clock register](om1-ii-1300.memory-clock-reg.md) | `0x9880050c` | data | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
+
 ## OM SYSTEM OM-3, om3 firmware 1.1, build 1100
 
 | Name | Address | Category | Status |
@@ -328,10 +371,12 @@ Hardware and layout facts per stock firmware build.
 | [fclose](om3-1100.fclose.md) | `0x608d4d2b` | function | Camera-confirmed |
 | [fread](om3-1100.fread.md) | `0x608d4eb7` | function | Camera-confirmed |
 | [Section 4 free tail](om3-1100.section-4-tail.md) | `0x60a8f088` | free space | Single source |
+| [Section 6 post-end gap and remaining code space](om3-1100.section-6-gap.md) | `0x60f49800` | free space | Disputed <span class="pill pill-draft" data-review-status="draft">Draft</span> |
 | [Start a software timer](om3-1100.timer-start.md) | `0x612970e8` | function | Camera-confirmed |
 | [Touch timer re-arm](om3-1100.touch-timer-rearm.md) | `0x612a8db3` | hook site | Camera-confirmed |
 | [Screen factory table](om3-1100.screen-factory.md) | `0x615025d8` | table | Single source |
 | [Section 9 free tail](om3-1100.section-9-tail.md) | `0x619a966c` | free space | Single source |
+| [Settings store M unused tail](om3-1100.settings-store-m-tail.md) | `0x6295a700` | free space | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [Section copied mask](om3-1100.copied-mask.md) | `0xa32de590` | data | Corroborated |
 
 ## OM SYSTEM OM-5, om5 firmware 1.2, build 1200
@@ -348,6 +393,7 @@ Hardware and layout facts per stock firmware build.
 | Name | Address | Category | Status |
 |---|---|---|---|
 | [Section descriptor table](om5-ii-1100.section-table.md) | `0x600284fc` | table | Single source |
+| [Debug shell damage command handler](om5-ii-1100.debug-damage-cmd.md) | `0x60174685` | function | <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> |
 | [FastEndCb hook site](om5-ii-1100.fastendcb-hook.md) | `0x601b1362` | hook site | Camera-confirmed |
 | [White balance commit](om5-ii-1100.wb-commit.md) | `0x602d19b6` | hook site | Single source |
 | [Section 2 tail filler](om5-ii-1100.section-2-tail.md) | `0x605af4c0` | free space | Camera-confirmed |

@@ -256,6 +256,9 @@ Experimental. The installer keeps its experimental-build acknowledgement; instal
 
 The owner reports overall success with v0.2.0-alpha1 on the Mark II running stock firmware 1.1. Of the later development packages, v0.3.0-dev9 to dev11 boot and work on the owner's camera (2026-12-02), and dev12 to dev14 are not camera-tested. A card-only loader (v0.4.0-dev1) restarted, looped or froze on some starts on the camera; its fix, v0.4.0-dev3, is checked only in the emulator.
 
+- [OM-5 Mark II flash space near capacity (#other-firmware 20 Nov, Xulfer): [observed] stock firmware space reported almost completely full, motivating SD-card payload loading.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — open; owner: xulfr.
+- [Unverified cross-body OM-5 Mark II firmware report (#other-firmware 20 Nov, Xulfer): [unverified lead] second-hand mention of an anonymous Reddit user claiming OM-5 Mark II firmware ran on an original OM-5, with no code or evidence shared.](https://discord.gg/fKpcKGsNPY) <span class="pill pill-draft" data-review-status="draft">Draft, unverified (Discord)</span> — needs evidence; owner: not assigned here.
+
 ## Sources and record
 
 - [Caduceus OM-5 overview](../sources/om5.readme.md)
@@ -267,5 +270,6 @@ The owner reports overall success with v0.2.0-alpha1 on the Mark II running stoc
 - [Mark II v0.2.0-alpha1 release notes](../sources/om5.v020-alpha1.md)
 - [Mark II dev package 0565540a camera report](../sources/om5.dev0565.md)
 - [Color Profile grain note](../sources/om5.cp-grain.md)
+- [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
-[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-05.
+[Canonical record](../../records/projects/caduceus-om5.yaml) · Substantively reviewed: 2026-12-06.

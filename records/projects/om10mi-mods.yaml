@@ -18,12 +18,14 @@ records:
   - source.om10mi.issue-4
   - source.om10mi.color-wheel
   - source.om10mi.development
+  - source.harness.readme
   topics:
   - colour
   - capture
   - patching
   - interfaces
-  last_reviewed: '2026-11-25'
+  - emulation
+  last_reviewed: '2026-12-06'
   url: https://github.com/Meghnus/om10mi-mods
   kind: mod
   camera_ids:
@@ -61,11 +63,10 @@ records:
     made and tested on the author's one camera body.
   - "DEVELOPMENT.md describes how changes are checked before a camera trial: a byte comparison against the last
     passing image, censuses of references and runtime-written memory, emulation of the camera's own key and paint
-    routes with negative controls, deliberately broken images, and two independent audits. The emulator and
-    harness are to be published later."
+    routes with negative controls, deliberately broken images, and two independent audits. The MN10300 emulator and
+    pre-flash test harness are published separately as oly-truepic-harness."
   goals:
-  - Publishing the generic firmware tools (splitter, decoder, MN10300 emulator, census, byte oracle), with the GPL
-    disassembler kept separate.
+  - Extending oly-truepic-harness (MN10300/AM33 emulator, parallel test lane and negative-control checks) with per-body profiles across TruePic cameras, keeping any GPL disassembler separate.
   maintainers:
   - label: Meghnus
     url: https://github.com/Meghnus
@@ -80,6 +81,8 @@ records:
     url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/GUIDE-56.md
   - label: Look file spec (draft)
     url: https://github.com/Meghnus/om10mi-mods/blob/c8d72448b8a2981cc995b70230e1619f1a89d39f/docs/lookfile/LOOKFILE_SPEC.md
+  - label: TruePic emulation and test harness (oly-truepic-harness)
+    url: https://github.com/Meghnus/oly-truepic-harness/blob/6ab5004aa0f373f3b1019c0ccf20d0f3bf8af8ef/README.md
   features:
   - name: Film looks
     summary: 18 looks in Picture Mode, the SCP menu, Live View and RAW Data Edit, including Portra 400, Kodachrome
