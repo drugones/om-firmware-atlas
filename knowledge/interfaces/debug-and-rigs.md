@@ -17,7 +17,7 @@ The PEN-F [Wi-Fi debug protocol notes](../../views/sources/fishcu.wifi-debug.md)
 
 # USB service protocol and debug console
 
-The pinned [USB service protocol gist](../../views/sources/usb.aleksejs-gist.md) (`#dev-general` 21 Nov, aleksejs) documents the reverse-engineered `OlyGin.dll` / `OlyBar.dll` PTP-over-SCSI tunnel checked against an E-M10 Mark IV: version queries, cardless USB firmware updates, an unadvertised interactive debug console (`0x902B` / `0x902A`), and dumping stock v1.0 firmware before updating.
+The pinned [USB service protocol gist](../../views/sources/usb.aleksejs-gist.md) (`#dev-general` 21 Nov, aleksejs) documents the reverse-engineered `OlyGin.dll` / `OlyBar.dll` PTP-over-SCSI tunnel checked against an [OM-D E-M10 Mark IV](../../views/cameras/em10-iv.md): version queries, cardless USB firmware updates, an unadvertised interactive debug console (`0x902B` / `0x902A`), and dumping stock v1.0 firmware before updating to 1.1.
 
 # Draft interface and test-rig leads from Discord (unverified)
 

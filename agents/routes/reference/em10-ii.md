@@ -8,7 +8,7 @@ Exact-build facts only: never apply an address to another build or body. Status:
 
 | Rule | Status | Detail |
 |---|---|---|
-| Stop card writes once a USB cable has been seen | single-source | [d1] |
+| Stop card writes once a USB cable has been seen | camera-confirmed | [d1] |
 | Reuse a dormant menu slot rather than growing fixed-length menu arrays | draft | — |
 | Runtime card loaders run too late to alter boot layouts or early IBIS init | draft | — |
 | Only call code in a section that has already loaded | camera-confirmed | [d2] |
