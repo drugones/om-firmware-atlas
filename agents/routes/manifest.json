@@ -406,8 +406,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/caduceus-om5.yaml": {
-      "approx_tokens": 2401,
-      "bytes": 9603,
+      "approx_tokens": 2421,
+      "bytes": 9683,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/projects/camera-stuff.yaml": {
@@ -591,8 +591,8 @@
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/om5.yaml": {
-      "approx_tokens": 2748,
-      "bytes": 10990,
+      "approx_tokens": 3404,
+      "bytes": 13616,
       "method": "ceil(utf8-bytes/4)"
     },
     "records/sources/omkit.yaml": {

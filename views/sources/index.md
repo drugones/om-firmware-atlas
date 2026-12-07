@@ -277,6 +277,9 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Mark II dev package 0565540a camera report](om5.dev0565.md) | A failed unchecked flash, a working checked flash, a later intermittent boot loop and the startup comparison behind v0.2.0-alpha1. |
 | [OM-5 Mark II card format](om5.formats.md) | OM5F wrapper, names and supported record fields. |
 | [Image-store fault investigation](om5.image-store.md) | Offline observations, emulator revision and remaining physical uncertainty. |
+| [OM-5 Mark II card-only loader camera diagnosis (2026-12-03)](om5.loader-lock.md) | Camera evidence that holding the firmware lock about 14 ms about 2 s after power-on restarts or freezes the camera on some starts, with or without a store; f_lock levels read statically; the fix design. |
+| [OM-5 Mark II spike, Caduceus on OMKit (2026-12-05)](om5.omkit-spike.md) | Comparison of the OMKit and Caduceus card loaders on E148 1.1, a feature migration matrix, shared hook sites, and Picture Mode 30 s as an OMKit module; OM-Emu and host tests only, nothing camera-tested. |
+| [OM-5 Mark II Picture Mode timeout edit (pm_timeout.py)](om5.pm-timeout.md) | The Picture Mode screen's inactivity timer on E148 1.1: the timer start, event 500 at 8000 ms, and the nine places in the screen's handlers that arm it, from static reading and OM-Emu traces. |
 | [Original OM-5 tester comment](om5.prealpha1.md) | One named-package startup failure and restoration report. |
 | [Caduceus OM-5 overview](om5.readme.md) | Separate model status, features and project lineage; names v0.2.0-alpha1 (20 November 2026) the current experimental build, with its new controls and the on-card SHA-256 to check before flashing. |
 | [Caduceus OM-5 releases](om5.releases.md) | Published pre-releases for the OM-5 Mark II; v0.2.0-alpha1 is the newest. |

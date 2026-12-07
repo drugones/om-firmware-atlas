@@ -14,6 +14,9 @@ records:
   - source.om5.v020-alpha1
   - source.om5.dev0565
   - source.om5.cp-grain
+  - source.om5.omkit-spike
+  - source.om5.pm-timeout
+  - source.om5.loader-lock
   - source.caduceus-discord.other-firmware
   topics:
   - platform
