@@ -52,6 +52,8 @@ fenykl is a firmware mod infrastructure for the Olympus OM-D E-M10 Mark II on bo
 
 Plugins are written in C against an SDK that calls and hooks firmware functions. The main plugin adds focus distance, depth of field, a focus meter and a battery percentage to the live-view INFO screens, an R/B swap, pre-capture and a screenshot button, with its settings in a native Custom menu tab.
 
+fenykl once also targeted the PEN E-PL3. The README says that support ended, with its last state on the epl3 branch; fovea, a fork, continues the E-PL3 work.
+
 ## Features
 
 As the project describes them. Status is the project's own; linked evidence is the Atlas's record of what was reported or observed.
@@ -211,7 +213,7 @@ Settings tab L in the Custom menu, drawn by the camera's own menu code. *fenykl 
 
 ## Related work
 
-None catalogued. These links do not assign ownership or imply identical implementations.
+[fovea](fovea.md). These links do not assign ownership or imply identical implementations.
 
 ## Research notes
 

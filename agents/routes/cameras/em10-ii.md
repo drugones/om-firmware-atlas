@@ -2,18 +2,19 @@
 
 # Olympus OM-D E-M10 Mark II
 
-E120: one card-loaded plugin project for firmware 1.4, tested by its maintainer on one body; distinct from the E-M10 Mark I and Mark IV.
+E120: a card-loaded plugin project for firmware 1.4, tested by its maintainer on one body, and a partial build in its fork fovea; distinct from the E-M10 Mark I and Mark IV.
 
 Exact ID: `camera.em10-ii`. Codes: E120. [Human status view](../../../views/cameras/em10-ii.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 537 | ~135 |
+| [em10-ii.yaml](../../../records/cameras/em10-ii.yaml) | Identity and aliases | 592 | ~148 |
 | [em10-ii-1400.yaml](../../../records/firmware/em10-ii/em10-ii-1400.yaml) | E-M10 Mark II firmware 1.4, build 1400 | 716 | ~179 |
 
 ## Existing project homes
 
 - [fenykl](../projects/fenykl.md): Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Mark II 1.4.
+- [fovea](../projects/fovea.md): A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.

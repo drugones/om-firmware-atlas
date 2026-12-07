@@ -1,0 +1,39 @@
+schema_version: 1
+records:
+- type: evidence
+  id: evidence.epl3-fovea-loader
+  title: 'E-PL3 fovea loader: developers'' camera'
+  summary: The SDK reports the loader keeping stock behaviour without FOVEA.BIN and running the main plugin, and a cable-started boot skipping it.
+  source_refs:
+  - source.fovea.sdk
+  - source.fovea.readme
+  topics:
+  - patching
+  last_reviewed: '2026-12-06'
+  camera_id: camera.epl3
+  firmware_id: firmware.epl3-1600
+  project_id: project.fovea
+  mod_build: fovea-loader (epl3/fovea-loader v3, FNL2 header)
+  method: physical-camera
+  provenance: maintainer-summary
+  identity_level: release-label-only
+  package_sha256: null
+  expected_package_sha256: c1f2bd955542b1a3bf52c52ab5ef74f4195122cb1cdf4da27373c077fc04ca18
+  outcome: reported-pass
+  quality: partial
+  reported_on: '2026-12-06'
+  tested_on: null
+  procedure: null
+  coverage:
+  - Without FOVEA.BIN the camera behaves as stock; the main plugin runs from the card.
+  - A boot started by the USB cable skips the plugin and a power-button boot runs it.
+  - The RAM the loader and plugins use was clean in two short camera runs; no long run.
+  limitations:
+  - No steps, dates, boot counts or flashed-file hash are published for the loader rows; the expected digest is the
+    README's build output at the pinned commit.
+  - Broken images refused by the loader are simulator-tested only.
+  - The E-PL3 work before 2026-10-28 is shared history with fenykl, so some runs may predate the fork and the
+    2026-11-26 rename; the status table does not say.
+  - The number of cameras is not stated; not reproduced by the Atlas.
+  assumptions:
+  - reported_on is the date of the pinned commit; the status table gives no test dates for these rows.

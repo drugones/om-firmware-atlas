@@ -2,7 +2,7 @@
 
 # Olympus OM-D E-M10 Mark IV research
 
-E140
+E140 · Stock firmware 1.1 · build 1100
 { .facts }
 
 [Mods & installation for this camera](../cameras/em10-iv.md)
@@ -13,15 +13,62 @@ E140
 ## Projects and repositories
 
 - [Caduceus for E-P7](../projects/caduceus-ep7.md#for-em10-iv) · [Repository or project home](https://github.com/cakelesscoder/caduceus-ep7)
+- [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv) · [Repository or project home](https://github.com/hessius/Caduceus-EM10IV)
 - [OM-Emu](../projects/om-emu.md#for-em10-iv) · [Repository or project home](https://github.com/flatpanda/om-emu)
 
 ## Claims and test evidence { #evidence }
 
-No feature-level assertion is catalogued yet. This is a coverage gap, not a finding that modifications are impossible.
+<div class="evidence-list" markdown="1">
+
+<div class="evidence-entry" markdown="1">
+
+**Camera test · reported working** · [E-M10 Mark IV Caduceus v0.1.0 ART build: release Gate A](../evidence/em10-iv-caduceus-v010-art.md)
+
+partial report · reported hash
+{ .observation-meta }
+
+Claim · [E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0](../capabilities/em10-iv-caduceus-art-v010.md)
+
+Project and build · [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv) / v0.1.0
+
+Availability · published release
+
+</div>
+
+<div class="evidence-entry" markdown="1">
+
+**Camera test · reported working** · [E-M10 Mark IV Caduceus Color Creator build: release Gates B and C](../evidence/em10-iv-caduceus-color-creator-gates.md)
+
+partial report · reported hash
+{ .observation-meta }
+
+Claim · [E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build](../capabilities/em10-iv-caduceus-color-creator.md)
+
+Project and build · [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md#for-em10-iv) / v0.1.0 Color Creator (--ux color_creator)
+
+Availability · experimental branch
+
+</div>
+
+</div>
+
+Results belong to the named project and package. Emulator output does not establish physical-camera behaviour.
+
+### Other observations
+
+- **Camera test · reported working** · [E-M10 Mark IV Caduceus combined build with base curve and LCD tint](../evidence/em10-iv-caduceus-both-base-curve.md)
+- **Camera test · reported working** · [E-M10 Mark IV Caduceus safety ladder, steps 1 to 6](../evidence/em10-iv-caduceus-ladder.md)
 
 ## Firmware and technical reference { #platform }
 
-No stock firmware build is catalogued for this camera.
+### E-M10 Mark IV firmware 1.1, build 1100
+
+[File identity, platform and stock features](../firmware/em10-iv-1100.md)
+
+### Build-specific reference
+
+- [Half-press event hook site, E-M10 Mark IV 1.1](../reference/em10-iv-1100.appevent-s1-hook.md)
+- [Main code component 0x100 base, E-M10 Mark IV 1.1](../reference/em10-iv-1100.main-code-base.md)
 
 [Community and discussion](../../docs/community.md){ #talk }
 
@@ -29,5 +76,6 @@ No stock firmware build is catalogued for this camera.
 
 - [Caduceus body survey](../sources/ep7.bodies.md)
 - [OM-Emu scope](../sources/emu.readme.md)
+- [Caduceus for E-M10 Mark IV overview](../sources/cem10iv.readme.md)
 
-[Canonical record](../../records/cameras/em10-iv.yaml) · Substantively reviewed: 2026-11-17.
+[Canonical record](../../records/cameras/em10-iv.yaml) · Substantively reviewed: 2026-12-06.

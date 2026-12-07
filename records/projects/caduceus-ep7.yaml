@@ -28,6 +28,7 @@ records:
     said that release was tested on an E-P7; the v0.36.1 notes report emulator checks, not a camera test. E-M10 IV
     is a research target seeking physical testing, not a released port.
   related_projects:
+  - project.caduceus-em10-iv
   - project.caduceus-om3
   - project.oly-fw-analysis
   work_items:
@@ -39,7 +40,7 @@ records:
   tagline: 'The original Caduceus: HSLFX colour editing and 29 film looks for the PEN E-P7.'
   camera_notes:
   - camera_id: camera.em10-iv
-    note: "No build for this camera. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports; nothing has been ported."
+    note: "No build for this camera in this repository. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports. hessius's separate port, Caduceus for E-M10 Mark IV, has a release for firmware 1.1."
   description:
   - 'Caduceus is where the family started: open-source firmware patches for the Olympus PEN E-P7 on firmware
     1.1. Its heart is HSLFX, which gives every Colour Profile hue, saturation and lightness per colour,

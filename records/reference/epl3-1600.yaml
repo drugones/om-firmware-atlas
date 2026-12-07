@@ -1,0 +1,151 @@
+schema_version: 1
+records:
+- type: reference
+  id: reference.epl3-1600.main-cpu
+  title: Main CPU, E-PL3 1.6
+  summary: 'Main CPU for E-PL3 1.6: MN10300 base ISA without AM33, cores CPU0 and CPU1.'
+  source_refs:
+  - source.fovea.target
+  - source.fovea.sdk
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: platform
+  camera_ids:
+  - camera.epl3
+  firmware_ids:
+  - firmware.epl3-1600
+  trait: trait.main-cpu
+  value: MN10300 base ISA (no AM33), cores CPU0 and CPU1
+  note: fovea rejects AM33 instructions in plugin code. In still modes CPU1 is nearly idle, and fovea runs one worker
+    there by borrowing a dormant CPU1 task.
+  observations:
+  - method: static-analysis
+    source_ref: source.fovea.target
+    project_id: project.fovea
+    summary: The target description names the mn10300-elf toolchain and an ISA check that rejects AM33 instructions.
+  - method: physical-camera
+    source_ref: source.fovea.sdk
+    project_id: project.fovea
+    summary: The SDK states two cores and reports its CPU1 worker starting and stopping cleanly on the camera.
+  conflicts: []
+  upstream_detail: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md#cpu1
+- type: reference
+  id: reference.epl3-1600.firmware-blocks
+  title: Firmware blocks, E-PL3 1.6
+  summary: 'Firmware blocks for E-PL3 1.6: 5.'
+  source_refs:
+  - source.fovea.container-tests
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: platform
+  camera_ids:
+  - camera.epl3
+  firmware_ids:
+  - firmware.epl3-1600
+  trait: trait.firmware-blocks
+  value: '5'
+  note: main-code-01, main-lang, main-b106, main-imgs-02 and ibis-code-01, an image-stabiliser block the E-M10 Mark II
+    1.4 file does not have.
+  observations:
+  - method: static-analysis
+    source_ref: source.fovea.container-tests
+    project_id: project.fovea
+    summary: The unpack test pins the five blocks of the stock file with their sizes and digests.
+  conflicts: []
+  upstream_detail: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/tests/test_firmware.py
+- type: reference
+  id: reference.epl3-1600.main-code-base
+  title: main-code-01 run address, E-PL3 1.6
+  summary: Offset 0 of the main-code-01 block runs at 0x6E601420; the block header's load address is not used.
+  source_refs:
+  - source.fovea.target
+  - source.fovea.fwapi
+  - source.fovea.sdk
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: layout
+  camera_ids:
+  - camera.epl3
+  firmware_ids:
+  - firmware.epl3-1600
+  address:
+    space: runtime-cached
+    value: '0x6e601420'
+  note: fovea's target description gives this as the real load address of main-code-01 and says header addresses are
+    not trusted. Every function address in its symbol table is a run address on this base.
+  observations:
+  - method: static-analysis
+    source_ref: source.fovea.target
+    project_id: project.fovea
+    summary: Stated as the load address per block kind for the stock 1.6 image.
+  - method: physical-camera
+    source_ref: source.fovea.sdk
+    project_id: project.fovea
+    summary: Plugins calling firmware functions at these run addresses work on the camera, per the SDK status table.
+  conflicts: []
+  upstream_detail: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/arch/epl3/target.toml
+- type: reference
+  id: reference.epl3-1600.payload-region
+  title: RAM the fovea loader reads FOVEA.BIN into, E-PL3 1.6
+  summary: fovea loads plugins at 0x6ea70000 to 0x6eaea000 and puts the loader stack at 0x6eaea000 to 0x6eaee000.
+  source_refs:
+  - source.fovea.target
+  - source.fovea.sdk
+  topics:
+  - patching
+  last_reviewed: '2026-12-06'
+  category: free-space
+  camera_ids:
+  - camera.epl3
+  firmware_ids:
+  - firmware.epl3-1600
+  address:
+    space: runtime-cached
+    value: '0x6ea70000'
+    end: '0x6eaee000'
+  note: Free RAM as fovea uses it, not free file space. The payload, with its 28-byte header, is at most 0x7a000 bytes.
+    The SDK calls these RAM holes clean in two short camera runs, with no long run yet.
+  observations:
+  - method: static-analysis
+    source_ref: source.fovea.target
+    project_id: project.fovea
+    summary: The target description gives the load address and the maximum size the loader reads.
+  - method: physical-camera
+    source_ref: source.fovea.sdk
+    project_id: project.fovea
+    summary: The status table reports the holes clean in two short camera runs and no long run.
+  conflicts: []
+  upstream_detail: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md#payload-rules
+- type: reference
+  id: reference.epl3-1600.power-on-factor
+  title: Power-on factor word, E-PL3 1.6
+  summary: 'u32 boot reason: 0x400 for a boot started by the USB cable, 0x1000001 or 12 for the power key.'
+  source_refs:
+  - source.fovea.sdk
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  category: data
+  camera_ids:
+  - camera.epl3
+  firmware_ids:
+  - firmware.epl3-1600
+  address:
+    space: runtime-cached
+    value: '0x60551630'
+  note: Set at startup from the wake register through a table, before the loader's task starts; the firmware itself
+    treats 0x400 as a USB boot. A power-button boot with the cable already in reads as the power key.
+  observations:
+  - method: static-analysis
+    source_ref: source.fovea.sdk
+    project_id: project.fovea
+    summary: The SDK traces the value from the wake register through the boot-cause table and lists its readers.
+  - method: physical-camera
+    source_ref: source.fovea.sdk
+    project_id: project.fovea
+    summary: A cable-started boot skips the plugin and a power-button boot runs it, per the status table.
+  conflicts: []
+  upstream_detail: https://github.com/leanderkuehnel0/fovea/blob/8f11813a61e679b49e33e7a2e58d5a7d983d0d7d/sdk/README.md#startup-and-usb-boots

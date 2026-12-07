@@ -31,7 +31,8 @@ records:
   camera_ids:
   - camera.em10-ii
   contribution_home: https://github.com/atx/fenykl/issues
-  related_projects: []
+  related_projects:
+  - project.fovea
   status_summary: No release; the README calls it an early-stage experimental project, not ready for care-free users.
     The maintainer runs the loader and the main plugin on one E-M10 Mark II on firmware 1.4; the SDK's status table
     dates each camera run and names the parts that ran only in its simulator.
@@ -43,6 +44,8 @@ records:
   - Plugins are written in C against an SDK that calls and hooks firmware functions. The main plugin adds focus
     distance, depth of field, a focus meter and a battery percentage to the live-view INFO screens, an R/B swap,
     pre-capture and a screenshot button, with its settings in a native Custom menu tab.
+  - fenykl once also targeted the PEN E-PL3. The README says that support ended, with its last state on the epl3
+    branch; fovea, a fork, continues the E-PL3 work.
   maintainers:
   - label: atx
     url: https://github.com/atx

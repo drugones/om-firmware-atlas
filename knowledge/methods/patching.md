@@ -6,9 +6,9 @@ summary: Reuse existing builders and keep container correctness distinct from ru
 load_when: [choosing a patch workflow, interpreting a validation result, deciding where mod code lives]
 topics: [patching]
 camera_ids: []
-project_ids: [project.caduceus-om5, project.oly-fw-analysis, project.em5-iii-notes, project.omkit, project.fenykl, project.caduceus-om3]
+project_ids: [project.caduceus-om5, project.oly-fw-analysis, project.em5-iii-notes, project.omkit, project.fenykl, project.fovea, project.caduceus-om3]
 depends_on: [guide.platform.identity]
-source_refs: [source.om5.builder, source.fishcu.validation, source.ep7.guide, source.em5n.patching, source.omkit.patch, source.omkit.architecture, source.fenykl.sdk, source.fenykl.loader-source, source.om3.film-rolls-roadmap, source.om3.v041-beta3, source.om3.v041-beta5, source.em5n.card-mods, source.caduceus-discord.dev-general, source.caduceus-discord.om3-help]
+source_refs: [source.om5.builder, source.fishcu.validation, source.ep7.guide, source.em5n.patching, source.omkit.patch, source.omkit.architecture, source.fenykl.sdk, source.fenykl.loader-source, source.fovea.readme, source.om3.film-rolls-roadmap, source.om3.v041-beta3, source.om3.v041-beta5, source.em5n.card-mods, source.caduceus-discord.dev-general, source.caduceus-discord.om3-help]
 last_reviewed: '2026-12-06'
 ---
 # Reuse the builder that owns the target
@@ -29,7 +29,7 @@ Most projects here put their code into the firmware image, so each code change i
 
 [OMKit](../../views/projects/omkit.md) flashes only a [loader](../../views/sources/omkit.patch.md) on the OM-5 Mark II 1.1. One hook late in startup creates a low-priority task. The task reads `OMKIT\CORE.BIN` from the card, checks it and jumps into it; core then checks the firmware and loads the modules named in `OMKIT.INI`. Updating means copying files. Without the card or file, or with OK held, the camera runs as stock. The developers report this on their camera since 2026-10-30 ([evidence](../../views/evidence/om5-ii-omkit-loader.md)).
 
-[fenykl](../../views/projects/fenykl.md) does the same on the E-M10 Mark II 1.4 with one plugin file, `FENYKL.BIN`, started as a task from the [end of startup stage Usr3](../../views/reference/em10-ii-1400.usr3-end.md). On this body the OK-held card update never reaches that point, so card reflashing does not depend on the loader.
+[fenykl](../../views/projects/fenykl.md) does the same on the E-M10 Mark II 1.4 with one plugin file, `FENYKL.BIN`, started as a task from the [end of startup stage Usr3](../../views/reference/em10-ii-1400.usr3-end.md); its fork [fovea](../../views/projects/fovea.md) continues the same card-loader approach (`FOVEA.BIN`) on the PEN E-PL3 1.6. On the E-M10 Mark II the OK-held card update never reaches that point, so card reflashing does not depend on the loader.
 
 Caduceus for OM-3 takes a middle path for [Film Rolls](../../views/capabilities/om3-film-rolls.md). The flashed firmware carries the loader, small sockets that each ask whether the card file is loaded and otherwise run as stock, and the table entries of Picture Mode's row; `OM3MOD/FILMROLL/FILMROLL.BIN` carries the feature's code and installs any further hooks itself when it loads at the first half-press, never at start-up. Its [design notes](../../views/sources/om3.film-rolls-roadmap.md) describe each runtime hook as a 5-byte jump written through the uncached view under the firmware lock, after checking the stock bytes, never across a 16-byte cache line, following OMKit's method. The card file is built for one firmware build: [v0.41-beta3](../../views/sources/om3.v041-beta3.md) does not load beta2's. The owner reports camera tests; there is no independent report yet. The feature was left out of [v0.41-beta5](../../views/sources/om3.v041-beta5.md) (2026-11-30) while it is reworked, and its design notes are no longer in the repository.
 

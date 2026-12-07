@@ -13,6 +13,11 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Caduceus Discord —](caduceus-discord.om3-help.md) | Public |
 | [Caduceus Discord —](caduceus-discord.om3-updates.md) | Public |
 | [Caduceus Discord —](caduceus-discord.other-firmware.md) | Public |
+| [Caduceus for E-M10 Mark IV address map, E140 1.1](cem10iv.address-map.md) | Addresses located for E140 1.1 with match method and a status of camera-tested, emulator-only or analysis. |
+| [Caduceus for E-M10 Mark IV hardware test log](cem10iv.hardware.md) | Phase 4 camera steps 1 to 6 with package hashes, the v0.1.0 release gates, and the 31-look, combined-build and base-curve follow-ups. |
+| [Caduceus for E-M10 Mark IV install guide](cem10iv.install.md) | Checks, stock file identity, the turnkey installer and CLI builds, flashing, restore and default features of current builds. |
+| [Caduceus for E-M10 Mark IV overview](cem10iv.readme.md) | Release status, what the port does, supported body and firmware, build, flash and restore steps, the verification table and the roadmap. |
+| [Caduceus for E-M10 Mark IV v0.1.0 release notes](cem10iv.v010.md) | Highlights, build command, release-candidate hashes, verification status and known issues of v0.1.0, read at its tag. |
 | [Firmware Hero — Caduceus OM-3 tracker](community.firmware-hero.md) | Community tracker page for Caduceus for OM-3 releases and activity, reported on Caduceus Discord. |
 | [r/M43 community page](community.m43.md) | Public photography venue; Caduceus relevance supplied by the Atlas maintainer. |
 | [OM Recipes community look directory](community.om-recipes.md) | Community site for sharing OM System and Caduceus OM-3 colour looks and recipes. |
@@ -198,6 +203,17 @@ Every source the Atlas cites, with its revision and when it was last checked.
 | [Validation reference](fishcu.validation.md) | Scoped checks and alignment blind spots. |
 | [Stock SD parameters and Wi-Fi debug shell](fishcu.wifi-debug.md) | Enabling the stock Wi-Fi diagnostic shell via PARAMDT/CP000001.CSV (parameter 0xF971), reported physically on E-M5 III 1.7 and traced in PEN-F 3101. |
 | [OM-3 downstream experiment](fork.readme.md) | Experimental changes intended to contribute upstream. |
+| [fovea stock-image unpack tests](fovea.container-tests.md) | Pins the unpacked blocks of the stock E-PL3 1.6 file: names, sizes and digests. |
+| [fovea EXIF notes, E-PL3](fovea.exif.md) | What a lens without contacts leaves in EXIF and the plugin's manual lens and film look tags; the plugin is marked not yet run on the camera. |
+| [fovea film look table](fovea.film-looks.md) | The film looks of the main plugin, with their menu names. |
+| [fovea stock firmware identity](fovea.firmware.md) | File names, sizes and SHA-256 of the stock E-PL3 1.6 and E-M10 Mark II 1.4 update files the loader patches apply to. |
+| [fovea firmware symbol table for E-PL3 1.6](fovea.fwapi.md) | Firmware functions and data a plugin may use, with call frames, core scope and the evidence for each. |
+| [fovea image pipeline notes, E-PL3](fovea.imgparam.md) | The image parameters, tone and RGB curves and fitted looks, marking what was measured on the camera and what was built but not yet run there. |
+| [fovea loader patch for E-PL3 1.6](fovea.loader-patch.md) | The two edits of the loader patch, the end of the usr1 task and a stub over an unused test routine, with digests of the stock bytes. |
+| [fovea plugin list](fovea.projects.md) | What the main plugin does on each camera, with its settings rows. |
+| [fovea overview and install](fovea.readme.md) | Features, supported cameras, stock file check, flashing the loader from the card on the E-PL3, installing the main plugin, moving from fenykl and going back to stock. |
+| [fovea plugin SDK](fovea.sdk.md) | Status table with camera results, USB boots and the card gate, payload rules, the FOVEA.BIN header and per-camera scope. |
+| [fovea E-PL3 target description](fovea.target.md) | Payload load address and size, the stock file identity, the main-code-01 run address and GUI asset locations for 1.6. |
 | [Ghidra MN103 pointer-register compiler spec](gmn103.ptrregs.md) | Optional ptrregs spec, expanded validation and supported Ghidra versions. |
 | [Ghidra MN103 module README](gmn103.readme.md) | Installation, import for several bodies, scripts (sections, register names), decompiler checks and calling-convention validation. |
 | [oly-truepic-harness camera compatibility survey](harness.compatibility.md) | Model codes (including E134 E-M1X and E146 OM-1 Mark II), TruePic generations and MN10300/AM33 ISA survey across Olympus and OM System bodies. |

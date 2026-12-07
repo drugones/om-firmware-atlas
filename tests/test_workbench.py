@@ -56,8 +56,9 @@ class CatalogueTests(unittest.TestCase):
     def test_camera_selection_accepts_names_ids_and_codes(self):
         for wanted in ('OM-5 Mark II', 'om5-ii', 'camera.om5-ii', 'E148'):
             self.assertEqual([t['id'] for t in catalog.select(cameras_wanted=[wanted])], ['om5-ii-1100'])
+        self.assertEqual([t['id'] for t in catalog.select(cameras_wanted=['E140'])], ['em10-iv-1100'])
         with self.assertRaises(WorkbenchError):
-            catalog.select(cameras_wanted=['E-M10 Mark IV'])  # no firmware record: reported, not guessed
+            catalog.select(cameras_wanted=['E-M1 Mark II'])  # no firmware record: reported, not guessed
 
     def test_seeds_only_make_functions_of_documented_entries(self):
         for seed in catalog.seeds('em5-iii-1700'):

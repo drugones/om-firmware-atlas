@@ -23,5 +23,5 @@ Vendor download links may expire and an API may only supply the latest file. Rec
 
 # Draft layout leads from Discord (unverified)
 
-- **Address-space convention (`[observed]`, #other-firmware 19 Nov, AnAnonymousApe):** on OM-1 Mark II 1.3 ([main code base](../../views/reference/om1-ii-1300.main-code-base.md)), as on OM-3 1.1, runtime-cached main addresses equal decoded main offset + `0x60021020`, whereas `om-emu` maps decoded main at `0x50000000` (`om-emu` = runtime − `0x10021020`).
+- **Address-space convention (`[observed]`, #other-firmware 19 Nov, AnAnonymousApe):** on OM-1 Mark II 1.3 ([main code base](../../views/reference/om1-ii-1300.main-code-base.md)), as on OM-3 1.1, runtime-cached main addresses equal decoded main offset + `0x60021020`, whereas `om-emu` maps decoded main at `0x50000000` (`om-emu` = runtime − `0x10021020`). Do not transfer that base blindly: [E-M10 Mark IV 1.1](../../views/reference/em10-iv-1100.main-code-base.md) runs from `0x60020020` and [E-PL3 1.6](../../views/reference/epl3-1600.main-code-base.md) from `0x6e601420`.
 - **NAND and MAIN image layout (`[observed / inference]`, #general 17 Nov, CURLY3Y):** a dumped OM-5 Mark II `MAIN` image is about 27 MiB; NAND storage appears to behave as a single logical block with the settings region likely defined in software rather than separate flash partitions.
