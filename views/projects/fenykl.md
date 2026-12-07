@@ -234,6 +234,6 @@ No release; the README calls it an early-stage experimental project, not ready f
 - [fenykl dev monitor](../sources/fenykl.devmon.md)
 - [fenykl own DSP programs](../sources/fenykl.dsp.md)
 - [E-M10 II DSP core explainer](../sources/fenykl.dsp-explainer.md)
-- [Caduceus Discord —](../sources/caduceus-discord.other-firmware.md)
+- [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
 [Canonical record](../../records/projects/fenykl.yaml) · Substantively reviewed: 2026-12-06.

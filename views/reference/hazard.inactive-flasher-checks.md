@@ -17,12 +17,12 @@ Some safety checks in the stock flasher are effectively inactive, though recover
 
 ## Observations
 
-- **Static analysis**: [observed] Reported some in-camera flasher safety checks are effectively inactive, while newer bodies keep power + OK recovery outside main firmware. Source: [Caduceus Discord —](../sources/caduceus-discord.central-repo.md) (fishku, 2026-11-17).
+- **Static analysis**: [observed] Reported some in-camera flasher safety checks are effectively inactive, while newer bodies keep power + OK recovery outside main firmware. Source: [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md) (fishku, 2026-11-17).
 
 *Draft from Discord; no upstream repository detail link yet.*
 
 ## Sources and record
 
-- [Caduceus Discord —](../sources/caduceus-discord.central-repo.md)
+- [Caduceus Discord — #central-repo](../sources/caduceus-discord.central-repo.md)
 
 [Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.

@@ -17,12 +17,12 @@ Running look or state updates on power-on or dial events caused freezes, lag and
 
 ## Observations
 
-- **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): [observed] Moving Caduceus updates to switch-on or dial turns caused freezes, lag and restarts; proposed adding nothing new to half-press without strong reason. Source: [Caduceus Discord —](../sources/caduceus-discord.dev-general.md) (androidfanman, 2026-11-21).
+- **Physical camera** ([Caduceus for OM-3](../projects/caduceus-om3.md)): [observed] Moving Caduceus updates to switch-on or dial turns caused freezes, lag and restarts; proposed adding nothing new to half-press without strong reason. Source: [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md) (androidfanman, 2026-11-21).
 
 *Draft from Discord; no upstream repository detail link yet.*
 
 ## Sources and record
 
-- [Caduceus Discord —](../sources/caduceus-discord.dev-general.md)
+- [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
 [Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-06.

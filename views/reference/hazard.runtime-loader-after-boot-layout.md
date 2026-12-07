@@ -17,13 +17,13 @@ Card-loaded hooks start after section lengths, buffer pools and IBIS MCU startup
 
 ## Observations
 
-- **Static analysis**: [inference] Runtime hooks run too late for section-length, memory or buffer-layout changes, and after IBIS startup. Source: [Caduceus Discord —](../sources/caduceus-discord.dev-general.md) (nsud, 2026-11-22).
-- **Static analysis**: [inference] Confirmed the same late-boot limits on E-M10 Mark II card payloads; whether IBIS firmware can reload later is unknown. Source: [Caduceus Discord —](../sources/caduceus-discord.dev-general.md) (atx, 2026-11-22).
+- **Static analysis**: [inference] Runtime hooks run too late for section-length, memory or buffer-layout changes, and after IBIS startup. Source: [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md) (nsud, 2026-11-22).
+- **Static analysis**: [inference] Confirmed the same late-boot limits on E-M10 Mark II card payloads; whether IBIS firmware can reload later is unknown. Source: [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md) (atx, 2026-11-22).
 
 *Draft from Discord; no upstream repository detail link yet.*
 
 ## Sources and record
 
-- [Caduceus Discord —](../sources/caduceus-discord.dev-general.md)
+- [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
 [Canonical record](../../records/reference/hazards-sections.yaml) · Substantively reviewed: 2026-12-06.

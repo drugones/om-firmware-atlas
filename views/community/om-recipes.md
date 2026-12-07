@@ -19,6 +19,6 @@ A discussion venue is a place to find people and sources. It is not evidence tha
 ## Sources and record
 
 - [OM Recipes community look directory](../sources/community.om-recipes.md)
-- [Caduceus Discord —](../sources/caduceus-discord.general.md)
+- [Caduceus Discord — #general](../sources/caduceus-discord.general.md)
 
 [Canonical record](../../records/community/venues.yaml) · Substantively reviewed: 2026-12-06.

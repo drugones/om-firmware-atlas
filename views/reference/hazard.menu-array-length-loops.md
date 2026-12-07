@@ -17,12 +17,12 @@ Stock menus iterate with hard-coded array-length bounds scattered across many in
 
 ## Observations
 
-- **Static analysis**: [observed] Menus use array-length loops across many sites; atx reused the stock Eye-Fi entry instead of extending the array. Source: [Caduceus Discord —](../sources/caduceus-discord.other-firmware.md) (atx, 2026-11-17).
+- **Static analysis**: [observed] Menus use array-length loops across many sites; atx reused the stock Eye-Fi entry instead of extending the array. Source: [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md) (atx, 2026-11-17).
 
 *Draft from Discord; no upstream repository detail link yet.*
 
 ## Sources and record
 
-- [Caduceus Discord —](../sources/caduceus-discord.other-firmware.md)
+- [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
 
 [Canonical record](../../records/reference/hazards-em10-ii.yaml) · Substantively reviewed: 2026-12-06.

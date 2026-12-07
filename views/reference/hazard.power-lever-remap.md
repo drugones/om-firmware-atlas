@@ -17,12 +17,12 @@ When the OM-3 power lever is remapped to Fn, the firmware still registers power 
 
 ## Observations
 
-- **Static analysis** ([Caduceus for OM-3](../projects/caduceus-om3.md)): [observed] Even when remapped to Fn in menus, firmware registers power as on; modifying power-lever logic risks breaking power on/off. Source: [Caduceus Discord —](../sources/caduceus-discord.dev-general.md) (androidfanman, 2026-11-16).
+- **Static analysis** ([Caduceus for OM-3](../projects/caduceus-om3.md)): [observed] Even when remapped to Fn in menus, firmware registers power as on; modifying power-lever logic risks breaking power on/off. Source: [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md) (androidfanman, 2026-11-16).
 
 *Draft from Discord; no upstream repository detail link yet.*
 
 ## Sources and record
 
-- [Caduceus Discord —](../sources/caduceus-discord.dev-general.md)
+- [Caduceus Discord — #dev-general](../sources/caduceus-discord.dev-general.md)
 
 [Canonical record](../../records/reference/hazards-om3.yaml) · Substantively reviewed: 2026-12-06.
