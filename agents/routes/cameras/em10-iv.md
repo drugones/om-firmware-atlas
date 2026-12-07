@@ -2,17 +2,27 @@
 
 # Olympus OM-D E-M10 Mark IV
 
-E140: port/signature research and emulator coverage; no physical feature report imported.
+E140: a Caduceus port with a camera-tested release for firmware 1.1, plus emulator coverage and port research.
 
 Exact ID: `camera.em10-iv`. Codes: E140. [Human status view](../../../views/cameras/em10-iv.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-iv.yaml](../../../records/cameras/em10-iv.yaml) | Identity and aliases | 476 | ~119 |
+| [em10-iv.yaml](../../../records/cameras/em10-iv.yaml) | Identity and aliases | 552 | ~138 |
+| [em10-iv-1100.yaml](../../../records/firmware/em10-iv/em10-iv-1100.yaml) | E-M10 Mark IV firmware 1.1, build 1100 | 732 | ~183 |
 
 ## Existing project homes
 
 - [Caduceus for E-P7](../projects/caduceus-ep7.md): E-P7 modifications and shared-panel/port research.
+- [Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md): A Caduceus port to the E-M10 Mark IV 1.1 with film looks from LOOKS.BIN in ART Filter or Color Creator; v0.1.0 camera-tested.
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
+
+Build-scoped capability assertions; follow evidence IDs only as needed.
+
+| Read when relevant | Scope / purpose | Bytes | Approx. tokens |
+|---|---|---:|---:|
+| [em10-iv-caduceus.yaml](../../../records/capabilities/em10-iv/em10-iv-caduceus.yaml) | Capabilities | 2,455 | ~614 |
+
+Compact technical reference for this camera: [reference shard](../reference/em10-iv.md).
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

@@ -12,12 +12,44 @@ Model E140
 <span id="features"></span><span id="projects"></span>
 
 
-No community firmware release is catalogued for this camera.
+**[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
+{ .install-note }
+
+<section class="model-panel" markdown="1">
+
+## Caduceus for E-M10 Mark IV { #caduceus-em10-iv }
+
+Film looks in the ART Filter menu, Shared LOOKS.BIN, loaded at boot, Diagnostic log.
+
+**v0.1.0** · Stock firmware 1.1
+{ .release-scope }
+
+[Camera test · reported working](../evidence/em10-iv-caduceus-v010-art.md) (partial report)
+
+Build it yourself from the official 1.1 file; never flash it on another body. Monochrome looks and grain, halation and other overlays are not applied, and the release's diagnostic sample LOOKS.BIN is not a film pack.
+{ .release-warning }
+
+[Install guide](https://github.com/hessius/Caduceus-EM10IV/blob/0c205a57ab4f5c5076072f9cd986fdc6dc1e1432/docs/INSTALL.md){ .btn .btn-primary } · [Release notes & files](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.1.0)
+
+<details class="mod-details" markdown="1"><summary>Features and examples</summary>
+
+- **Film looks in the ART Filter menu.** Looks from LOOKS.BIN fill ART1 to ART16 with their I/II/III variations, 31 slots, showing each look's name; unassigned slots keep the stock effect.
+- **Shared LOOKS.BIN, loaded at boot.** The same v3/v4 file and pk1_ share codes as the Caduceus Control Panel; an E-P7 export works as is once copied to EM10MOD. An E140 export target is offered upstream.
+- **Diagnostic log.** With DEBUG.TXT on the card the firmware writes CADLOG.TXT; without it nothing is written.
+
+</details>
+
+[Full project details](../projects/caduceus-em10-iv.md#for-em10-iv)
+
+</section>
 
 ## In development { #in-development }
 
 ### Caduceus for E-P7 { #caduceus-ep7 }
 
-No build for this camera. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports; nothing has been ported.
+No build for this camera in this repository. Caduceus's body survey includes the E-M10 IV in its firmware-signature comparisons for possible ports. hessius's separate port, Caduceus for E-M10 Mark IV, has a release for firmware 1.1.
 
 [Full project details](../projects/caduceus-ep7.md#for-em10-iv) · [View the testing request](https://github.com/cakelesscoder/caduceus-ep7/issues/21)
+
+
+[Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+OM-D+E-M10+Mark+IV+%C2%B7+stock+firmware%3A+)

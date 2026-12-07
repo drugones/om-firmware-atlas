@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.em10-iv-1100
+  title: E-M10 Mark IV firmware 1.1, build 1100
+  summary: Stock update file OLY_E_140_1100_0000_0000.BIN, 111,017,984 bytes; the only input Caduceus for E-M10 Mark IV builds from.
+  source_refs:
+  - source.cem10iv.readme
+  - source.cem10iv.address-map
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  version: '1.1'
+  internal_build: '1100'
+  container_sha256: 73b42ea52db8d7cd59b4450e93175529438b0bce6baa793ce009d5bc73d212cd
+  identity_note: SHA-256 of the official file as published by the port, whose builder refuses any other file; its
+    address map says the digest matches om-emu's blob list. Not hashed by the Atlas.

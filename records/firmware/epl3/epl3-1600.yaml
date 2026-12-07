@@ -1,0 +1,18 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.epl3-1600
+  title: E-PL3 firmware 1.6, build 1600
+  summary: Stock update file OLY_E_086_1600_0000_0000.BIN, 46,596,160 bytes; the input the fovea loader patch applies to.
+  source_refs:
+  - source.fovea.firmware
+  - source.fovea.target
+  topics:
+  - platform
+  last_reviewed: '2026-12-06'
+  camera_id: camera.epl3
+  version: '1.6'
+  internal_build: '1600'
+  container_sha256: 89b70dd65c6739de1cd762777205953ee15864df73369b84815df7ed8a0eb4b1
+  identity_note: SHA-256 of the stock file as published by fovea, which does not distribute it; the README says
+    dumps circulate online or it can be extracted from the Olympus updater. Not hashed by the Atlas.

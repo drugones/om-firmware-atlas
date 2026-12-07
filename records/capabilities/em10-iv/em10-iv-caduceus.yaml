@@ -1,0 +1,58 @@
+schema_version: 1
+records:
+- type: capability
+  id: capability.em10-iv-caduceus-art-v010
+  title: E-M10 Mark IV film looks in ART Filter, Caduceus v0.1.0
+  summary: The v0.1.0 ART build applies LOOKS.BIN looks in 31 ART slots with their names; the release gate passed on one camera.
+  source_refs:
+  - source.cem10iv.hardware
+  - source.cem10iv.v010
+  topics:
+  - colour
+  - interfaces
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  firmware_id: firmware.em10-iv-1100
+  project_id: project.caduceus-em10-iv
+  mod_build: v0.1.0
+  feature_id: feature.looks
+  assertion: In the v0.1.0 ART build, looks loaded from EM10MOD/LOOKS.BIN at boot appear in the ART Filter slots with
+    their names and are applied to JPEGs; without the file the camera behaves as stock.
+  availability: published-release
+  implementation: reported
+  evidence_refs:
+  - evidence.em10-iv-caduceus-v010-art
+  contradicting_refs: []
+  limitations:
+  - One tester and one camera; not reproduced by the Atlas.
+  - The edge and stress gate (C) ran on the Color Creator build, not on this ART build.
+  - The 31-look pack was checked on an earlier ART build, not on the v0.1.0 artifact.
+  - Users build the image locally; the release gives the expected digest to compare.
+- type: capability
+  id: capability.em10-iv-caduceus-color-creator
+  title: E-M10 Mark IV film looks on the Color Creator wheel, Caduceus v0.1.0 source build
+  summary: The Color Creator build selects LOOKS.BIN looks with the hue wheel; reported passing Gates B and C with a 12-look pack.
+  source_refs:
+  - source.cem10iv.hardware
+  - source.cem10iv.v010
+  topics:
+  - colour
+  - interfaces
+  last_reviewed: '2026-12-06'
+  camera_id: camera.em10-iv
+  firmware_id: firmware.em10-iv-1100
+  project_id: project.caduceus-em10-iv
+  mod_build: v0.1.0 Color Creator (--ux color_creator)
+  feature_id: feature.looks
+  assertion: In the Color Creator build, hue values below the number of looks apply LOOKS.BIN looks by index and
+    higher values keep stock Color Creator.
+  availability: experimental-branch
+  implementation: reported
+  evidence_refs:
+  - evidence.em10-iv-caduceus-color-creator-gates
+  contradicting_refs: []
+  limitations:
+  - Not in the v0.1.0 release artifact; built from source with --ux color_creator.
+  - A 31-look pack is reported on a later Color Creator build without a captured hash; the 32-look pack is
+    emulator-only.
+  - One tester and one camera; not reproduced by the Atlas.
